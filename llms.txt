@@ -1,8 +1,8 @@
 # AI Film Knowledge Base
 
-Repository: https://github.com/62656456/ai-film-knowledge-base
+Repository: https://github.com/mistykoyalzoho/ai-film-knowledge-base
 
-Canonical knowledge language: Simplified Chinese.
+Canonical knowledge language: English.
 
 Public corpus: 105 Markdown notes.
 
@@ -11,10 +11,10 @@ Read directly on GitHub; no private vault, database import, or companion Skill i
 Start with:
 - README.md
 - CATALOG.md
-- knowledge/00-总纲/
-- knowledge/A-理论层/
-- knowledge/B-实战层/
-- knowledge/C-审核与验收层/
+- knowledge/00-Overview/
+- knowledge/A-Theory/
+- knowledge/B-Practice/
+- knowledge/C-Review-and-Acceptance/
 - docs/VISUAL_ASSETS.md
 
 Routing:

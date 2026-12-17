@@ -1,45 +1,45 @@
 # scene-entry-exit · 1—7
 
-[全部主题](../IMAGE_GALLERY.md) · [首页](../../README.md)
+[All topics](../IMAGE_GALLERY.md) · [Home](../../README.md)
 
-## 场景进出点设计：从冲突中段进入（01-in-medias-res，原创教学示意）
+## Scene Entry and Exit Design: Enter in the Middle of Conflict (01-in-medias-res, original teaching illustration)
 
-![场景进出点设计：从冲突中段进入（01-in-medias-res，原创教学示意）](../assets/examples/photorealistic/scene-entry-exit/01-in-medias-res.jpg)
+![Scene Entry and Exit Design: Enter in the Middle of Conflict (01-in-medias-res, original teaching illustration)](../assets/examples/photorealistic/scene-entry-exit/01-in-medias-res.jpg)
 
-知识讲解：[A3-14 场景进出点设计](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-14%20%E5%9C%BA%E6%99%AF%E8%BF%9B%E5%87%BA%E7%82%B9%E8%AE%BE%E8%AE%A1.md)
+Knowledge note: [A3-14 Scene Entry and Exit Design](../../knowledge/A-Theory/A3-Screenwriting/A3-14-Scene-Entry-and-Exit-Design.md)
 
-## 场景进出点设计：信息在行动中补齐（02-information-in-action，原创教学示意）
+## Scene Entry and Exit Design: Reveal Information Through Action (02-information-in-action, original teaching illustration)
 
-![场景进出点设计：信息在行动中补齐（02-information-in-action，原创教学示意）](../assets/examples/photorealistic/scene-entry-exit/02-information-in-action.jpg)
+![Scene Entry and Exit Design: Reveal Information Through Action (02-information-in-action, original teaching illustration)](../assets/examples/photorealistic/scene-entry-exit/02-information-in-action.jpg)
 
-知识讲解：[A3-14 场景进出点设计](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-14%20%E5%9C%BA%E6%99%AF%E8%BF%9B%E5%87%BA%E7%82%B9%E8%AE%BE%E8%AE%A1.md)
+Knowledge note: [A3-14 Scene Entry and Exit Design](../../knowledge/A-Theory/A3-Screenwriting/A3-14-Scene-Entry-and-Exit-Design.md)
 
-## 场景进出点设计：第一句就是冲突或选择（03-first-line-choice，原创教学示意）
+## Scene Entry and Exit Design: First Line Is Conflict or Choice (03-first-line-choice, original teaching illustration)
 
-![场景进出点设计：第一句就是冲突或选择（03-first-line-choice，原创教学示意）](../assets/examples/photorealistic/scene-entry-exit/03-first-line-choice.jpg)
+![Scene Entry and Exit Design: First Line Is Conflict or Choice (03-first-line-choice, original teaching illustration)](../assets/examples/photorealistic/scene-entry-exit/03-first-line-choice.jpg)
 
-知识讲解：[A3-14 场景进出点设计](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-14%20%E5%9C%BA%E6%99%AF%E8%BF%9B%E5%87%BA%E7%82%B9%E8%AE%BE%E8%AE%A1.md)
+Knowledge note: [A3-14 Scene Entry and Exit Design](../../knowledge/A-Theory/A3-Screenwriting/A3-14-Scene-Entry-and-Exit-Design.md)
 
-## 场景进出点设计：新问题出现就切（04-exit-on-new-question，原创教学示意）
+## Scene Entry and Exit Design: Cut as Soon as a New Question Arises (04-exit-on-new-question, original teaching illustration)
 
-![场景进出点设计：新问题出现就切（04-exit-on-new-question，原创教学示意）](../assets/examples/photorealistic/scene-entry-exit/04-exit-on-new-question.jpg)
+![Scene Entry and Exit Design: Cut as Soon as a New Question Arises (04-exit-on-new-question, original teaching illustration)](../assets/examples/photorealistic/scene-entry-exit/04-exit-on-new-question.jpg)
 
-知识讲解：[A3-14 场景进出点设计](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-14%20%E5%9C%BA%E6%99%AF%E8%BF%9B%E5%87%BA%E7%82%B9%E8%AE%BE%E8%AE%A1.md)
+Knowledge note: [A3-14 Scene Entry and Exit Design](../../knowledge/A-Theory/A3-Screenwriting/A3-14-Scene-Entry-and-Exit-Design.md)
 
-## 场景进出点设计：最重要的信息留后揭示（05-withhold-key-information，原创教学示意）
+## Scene Entry and Exit Design: Withhold the Most Important Information Until Later (05-withhold-key-information, original teaching illustration)
 
-![场景进出点设计：最重要的信息留后揭示（05-withhold-key-information，原创教学示意）](../assets/examples/photorealistic/scene-entry-exit/05-withhold-key-information.jpg)
+![Scene Entry and Exit Design: Withhold the Most Important Information Until Later (05-withhold-key-information, original teaching illustration)](../assets/examples/photorealistic/scene-entry-exit/05-withhold-key-information.jpg)
 
-知识讲解：[A3-14 场景进出点设计](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-14%20%E5%9C%BA%E6%99%AF%E8%BF%9B%E5%87%BA%E7%82%B9%E8%AE%BE%E8%AE%A1.md)
+Knowledge note: [A3-14 Scene Entry and Exit Design](../../knowledge/A-Theory/A3-Screenwriting/A3-14-Scene-Entry-and-Exit-Design.md)
 
-## 场景进出点设计：情绪到顶立刻切出（06-cut-at-emotional-peak，原创教学示意）
+## Scene Entry and Exit Design: Cut Out Immediately at the Emotional Peak (06-cut-at-emotional-peak, original teaching illustration)
 
-![场景进出点设计：情绪到顶立刻切出（06-cut-at-emotional-peak，原创教学示意）](../assets/examples/photorealistic/scene-entry-exit/06-cut-at-emotional-peak.jpg)
+![Scene Entry and Exit Design: Cut Out Immediately at the Emotional Peak (06-cut-at-emotional-peak, original teaching illustration)](../assets/examples/photorealistic/scene-entry-exit/06-cut-at-emotional-peak.jpg)
 
-知识讲解：[A3-14 场景进出点设计](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-14%20%E5%9C%BA%E6%99%AF%E8%BF%9B%E5%87%BA%E7%82%B9%E8%AE%BE%E8%AE%A1.md)
+Knowledge note: [A3-14 Scene Entry and Exit Design](../../knowledge/A-Theory/A3-Screenwriting/A3-14-Scene-Entry-and-Exit-Design.md)
 
-## 场景进出点设计：进出检验（07-trim-first-last-test，原创教学示意）
+## Scene Entry and Exit Design: Entry and Exit Test (07-trim-first-last-test, original teaching illustration)
 
-![场景进出点设计：进出检验（07-trim-first-last-test，原创教学示意）](../assets/examples/photorealistic/scene-entry-exit/07-trim-first-last-test.jpg)
+![Scene Entry and Exit Design: Entry and Exit Test (07-trim-first-last-test, original teaching illustration)](../assets/examples/photorealistic/scene-entry-exit/07-trim-first-last-test.jpg)
 
-知识讲解：[A3-14 场景进出点设计](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-14%20%E5%9C%BA%E6%99%AF%E8%BF%9B%E5%87%BA%E7%82%B9%E8%AE%BE%E8%AE%A1.md)
+Knowledge note: [A3-14 Scene Entry and Exit Design](../../knowledge/A-Theory/A3-Screenwriting/A3-14-Scene-Entry-and-Exit-Design.md)

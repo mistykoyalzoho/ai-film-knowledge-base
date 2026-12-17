@@ -20,36 +20,30 @@ SOURCE_VISUAL_DIR = ROOT / "docs" / "assets" / "examples"
 IMAGE_MANIFEST = ROOT / "docs" / "IMAGE_MANIFEST.json"
 
 EXPECTED_LAYERS = {
-    "00-总纲",
-    "A-理论层",
-    "B-实战层",
-    "C-审核与验收层",
+    "00-Overview",
+    "A-Theory",
+    "B-Practice",
+    "C-Review-and-Acceptance",
 }
 EXPECTED_COUNTS = {
-    "00-总纲": 4,
-    "A-理论层": 51,
-    "B-实战层": 43,
-    "C-审核与验收层": 7,
+    "00-Overview": 4,
+    "A-Theory": 51,
+    "B-Practice": 43,
+    "C-Review-and-Acceptance": 7,
 }
 EXPECTED_NOTES = 105
 FORBIDDEN_LAYER_NAMES = {
-    "C-AI基础设施",
-    "D-复盘与验证层",
-    "E-灵感参照层",
+    "C-AI-Infrastructure",
+    "D-Retrospective-and-Validation",
+    "E-Inspiration-Reference",
 }
 FORBIDDEN_KNOWLEDGE_TERMS = {
-    "00-04 新旧ID对照表",
+    "00-04-Old-New-ID-Mapping",
     "project_005_SUPER_I_COURSE_KB",
     "session_meta.payload.id",
     "archived_sessions",
 }
-FORBIDDEN_PERSONAL_PROJECT_TERMS = {
-    "石猴·阿隙",
-    "狼人短剧",
-    "山海镇妖录",
-    "《最后同步》",
-    "《女孩和狗》",
-}
+FORBIDDEN_PERSONAL_PROJECT_TERMS: set[str] = set()
 
 PUBLIC_EMAIL = "haldissita@gmail.com"
 ALLOWED_EMAILS = {
@@ -64,15 +58,33 @@ EXPECTED_VISUAL_ALTS = {
         "Choose A Theory, B Practice, or C Review directly on GitHub; "
         "every route remains independently usable."
     ),
-    "shot-scale-ladder.svg": "人物在八种景别中的画面占比递进示意",
-    "camera-coordinate-system.svg": "摄影机高度、俯仰、横滚与方位角坐标示意",
-    "blocking-dual-channel.svg": "人物世界坐标与摄影机画面投影的双通道调度示意",
-    "story-pressure-chain.svg": "六节点剧情压力链从缺口到不可逆选择的递进示意",
-    "prompt-four-step.svg": "提示词从意图、拆解、组装到审核退回的四步流程",
-    "evidence-ladder.svg": "结构、内容、真实结果与审核接受的证据等级阶梯",
-    "review-return-loop.svg": "审核失败后退回最早断裂决策并重新验证的闭环",
-    "five-gate-film-check.svg": "AI影视成品的故事、连续性、视觉、时间声音与交付五门验收",
-    "public-image-gate.svg": "公开图片从作者、隐私、用途、登记到发布的五项过闸流程",
+    "shot-scale-ladder.svg": (
+        "Progressive diagram of a human subject's frame proportion across eight shot scales"
+    ),
+    "camera-coordinate-system.svg": (
+        "Coordinate diagram of camera height, pitch, roll, and azimuth angle"
+    ),
+    "blocking-dual-channel.svg": (
+        "Dual-channel blocking diagram separating world-space coordinates from camera-frame projection"
+    ),
+    "story-pressure-chain.svg": (
+        "Six-node dramatic pressure chain progressing from deficiency to irreversible choice"
+    ),
+    "prompt-four-step.svg": (
+        "Four-step prompt workflow from intent and decomposition to assembly and review return"
+    ),
+    "evidence-ladder.svg": (
+        "Evidence-level ladder separating structure, content, real output, and reviewer acceptance"
+    ),
+    "review-return-loop.svg": (
+        "Closed-loop review return back to the earliest broken decision for re-verification"
+    ),
+    "five-gate-film-check.svg": (
+        "Five-gate AI film acceptance check covering story, continuity, visuals, time and sound, and delivery"
+    ),
+    "public-image-gate.svg": (
+        "Five-step public image release gate covering authorship, privacy, purpose, manifest registration, and publication"
+    ),
 }
 
 REQUIRED_DOCUMENT_TEXT = {
@@ -80,24 +92,9 @@ REQUIRED_DOCUMENT_TEXT = {
         "105 authored Markdown notes",
         "696 source images",
         "730 in-note placements",
-        "knowledge/C-审核与验收层/",
+        "knowledge/C-Review-and-Acceptance/",
         "docs/VISUAL_ASSETS.md",
         "docs/IMAGE_GALLERY.md",
-    ),
-    "docs/i18n/zh-CN/README.md": (
-        "105 篇 Markdown",
-        "696 张源图全部公开",
-        "730 处正文引用",
-    ),
-    "docs/i18n/ja/README.md": (
-        "105件のMarkdown",
-        "696点",
-        "730か所",
-    ),
-    "docs/i18n/ko/README.md": (
-        "105개의 Markdown",
-        "696개",
-        "730곳",
     ),
     "PUBLICATION_SCOPE.md": (
         "105 personally authored Markdown notes",
@@ -107,7 +104,7 @@ REQUIRED_DOCUMENT_TEXT = {
     ),
     "llms.txt": (
         "Public corpus: 105 Markdown notes.",
-        "knowledge/C-审核与验收层/",
+        "knowledge/C-Review-and-Acceptance/",
         "696 source teaching images are published",
     ),
 }
@@ -146,7 +143,10 @@ FENCED_CODE = re.compile(
     r"(?ms)^[ \t]*(?:\x60{3}|~~~).*?^[ \t]*(?:\x60{3}|~~~)[ \t]*$"
 )
 GENERIC_ALT = re.compile(
-    r"(?i)^(?:image|img|diagram|figure|graphic|photo|picture|svg|图片|图|示意图)$"
+    r"(?i)^(?:image|img|diagram|figure|graphic|photo|picture|svg)$"
+)
+CJK_CHARACTER = re.compile(
+    r"[\u2e80-\u9fff\uf900-\ufaff\u3000-\u30ff\uff00-\uffef\uac00-\ud7af]"
 )
 REMOTE_TARGET = re.compile(r"(?i)^(?:https?://|mailto:|data:|//)")
 UNSAFE_SVG = re.compile(
@@ -266,7 +266,7 @@ def main() -> int:
     else:
         if f"Generated from {EXPECTED_NOTES} public Markdown notes" not in catalog_after:
             errors.append("catalog note count is stale")
-        if "## C-审核与验收层" not in catalog_after:
+        if "## C-Review-and-Acceptance" not in catalog_after:
             errors.append("catalog is missing the public C review layer")
         if catalog_before != catalog_after:
             errors.append("CATALOG.md was stale and has been regenerated")
@@ -340,6 +340,8 @@ def main() -> int:
             errors.append(f"unsafe or externally dependent SVG: {path.relative_to(ROOT)}")
         if PRIVATE_WINDOWS_PATH.search(text) or SESSION_UUID.search(text):
             errors.append(f"private metadata in SVG: {path.relative_to(ROOT)}")
+        if CJK_CHARACTER.search(text):
+            errors.append(f"non-English CJK/fullwidth character in SVG: {path.relative_to(ROOT)}")
 
     # Registered source images are first-class knowledge illustrations. Validate
     # their real files and links instead of requiring the former no-image hold.
@@ -411,6 +413,8 @@ def main() -> int:
         for term in FORBIDDEN_PERSONAL_PROJECT_TERMS:
             if term in text:
                 errors.append(f"personal project reference in {relative}: {term}")
+        if CJK_CHARACTER.search(text):
+            errors.append(f"non-English CJK/fullwidth character in {relative}")
 
     for path in markdown_files:
         text = path.read_text(encoding="utf-8-sig", errors="replace")

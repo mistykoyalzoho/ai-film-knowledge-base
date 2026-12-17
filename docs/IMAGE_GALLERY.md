@@ -1,11 +1,11 @@
-# 图片图鉴 · Image gallery
+# Image Gallery
 
-**696 张原图已公开。** 图像同时嵌回知识正文；点击正文可读定义、条件与案例，点击图片可查看原件。
-本库的导演方法图与视觉图鉴为原创教学示意，不是所列电影的原始截图。
+**All 696 source teaching images are published.** Every illustration is also embedded directly inside its corresponding knowledge notes; click any note link for definitions, conditions, and case studies, or click an image to inspect the full file.
+Director-method plates and visual atlases in this library are original teaching illustrations, not frames from the referenced films.
 
-[返回首页](../README.md) · [完整知识目录](../CATALOG.md) · [逐图文件、许可与哈希](IMAGE_MANIFEST.json)
+[Back to Home](../README.md) · [Full Knowledge Catalog](../CATALOG.md) · [Per-Image Manifest, Licenses & Hashes](IMAGE_MANIFEST.json)
 
-| 主题 | 图片数 | 看图 |
+| Topic | Images | Browse |
 |---|---:|---|
 | A1-16 | 106 | [1—24](gallery/A1-16-01.md) · [25—48](gallery/A1-16-02.md) · [49—72](gallery/A1-16-03.md) · [73—96](gallery/A1-16-04.md) · [97—106](gallery/A1-16-05.md) |
 | A1-17 | 10 | [1—10](gallery/A1-17-01.md) |

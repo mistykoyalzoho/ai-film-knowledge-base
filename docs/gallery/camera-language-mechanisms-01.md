@@ -1,123 +1,123 @@
 # camera-language-mechanisms · 1—20
 
-[全部主题](../IMAGE_GALLERY.md) · [首页](../../README.md)
+[All topics](../IMAGE_GALLERY.md) · [Home](../../README.md)
 
-## 景别系统：八级景别合同（统一记录字段）（18-controlled-shot-scale，原创教学示意）
+## Shot Scale System: Eight-Level Shot Scale Contract (Unified Record Fields) (18-controlled-shot-scale, original teaching illustration)
 
-![景别系统：八级景别合同（统一记录字段）（18-controlled-shot-scale，原创教学示意）](../assets/examples/photorealistic/camera-language-mechanisms/18-controlled-shot-scale.png)
+![Shot Scale System: Eight-Level Shot Scale Contract (Unified Record Fields) (18-controlled-shot-scale, original teaching illustration)](../assets/examples/photorealistic/camera-language-mechanisms/18-controlled-shot-scale.png)
 
-知识讲解：[A1-01 景别系统](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-01%20%E6%99%AF%E5%88%AB%E7%B3%BB%E7%BB%9F.md)
+Knowledge note: [A1-01 Shot Scale System](../../knowledge/A-Theory/A1-Cinematography/A1-01-Shot-Scale-System.md)
 
-## 镜头角度系统：机位方位罗盘（01-camera-compass，原创教学示意）
+## Camera Angle System: Camera Position Compass (01-camera-compass, original teaching illustration)
 
-![镜头角度系统：机位方位罗盘（01-camera-compass，原创教学示意）](../assets/examples/photorealistic/camera-language-mechanisms/01-camera-compass.png)
+![Camera Angle System: Camera Position Compass (01-camera-compass, original teaching illustration)](../assets/examples/photorealistic/camera-language-mechanisms/01-camera-compass.png)
 
-知识讲解：[A1-02 镜头角度系统](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-02%20%E9%95%9C%E5%A4%B4%E8%A7%92%E5%BA%A6%E7%B3%BB%E7%BB%9F.md) · [A2-08 镜头语言机制与摄影机行为](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-08%20%E9%95%9C%E5%A4%B4%E8%AF%AD%E8%A8%80%E6%9C%BA%E5%88%B6%E4%B8%8E%E6%91%84%E5%BD%B1%E6%9C%BA%E8%A1%8C%E4%B8%BA.md)
+Knowledge notes: [A1-02 Camera Angle System (Camera Position, Point of View, Coverage)](../../knowledge/A-Theory/A1-Cinematography/A1-02-Camera-Angle-System.md) · [A2-08 Camera Language Mechanisms and Camera Behavior](../../knowledge/A-Theory/A2-Directing/A2-08-Camera-Language-Mechanisms-and-Camera-Behavior.md)
 
-## 镜头角度系统：高度与俯仰矩阵（02-height-angle-matrix，原创教学示意）
+## Camera Angle System: Height and Pitch Matrix (02-height-angle-matrix, original teaching illustration)
 
-![镜头角度系统：高度与俯仰矩阵（02-height-angle-matrix，原创教学示意）](../assets/examples/photorealistic/camera-language-mechanisms/02-height-angle-matrix.png)
+![Camera Angle System: Height and Pitch Matrix (02-height-angle-matrix, original teaching illustration)](../assets/examples/photorealistic/camera-language-mechanisms/02-height-angle-matrix.png)
 
-知识讲解：[A1-02 镜头角度系统](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-02%20%E9%95%9C%E5%A4%B4%E8%A7%92%E5%BA%A6%E7%B3%BB%E7%BB%9F.md) · [A2-08 镜头语言机制与摄影机行为](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-08%20%E9%95%9C%E5%A4%B4%E8%AF%AD%E8%A8%80%E6%9C%BA%E5%88%B6%E4%B8%8E%E6%91%84%E5%BD%B1%E6%9C%BA%E8%A1%8C%E4%B8%BA.md)
+Knowledge notes: [A1-02 Camera Angle System (Camera Position, Point of View, Coverage)](../../knowledge/A-Theory/A1-Cinematography/A1-02-Camera-Angle-System.md) · [A2-08 Camera Language Mechanisms and Camera Behavior](../../knowledge/A-Theory/A2-Directing/A2-08-Camera-Language-Mechanisms-and-Camera-Behavior.md)
 
-## 镜头角度系统：视点归属：是谁在看（03-viewpoint-ladder，原创教学示意）
+## Camera Angle System: Viewpoint Attribution: Who Is Looking (03-viewpoint-ladder, original teaching illustration)
 
-![镜头角度系统：视点归属：是谁在看（03-viewpoint-ladder，原创教学示意）](../assets/examples/photorealistic/camera-language-mechanisms/03-viewpoint-ladder.png)
+![Camera Angle System: Viewpoint Attribution: Who Is Looking (03-viewpoint-ladder, original teaching illustration)](../assets/examples/photorealistic/camera-language-mechanisms/03-viewpoint-ladder.png)
 
-知识讲解：[A1-02 镜头角度系统](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-02%20%E9%95%9C%E5%A4%B4%E8%A7%92%E5%BA%A6%E7%B3%BB%E7%BB%9F.md) · [A2-08 镜头语言机制与摄影机行为](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-08%20%E9%95%9C%E5%A4%B4%E8%AF%AD%E8%A8%80%E6%9C%BA%E5%88%B6%E4%B8%8E%E6%91%84%E5%BD%B1%E6%9C%BA%E8%A1%8C%E4%B8%BA.md)
+Knowledge notes: [A1-02 Camera Angle System (Camera Position, Point of View, Coverage)](../../knowledge/A-Theory/A1-Cinematography/A1-02-Camera-Angle-System.md) · [A2-08 Camera Language Mechanisms and Camera Behavior](../../knowledge/A-Theory/A2-Directing/A2-08-Camera-Language-Mechanisms-and-Camera-Behavior.md)
 
-## 镜头角度系统：覆盖职责：这一镜为什么要拍（04-axis-coverage，原创教学示意）
+## Camera Angle System: Coverage Responsibility: Why Shoot This Shot (04-axis-coverage, original teaching illustration)
 
-![镜头角度系统：覆盖职责：这一镜为什么要拍（04-axis-coverage，原创教学示意）](../assets/examples/photorealistic/camera-language-mechanisms/04-axis-coverage.png)
+![Camera Angle System: Coverage Responsibility: Why Shoot This Shot (04-axis-coverage, original teaching illustration)](../assets/examples/photorealistic/camera-language-mechanisms/04-axis-coverage.png)
 
-知识讲解：[A1-02 镜头角度系统](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-02%20%E9%95%9C%E5%A4%B4%E8%A7%92%E5%BA%A6%E7%B3%BB%E7%BB%9F.md) · [A2-08 镜头语言机制与摄影机行为](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-08%20%E9%95%9C%E5%A4%B4%E8%AF%AD%E8%A8%80%E6%9C%BA%E5%88%B6%E4%B8%8E%E6%91%84%E5%BD%B1%E6%9C%BA%E8%A1%8C%E4%B8%BA.md)
+Knowledge notes: [A1-02 Camera Angle System (Camera Position, Point of View, Coverage)](../../knowledge/A-Theory/A1-Cinematography/A1-02-Camera-Angle-System.md) · [A2-08 Camera Language Mechanisms and Camera Behavior](../../knowledge/A-Theory/A2-Directing/A2-08-Camera-Language-Mechanisms-and-Camera-Behavior.md)
 
-## 摄影机运动系统：静止基线与运动六轴（05-translation-rotation-axes，原创教学示意）
+## Camera Movement System: Static Baseline and Six Axes of Motion (05-translation-rotation-axes, original teaching illustration)
 
-![摄影机运动系统：静止基线与运动六轴（05-translation-rotation-axes，原创教学示意）](../assets/examples/photorealistic/camera-language-mechanisms/05-translation-rotation-axes.png)
+![Camera Movement System: Static Baseline and Six Axes of Motion (05-translation-rotation-axes, original teaching illustration)](../assets/examples/photorealistic/camera-language-mechanisms/05-translation-rotation-axes.png)
 
-知识讲解：[A1-03 摄影机运动系统](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-03%20%E6%91%84%E5%BD%B1%E6%9C%BA%E8%BF%90%E5%8A%A8%E7%B3%BB%E7%BB%9F.md) · [A2-08 镜头语言机制与摄影机行为](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-08%20%E9%95%9C%E5%A4%B4%E8%AF%AD%E8%A8%80%E6%9C%BA%E5%88%B6%E4%B8%8E%E6%91%84%E5%BD%B1%E6%9C%BA%E8%A1%8C%E4%B8%BA.md)
+Knowledge notes: [A1-03 Camera Movement System](../../knowledge/A-Theory/A1-Cinematography/A1-03-Camera-Movement-System.md) · [A2-08 Camera Language Mechanisms and Camera Behavior](../../knowledge/A-Theory/A2-Directing/A2-08-Camera-Language-Mechanisms-and-Camera-Behavior.md)
 
-## 摄影机运动系统：路径几何（06-path-geometry，原创教学示意）
+## Camera Movement System: Path Geometry (06-path-geometry, original teaching illustration)
 
-![摄影机运动系统：路径几何（06-path-geometry，原创教学示意）](../assets/examples/photorealistic/camera-language-mechanisms/06-path-geometry.png)
+![Camera Movement System: Path Geometry (06-path-geometry, original teaching illustration)](../assets/examples/photorealistic/camera-language-mechanisms/06-path-geometry.png)
 
-知识讲解：[A1-03 摄影机运动系统](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-03%20%E6%91%84%E5%BD%B1%E6%9C%BA%E8%BF%90%E5%8A%A8%E7%B3%BB%E7%BB%9F.md) · [A2-08 镜头语言机制与摄影机行为](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-08%20%E9%95%9C%E5%A4%B4%E8%AF%AD%E8%A8%80%E6%9C%BA%E5%88%B6%E4%B8%8E%E6%91%84%E5%BD%B1%E6%9C%BA%E8%A1%8C%E4%B8%BA.md)
+Knowledge notes: [A1-03 Camera Movement System](../../knowledge/A-Theory/A1-Cinematography/A1-03-Camera-Movement-System.md) · [A2-08 Camera Language Mechanisms and Camera Behavior](../../knowledge/A-Theory/A2-Directing/A2-08-Camera-Language-Mechanisms-and-Camera-Behavior.md)
 
-## 摄影机运动系统：摄影机与主体关系（07-camera-subject-relations，原创教学示意）
+## Camera Movement System: Camera-Subject Relationship (07-camera-subject-relations, original teaching illustration)
 
-![摄影机运动系统：摄影机与主体关系（07-camera-subject-relations，原创教学示意）](../assets/examples/photorealistic/camera-language-mechanisms/07-camera-subject-relations.png)
+![Camera Movement System: Camera-Subject Relationship (07-camera-subject-relations, original teaching illustration)](../assets/examples/photorealistic/camera-language-mechanisms/07-camera-subject-relations.png)
 
-知识讲解：[A1-03 摄影机运动系统](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-03%20%E6%91%84%E5%BD%B1%E6%9C%BA%E8%BF%90%E5%8A%A8%E7%B3%BB%E7%BB%9F.md) · [A2-08 镜头语言机制与摄影机行为](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-08%20%E9%95%9C%E5%A4%B4%E8%AF%AD%E8%A8%80%E6%9C%BA%E5%88%B6%E4%B8%8E%E6%91%84%E5%BD%B1%E6%9C%BA%E8%A1%8C%E4%B8%BA.md)
+Knowledge notes: [A1-03 Camera Movement System](../../knowledge/A-Theory/A1-Cinematography/A1-03-Camera-Movement-System.md) · [A2-08 Camera Language Mechanisms and Camera Behavior](../../knowledge/A-Theory/A2-Directing/A2-08-Camera-Language-Mechanisms-and-Camera-Behavior.md)
 
-## 摄影机运动系统：承载系统决定“身体质感”，不决定路径（08-movement-texture，原创教学示意）
+## Camera Movement System: Support System Determines Physical Texture, Not Path (08-movement-texture, original teaching illustration)
 
-![摄影机运动系统：承载系统决定“身体质感”，不决定路径（08-movement-texture，原创教学示意）](../assets/examples/photorealistic/camera-language-mechanisms/08-movement-texture.png)
+![Camera Movement System: Support System Determines Physical Texture, Not Path (08-movement-texture, original teaching illustration)](../assets/examples/photorealistic/camera-language-mechanisms/08-movement-texture.png)
 
-知识讲解：[A1-03 摄影机运动系统](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-03%20%E6%91%84%E5%BD%B1%E6%9C%BA%E8%BF%90%E5%8A%A8%E7%B3%BB%E7%BB%9F.md) · [A2-08 镜头语言机制与摄影机行为](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-08%20%E9%95%9C%E5%A4%B4%E8%AF%AD%E8%A8%80%E6%9C%BA%E5%88%B6%E4%B8%8E%E6%91%84%E5%BD%B1%E6%9C%BA%E8%A1%8C%E4%B8%BA.md)
+Knowledge notes: [A1-03 Camera Movement System](../../knowledge/A-Theory/A1-Cinematography/A1-03-Camera-Movement-System.md) · [A2-08 Camera Language Mechanisms and Camera Behavior](../../knowledge/A-Theory/A2-Directing/A2-08-Camera-Language-Mechanisms-and-Camera-Behavior.md)
 
-## 摄影机运动系统：速度曲线（09-speed-curve，原创教学示意）
+## Camera Movement System: Speed Curve (09-speed-curve, original teaching illustration)
 
-![摄影机运动系统：速度曲线（09-speed-curve，原创教学示意）](../assets/examples/photorealistic/camera-language-mechanisms/09-speed-curve.png)
+![Camera Movement System: Speed Curve (09-speed-curve, original teaching illustration)](../assets/examples/photorealistic/camera-language-mechanisms/09-speed-curve.png)
 
-知识讲解：[A1-03 摄影机运动系统](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-03%20%E6%91%84%E5%BD%B1%E6%9C%BA%E8%BF%90%E5%8A%A8%E7%B3%BB%E7%BB%9F.md) · [A2-08 镜头语言机制与摄影机行为](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-08%20%E9%95%9C%E5%A4%B4%E8%AF%AD%E8%A8%80%E6%9C%BA%E5%88%B6%E4%B8%8E%E6%91%84%E5%BD%B1%E6%9C%BA%E8%A1%8C%E4%B8%BA.md)
+Knowledge notes: [A1-03 Camera Movement System](../../knowledge/A-Theory/A1-Cinematography/A1-03-Camera-Movement-System.md) · [A2-08 Camera Language Mechanisms and Camera Behavior](../../knowledge/A-Theory/A2-Directing/A2-08-Camera-Language-Mechanisms-and-Camera-Behavior.md)
 
-## 摄影机运动系统：推镜、变焦、滑动变焦必须分开（10-push-zoom-dollyzoom，原创教学示意）
+## Camera Movement System: Push In, Zoom, and Dolly Zoom Must Be Separated (10-push-zoom-dollyzoom, original teaching illustration)
 
-![摄影机运动系统：推镜、变焦、滑动变焦必须分开（10-push-zoom-dollyzoom，原创教学示意）](../assets/examples/photorealistic/camera-language-mechanisms/10-push-zoom-dollyzoom.png)
+![Camera Movement System: Push In, Zoom, and Dolly Zoom Must Be Separated (10-push-zoom-dollyzoom, original teaching illustration)](../assets/examples/photorealistic/camera-language-mechanisms/10-push-zoom-dollyzoom.png)
 
-知识讲解：[A1-03 摄影机运动系统](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-03%20%E6%91%84%E5%BD%B1%E6%9C%BA%E8%BF%90%E5%8A%A8%E7%B3%BB%E7%BB%9F.md) · [A2-08 镜头语言机制与摄影机行为](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-08%20%E9%95%9C%E5%A4%B4%E8%AF%AD%E8%A8%80%E6%9C%BA%E5%88%B6%E4%B8%8E%E6%91%84%E5%BD%B1%E6%9C%BA%E8%A1%8C%E4%B8%BA.md)
+Knowledge notes: [A1-03 Camera Movement System](../../knowledge/A-Theory/A1-Cinematography/A1-03-Camera-Movement-System.md) · [A2-08 Camera Language Mechanisms and Camera Behavior](../../knowledge/A-Theory/A2-Directing/A2-08-Camera-Language-Mechanisms-and-Camera-Behavior.md)
 
-## 构图系统：基础画框余量补齐（17-framing-room，原创教学示意）
+## Composition System: Basic Framing Room Supplement (17-framing-room, original teaching illustration)
 
-![构图系统：基础画框余量补齐（17-framing-room，原创教学示意）](../assets/examples/photorealistic/camera-language-mechanisms/17-framing-room.png)
+![Composition System: Basic Framing Room Supplement (17-framing-room, original teaching illustration)](../assets/examples/photorealistic/camera-language-mechanisms/17-framing-room.png)
 
-知识讲解：[A1-04 构图系统](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-04%20%E6%9E%84%E5%9B%BE%E7%B3%BB%E7%BB%9F.md)
+Knowledge note: [A1-04 Composition System](../../knowledge/A-Theory/A1-Cinematography/A1-04-Composition-System.md)
 
-## 焦段与视觉心理：受控对照：视角与透视不是一件事（19-perspective-control，原创教学示意）
+## Focal Length and Visual Psychology: Controlled Comparison: Angle of View and Perspective Are Distinct (19-perspective-control, original teaching illustration)
 
-![焦段与视觉心理：受控对照：视角与透视不是一件事（19-perspective-control，原创教学示意）](../assets/examples/photorealistic/camera-language-mechanisms/19-perspective-control.png)
+![Focal Length and Visual Psychology: Controlled Comparison: Angle of View and Perspective Are Distinct (19-perspective-control, original teaching illustration)](../assets/examples/photorealistic/camera-language-mechanisms/19-perspective-control.png)
 
-知识讲解：[A1-05 焦段与视觉心理](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-05%20%E7%84%A6%E6%AE%B5%E4%B8%8E%E8%A7%86%E8%A7%89%E5%BF%83%E7%90%86.md)
+Knowledge note: [A1-05 Focal Length and Visual Psychology (Optics, Focus, and Time Sampling)](../../knowledge/A-Theory/A1-Cinematography/A1-05-Focal-Length-and-Visual-Psychology.md)
 
-## 焦段与视觉心理：受控对照：视角与透视不是一件事（11-wide-tele-perspective，原创教学示意）
+## Focal Length and Visual Psychology: Controlled Comparison: Angle of View and Perspective Are Distinct (11-wide-tele-perspective, original teaching illustration)
 
-![焦段与视觉心理：受控对照：视角与透视不是一件事（11-wide-tele-perspective，原创教学示意）](../assets/examples/photorealistic/camera-language-mechanisms/11-wide-tele-perspective.png)
+![Focal Length and Visual Psychology: Controlled Comparison: Angle of View and Perspective Are Distinct (11-wide-tele-perspective, original teaching illustration)](../assets/examples/photorealistic/camera-language-mechanisms/11-wide-tele-perspective.png)
 
-知识讲解：[A1-05 焦段与视觉心理](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-05%20%E7%84%A6%E6%AE%B5%E4%B8%8E%E8%A7%86%E8%A7%89%E5%BF%83%E7%90%86.md) · [A2-08 镜头语言机制与摄影机行为](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-08%20%E9%95%9C%E5%A4%B4%E8%AF%AD%E8%A8%80%E6%9C%BA%E5%88%B6%E4%B8%8E%E6%91%84%E5%BD%B1%E6%9C%BA%E8%A1%8C%E4%B8%BA.md)
+Knowledge notes: [A1-05 Focal Length and Visual Psychology (Optics, Focus, and Time Sampling)](../../knowledge/A-Theory/A1-Cinematography/A1-05-Focal-Length-and-Visual-Psychology.md) · [A2-08 Camera Language Mechanisms and Camera Behavior](../../knowledge/A-Theory/A2-Directing/A2-08-Camera-Language-Mechanisms-and-Camera-Behavior.md)
 
-## 焦段与视觉心理：特殊光学补齐（16-special-optics，原创教学示意）
+## Focal Length and Visual Psychology: Special Optics Supplement (16-special-optics, original teaching illustration)
 
-![焦段与视觉心理：特殊光学补齐（16-special-optics，原创教学示意）](../assets/examples/photorealistic/camera-language-mechanisms/16-special-optics.png)
+![Focal Length and Visual Psychology: Special Optics Supplement (16-special-optics, original teaching illustration)](../assets/examples/photorealistic/camera-language-mechanisms/16-special-optics.png)
 
-知识讲解：[A1-05 焦段与视觉心理](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-05%20%E7%84%A6%E6%AE%B5%E4%B8%8E%E8%A7%86%E8%A7%89%E5%BF%83%E7%90%86.md)
+Knowledge note: [A1-05 Focal Length and Visual Psychology (Optics, Focus, and Time Sampling)](../../knowledge/A-Theory/A1-Cinematography/A1-05-Focal-Length-and-Visual-Psychology.md)
 
-## 焦段与视觉心理：时间采样与快门（15-time-sampling，原创教学示意）
+## Focal Length and Visual Psychology: Time Sampling and Shutter (15-time-sampling, original teaching illustration)
 
-![焦段与视觉心理：时间采样与快门（15-time-sampling，原创教学示意）](../assets/examples/photorealistic/camera-language-mechanisms/15-time-sampling.png)
+![Focal Length and Visual Psychology: Time Sampling and Shutter (15-time-sampling, original teaching illustration)](../assets/examples/photorealistic/camera-language-mechanisms/15-time-sampling.png)
 
-知识讲解：[A1-05 焦段与视觉心理](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-05%20%E7%84%A6%E6%AE%B5%E4%B8%8E%E8%A7%86%E8%A7%89%E5%BF%83%E7%90%86.md)
+Knowledge note: [A1-05 Focal Length and Visual Psychology (Optics, Focus, and Time Sampling)](../../knowledge/A-Theory/A1-Cinematography/A1-05-Focal-Length-and-Visual-Psychology.md)
 
-## 导演与摄影指导风格：5. 王家卫 Wong Kar-wai（导演）（14-fragmented-city-time，原创教学示意）
+## Director and Cinematographer Styles: 5. Wong Kar-wai (Director) (14-fragmented-city-time, original teaching illustration)
 
-![导演与摄影指导风格：5. 王家卫 Wong Kar-wai（导演）（14-fragmented-city-time，原创教学示意）](../assets/examples/photorealistic/camera-language-mechanisms/14-fragmented-city-time.png)
+![Director and Cinematographer Styles: 5. Wong Kar-wai (Director) (14-fragmented-city-time, original teaching illustration)](../assets/examples/photorealistic/camera-language-mechanisms/14-fragmented-city-time.png)
 
-知识讲解：[A2-05 导演与摄影指导风格](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-05%20%E5%AF%BC%E6%BC%94%E4%B8%8E%E6%91%84%E5%BD%B1%E6%8C%87%E5%AF%BC%E9%A3%8E%E6%A0%BC.md) · [A2-08 镜头语言机制与摄影机行为](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-08%20%E9%95%9C%E5%A4%B4%E8%AF%AD%E8%A8%80%E6%9C%BA%E5%88%B6%E4%B8%8E%E6%91%84%E5%BD%B1%E6%9C%BA%E8%A1%8C%E4%B8%BA.md)
+Knowledge notes: [A2-05 Director and Cinematographer Styles](../../knowledge/A-Theory/A2-Directing/A2-05-Director-and-Cinematographer-Styles.md) · [A2-08 Camera Language Mechanisms and Camera Behavior](../../knowledge/A-Theory/A2-Directing/A2-08-Camera-Language-Mechanisms-and-Camera-Behavior.md)
 
-## 电影视觉风格坐标系与术语总纲：4.2 摄影与画面气质速查（00-six-camera-axes，原创教学示意）
+## Film Visual Style Coordinate System & Glossary: 4.2 Cinematography and Visual Mood Quick Reference (00-six-camera-axes, original teaching illustration)
 
-![电影视觉风格坐标系与术语总纲：4.2 摄影与画面气质速查（00-six-camera-axes，原创教学示意）](../assets/examples/photorealistic/camera-language-mechanisms/00-six-camera-axes.png)
+![Film Visual Style Coordinate System & Glossary: 4.2 Cinematography and Visual Mood Quick Reference (00-six-camera-axes, original teaching illustration)](../assets/examples/photorealistic/camera-language-mechanisms/00-six-camera-axes.png)
 
-知识讲解：[A2-07 电影视觉风格坐标系与术语总纲](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-07%20%E7%94%B5%E5%BD%B1%E8%A7%86%E8%A7%89%E9%A3%8E%E6%A0%BC%E5%9D%90%E6%A0%87%E7%B3%BB%E4%B8%8E%E6%9C%AF%E8%AF%AD%E6%80%BB%E7%BA%B2.md) · [A2-08 镜头语言机制与摄影机行为](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-08%20%E9%95%9C%E5%A4%B4%E8%AF%AD%E8%A8%80%E6%9C%BA%E5%88%B6%E4%B8%8E%E6%91%84%E5%BD%B1%E6%9C%BA%E8%A1%8C%E4%B8%BA.md)
+Knowledge notes: [A2-07 Film Style and Genre Visual Atlas: Pick a Style by Sight, Choose a Final Look by Combination](../../knowledge/A-Theory/A2-Directing/A2-07-Film-Visual-Style-Coordinate-System-and-Glossary.md) · [A2-08 Camera Language Mechanisms and Camera Behavior](../../knowledge/A-Theory/A2-Directing/A2-08-Camera-Language-Mechanisms-and-Camera-Behavior.md)
 
-## 镜头语言机制与摄影机行为：2.12 信息顺序：先反应还是先威胁（12-information-order，原创教学示意）
+## Camera Language Mechanisms and Camera Behavior: 2.12 Information Order: Reaction First or Threat First (12-information-order, original teaching illustration)
 
-![镜头语言机制与摄影机行为：2.12 信息顺序：先反应还是先威胁（12-information-order，原创教学示意）](../assets/examples/photorealistic/camera-language-mechanisms/12-information-order.png)
+![Camera Language Mechanisms and Camera Behavior: 2.12 Information Order: Reaction First or Threat First (12-information-order, original teaching illustration)](../assets/examples/photorealistic/camera-language-mechanisms/12-information-order.png)
 
-知识讲解：[A2-08 镜头语言机制与摄影机行为](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-08%20%E9%95%9C%E5%A4%B4%E8%AF%AD%E8%A8%80%E6%9C%BA%E5%88%B6%E4%B8%8E%E6%91%84%E5%BD%B1%E6%9C%BA%E8%A1%8C%E4%B8%BA.md)
+Knowledge note: [A2-08 Camera Language Mechanisms and Camera Behavior](../../knowledge/A-Theory/A2-Directing/A2-08-Camera-Language-Mechanisms-and-Camera-Behavior.md)
 
-## 镜头语言机制与摄影机行为：2.13 覆盖方案：镜头职责而不是景别清单（13-coverage-plan，原创教学示意）
+## Camera Language Mechanisms and Camera Behavior: 2.13 Coverage Plan: Shot Function Over a Shot-Size List (13-coverage-plan, original teaching illustration)
 
-![镜头语言机制与摄影机行为：2.13 覆盖方案：镜头职责而不是景别清单（13-coverage-plan，原创教学示意）](../assets/examples/photorealistic/camera-language-mechanisms/13-coverage-plan.png)
+![Camera Language Mechanisms and Camera Behavior: 2.13 Coverage Plan: Shot Function Over a Shot-Size List (13-coverage-plan, original teaching illustration)](../assets/examples/photorealistic/camera-language-mechanisms/13-coverage-plan.png)
 
-知识讲解：[A2-08 镜头语言机制与摄影机行为](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-08%20%E9%95%9C%E5%A4%B4%E8%AF%AD%E8%A8%80%E6%9C%BA%E5%88%B6%E4%B8%8E%E6%91%84%E5%BD%B1%E6%9C%BA%E8%A1%8C%E4%B8%BA.md)
+Knowledge note: [A2-08 Camera Language Mechanisms and Camera Behavior](../../knowledge/A-Theory/A2-Directing/A2-08-Camera-Language-Mechanisms-and-Camera-Behavior.md)

@@ -1,147 +1,147 @@
 # color-tone · 1—24
 
-[全部主题](../IMAGE_GALLERY.md) · [首页](../../README.md)
+[All topics](../IMAGE_GALLERY.md) · [Home](../../README.md)
 
-## 色彩与影调：01 · 低饱和（01-low-saturation，原创教学示意）
+## Color and Tone: 01 - Low Saturation (01-low-saturation, original teaching illustration)
 
-![色彩与影调：01 · 低饱和（01-low-saturation，原创教学示意）](../assets/examples/photorealistic/color-tone/01-low-saturation.jpg)
+![Color and Tone: 01 - Low Saturation (01-low-saturation, original teaching illustration)](../assets/examples/photorealistic/color-tone/01-low-saturation.jpg)
 
-知识讲解：[A1-07 色彩与影调](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-07%20%E8%89%B2%E5%BD%A9%E4%B8%8E%E5%BD%B1%E8%B0%83.md)
+Knowledge note: [A1-07 Color and Tone](../../knowledge/A-Theory/A1-Cinematography/A1-07-Color-and-Tone.md)
 
-## 色彩与影调：02 · 高饱和（02-high-saturation，原创教学示意）
+## Color and Tone: 02 - High Saturation (02-high-saturation, original teaching illustration)
 
-![色彩与影调：02 · 高饱和（02-high-saturation，原创教学示意）](../assets/examples/photorealistic/color-tone/02-high-saturation.jpg)
+![Color and Tone: 02 - High Saturation (02-high-saturation, original teaching illustration)](../assets/examples/photorealistic/color-tone/02-high-saturation.jpg)
 
-知识讲解：[A1-07 色彩与影调](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-07%20%E8%89%B2%E5%BD%A9%E4%B8%8E%E5%BD%B1%E8%B0%83.md)
+Knowledge note: [A1-07 Color and Tone](../../knowledge/A-Theory/A1-Cinematography/A1-07-Color-and-Tone.md)
 
-## 色彩与影调：03 · 冷色调（03-cold-tone，原创教学示意）
+## Color and Tone: 03 - Cool Tone (03-cold-tone, original teaching illustration)
 
-![色彩与影调：03 · 冷色调（03-cold-tone，原创教学示意）](../assets/examples/photorealistic/color-tone/03-cold-tone.jpg)
+![Color and Tone: 03 - Cool Tone (03-cold-tone, original teaching illustration)](../assets/examples/photorealistic/color-tone/03-cold-tone.jpg)
 
-知识讲解：[A1-07 色彩与影调](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-07%20%E8%89%B2%E5%BD%A9%E4%B8%8E%E5%BD%B1%E8%B0%83.md)
+Knowledge note: [A1-07 Color and Tone](../../knowledge/A-Theory/A1-Cinematography/A1-07-Color-and-Tone.md)
 
-## 色彩与影调：04 · 暖色调（04-warm-tone，原创教学示意）
+## Color and Tone: 04 - Warm Tone (04-warm-tone, original teaching illustration)
 
-![色彩与影调：04 · 暖色调（04-warm-tone，原创教学示意）](../assets/examples/photorealistic/color-tone/04-warm-tone.jpg)
+![Color and Tone: 04 - Warm Tone (04-warm-tone, original teaching illustration)](../assets/examples/photorealistic/color-tone/04-warm-tone.jpg)
 
-知识讲解：[A1-07 色彩与影调](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-07%20%E8%89%B2%E5%BD%A9%E4%B8%8E%E5%BD%B1%E8%B0%83.md)
+Knowledge note: [A1-07 Color and Tone](../../knowledge/A-Theory/A1-Cinematography/A1-07-Color-and-Tone.md)
 
-## 色彩与影调：05 · 橙蓝对比（05-orange-teal，原创教学示意）
+## Color and Tone: 05 - Orange-Teal Contrast (05-orange-teal, original teaching illustration)
 
-![色彩与影调：05 · 橙蓝对比（05-orange-teal，原创教学示意）](../assets/examples/photorealistic/color-tone/05-orange-teal.jpg)
+![Color and Tone: 05 - Orange-Teal Contrast (05-orange-teal, original teaching illustration)](../assets/examples/photorealistic/color-tone/05-orange-teal.jpg)
 
-知识讲解：[A1-07 色彩与影调](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-07%20%E8%89%B2%E5%BD%A9%E4%B8%8E%E5%BD%B1%E8%B0%83.md)
+Knowledge note: [A1-07 Color and Tone](../../knowledge/A-Theory/A1-Cinematography/A1-07-Color-and-Tone.md)
 
-## 色彩与影调：06 · 灰蓝工业风（06-gray-blue-industrial，原创教学示意）
+## Color and Tone: 06 - Gray-Blue Industrial Style (06-gray-blue-industrial, original teaching illustration)
 
-![色彩与影调：06 · 灰蓝工业风（06-gray-blue-industrial，原创教学示意）](../assets/examples/photorealistic/color-tone/06-gray-blue-industrial.jpg)
+![Color and Tone: 06 - Gray-Blue Industrial Style (06-gray-blue-industrial, original teaching illustration)](../assets/examples/photorealistic/color-tone/06-gray-blue-industrial.jpg)
 
-知识讲解：[A1-07 色彩与影调](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-07%20%E8%89%B2%E5%BD%A9%E4%B8%8E%E5%BD%B1%E8%B0%83.md)
+Knowledge note: [A1-07 Color and Tone](../../knowledge/A-Theory/A1-Cinematography/A1-07-Color-and-Tone.md)
 
-## 色彩与影调：07 · 绿色系统感（07-green-system，原创教学示意）
+## Color and Tone: 07 - Green System Aesthetic (07-green-system, original teaching illustration)
 
-![色彩与影调：07 · 绿色系统感（07-green-system，原创教学示意）](../assets/examples/photorealistic/color-tone/07-green-system.jpg)
+![Color and Tone: 07 - Green System Aesthetic (07-green-system, original teaching illustration)](../assets/examples/photorealistic/color-tone/07-green-system.jpg)
 
-知识讲解：[A1-07 色彩与影调](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-07%20%E8%89%B2%E5%BD%A9%E4%B8%8E%E5%BD%B1%E8%B0%83.md)
+Knowledge note: [A1-07 Color and Tone](../../knowledge/A-Theory/A1-Cinematography/A1-07-Color-and-Tone.md)
 
-## 色彩与影调：08 · 红色警报感（08-red-alert，原创教学示意）
+## Color and Tone: 08 - Red Alert Aesthetic (08-red-alert, original teaching illustration)
 
-![色彩与影调：08 · 红色警报感（08-red-alert，原创教学示意）](../assets/examples/photorealistic/color-tone/08-red-alert.jpg)
+![Color and Tone: 08 - Red Alert Aesthetic (08-red-alert, original teaching illustration)](../assets/examples/photorealistic/color-tone/08-red-alert.jpg)
 
-知识讲解：[A1-07 色彩与影调](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-07%20%E8%89%B2%E5%BD%A9%E4%B8%8E%E5%BD%B1%E8%B0%83.md)
+Knowledge note: [A1-07 Color and Tone](../../knowledge/A-Theory/A1-Cinematography/A1-07-Color-and-Tone.md)
 
-## 色彩与影调：09 · 金色神圣感（09-sacred-gold，原创教学示意）
+## Color and Tone: 09 - Sacred Gold Aesthetic (09-sacred-gold, original teaching illustration)
 
-![色彩与影调：09 · 金色神圣感（09-sacred-gold，原创教学示意）](../assets/examples/photorealistic/color-tone/09-sacred-gold.jpg)
+![Color and Tone: 09 - Sacred Gold Aesthetic (09-sacred-gold, original teaching illustration)](../assets/examples/photorealistic/color-tone/09-sacred-gold.jpg)
 
-知识讲解：[A1-07 色彩与影调](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-07%20%E8%89%B2%E5%BD%A9%E4%B8%8E%E5%BD%B1%E8%B0%83.md)
+Knowledge note: [A1-07 Color and Tone](../../knowledge/A-Theory/A1-Cinematography/A1-07-Color-and-Tone.md)
 
-## 色彩与影调：10 · 黑白影像（10-black-white，原创教学示意）
+## Color and Tone: 10 - Black and White (10-black-white, original teaching illustration)
 
-![色彩与影调：10 · 黑白影像（10-black-white，原创教学示意）](../assets/examples/photorealistic/color-tone/10-black-white.jpg)
+![Color and Tone: 10 - Black and White (10-black-white, original teaching illustration)](../assets/examples/photorealistic/color-tone/10-black-white.jpg)
 
-知识讲解：[A1-07 色彩与影调](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-07%20%E8%89%B2%E5%BD%A9%E4%B8%8E%E5%BD%B1%E8%B0%83.md)
+Knowledge note: [A1-07 Color and Tone](../../knowledge/A-Theory/A1-Cinematography/A1-07-Color-and-Tone.md)
 
-## 色彩与影调：11 · 胶片颗粒（11-film-grain，原创教学示意）
+## Color and Tone: 11 - Film Grain (11-film-grain, original teaching illustration)
 
-![色彩与影调：11 · 胶片颗粒（11-film-grain，原创教学示意）](../assets/examples/photorealistic/color-tone/11-film-grain.jpg)
+![Color and Tone: 11 - Film Grain (11-film-grain, original teaching illustration)](../assets/examples/photorealistic/color-tone/11-film-grain.jpg)
 
-知识讲解：[A1-07 色彩与影调](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-07%20%E8%89%B2%E5%BD%A9%E4%B8%8E%E5%BD%B1%E8%B0%83.md)
+Knowledge note: [A1-07 Color and Tone](../../knowledge/A-Theory/A1-Cinematography/A1-07-Color-and-Tone.md)
 
-## 色彩与影调：12 · 数字冷感（12-digital-cold，原创教学示意）
+## Color and Tone: 12 - Digital Coldness (12-digital-cold, original teaching illustration)
 
-![色彩与影调：12 · 数字冷感（12-digital-cold，原创教学示意）](../assets/examples/photorealistic/color-tone/12-digital-cold.jpg)
+![Color and Tone: 12 - Digital Coldness (12-digital-cold, original teaching illustration)](../assets/examples/photorealistic/color-tone/12-digital-cold.jpg)
 
-知识讲解：[A1-07 色彩与影调](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-07%20%E8%89%B2%E5%BD%A9%E4%B8%8E%E5%BD%B1%E8%B0%83.md)
+Knowledge note: [A1-07 Color and Tone](../../knowledge/A-Theory/A1-Cinematography/A1-07-Color-and-Tone.md)
 
-## 色彩与影调：13 · 战争去饱和（13-war-desaturation，原创教学示意）
+## Color and Tone: 13 - War Desaturation (13-war-desaturation, original teaching illustration)
 
-![色彩与影调：13 · 战争去饱和（13-war-desaturation，原创教学示意）](../assets/examples/photorealistic/color-tone/13-war-desaturation.jpg)
+![Color and Tone: 13 - War Desaturation (13-war-desaturation, original teaching illustration)](../assets/examples/photorealistic/color-tone/13-war-desaturation.jpg)
 
-知识讲解：[A1-07 色彩与影调](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-07%20%E8%89%B2%E5%BD%A9%E4%B8%8E%E5%BD%B1%E8%B0%83.md)
+Knowledge note: [A1-07 Color and Tone](../../knowledge/A-Theory/A1-Cinematography/A1-07-Color-and-Tone.md)
 
-## 色彩与影调：14 · 科幻冷色秩序（14-sci-fi-cold-order，原创教学示意）
+## Color and Tone: 14 - Sci-Fi Cold Order (14-sci-fi-cold-order, original teaching illustration)
 
-![色彩与影调：14 · 科幻冷色秩序（14-sci-fi-cold-order，原创教学示意）](../assets/examples/photorealistic/color-tone/14-sci-fi-cold-order.jpg)
+![Color and Tone: 14 - Sci-Fi Cold Order (14-sci-fi-cold-order, original teaching illustration)](../assets/examples/photorealistic/color-tone/14-sci-fi-cold-order.jpg)
 
-知识讲解：[A1-07 色彩与影调](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-07%20%E8%89%B2%E5%BD%A9%E4%B8%8E%E5%BD%B1%E8%B0%83.md)
+Knowledge note: [A1-07 Color and Tone](../../knowledge/A-Theory/A1-Cinematography/A1-07-Color-and-Tone.md)
 
-## 色彩与影调：15 · 史诗金色命运（15-epic-golden-destiny，原创教学示意）
+## Color and Tone: 15 - Epic Golden Destiny (15-epic-golden-destiny, original teaching illustration)
 
-![色彩与影调：15 · 史诗金色命运（15-epic-golden-destiny，原创教学示意）](../assets/examples/photorealistic/color-tone/15-epic-golden-destiny.jpg)
+![Color and Tone: 15 - Epic Golden Destiny (15-epic-golden-destiny, original teaching illustration)](../assets/examples/photorealistic/color-tone/15-epic-golden-destiny.jpg)
 
-知识讲解：[A1-07 色彩与影调](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-07%20%E8%89%B2%E5%BD%A9%E4%B8%8E%E5%BD%B1%E8%B0%83.md)
+Knowledge note: [A1-07 Color and Tone](../../knowledge/A-Theory/A1-Cinematography/A1-07-Color-and-Tone.md)
 
-## 色彩与影调：16 · 灾难灰绿色（16-disaster-gray-green，原创教学示意）
+## Color and Tone: 16 - Disaster Gray-Green (16-disaster-gray-green, original teaching illustration)
 
-![色彩与影调：16 · 灾难灰绿色（16-disaster-gray-green，原创教学示意）](../assets/examples/photorealistic/color-tone/16-disaster-gray-green.jpg)
+![Color and Tone: 16 - Disaster Gray-Green (16-disaster-gray-green, original teaching illustration)](../assets/examples/photorealistic/color-tone/16-disaster-gray-green.jpg)
 
-知识讲解：[A1-07 色彩与影调](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-07%20%E8%89%B2%E5%BD%A9%E4%B8%8E%E5%BD%B1%E8%B0%83.md)
+Knowledge note: [A1-07 Color and Tone](../../knowledge/A-Theory/A1-Cinematography/A1-07-Color-and-Tone.md)
 
-## 色彩与影调：17 · 黑色电影高反差（17-noir-high-contrast，原创教学示意）
+## Color and Tone: 17 - Film Noir High Contrast (17-noir-high-contrast, original teaching illustration)
 
-![色彩与影调：17 · 黑色电影高反差（17-noir-high-contrast，原创教学示意）](../assets/examples/photorealistic/color-tone/17-noir-high-contrast.jpg)
+![Color and Tone: 17 - Film Noir High Contrast (17-noir-high-contrast, original teaching illustration)](../assets/examples/photorealistic/color-tone/17-noir-high-contrast.jpg)
 
-知识讲解：[A1-07 色彩与影调](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-07%20%E8%89%B2%E5%BD%A9%E4%B8%8E%E5%BD%B1%E8%B0%83.md) · [A2-07 电影视觉风格坐标系与术语总纲](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-07%20%E7%94%B5%E5%BD%B1%E8%A7%86%E8%A7%89%E9%A3%8E%E6%A0%BC%E5%9D%90%E6%A0%87%E7%B3%BB%E4%B8%8E%E6%9C%AF%E8%AF%AD%E6%80%BB%E7%BA%B2.md)
+Knowledge notes: [A1-07 Color and Tone](../../knowledge/A-Theory/A1-Cinematography/A1-07-Color-and-Tone.md) · [A2-07 Film Style and Genre Visual Atlas: Pick a Style by Sight, Choose a Final Look by Combination](../../knowledge/A-Theory/A2-Directing/A2-07-Film-Visual-Style-Coordinate-System-and-Glossary.md)
 
-## 色彩与影调：18 · 赛博朋克霓虹（18-cyberpunk-neon，原创教学示意）
+## Color and Tone: 18 - Cyberpunk Neon (18-cyberpunk-neon, original teaching illustration)
 
-![色彩与影调：18 · 赛博朋克霓虹（18-cyberpunk-neon，原创教学示意）](../assets/examples/photorealistic/color-tone/18-cyberpunk-neon.jpg)
+![Color and Tone: 18 - Cyberpunk Neon (18-cyberpunk-neon, original teaching illustration)](../assets/examples/photorealistic/color-tone/18-cyberpunk-neon.jpg)
 
-知识讲解：[A1-07 色彩与影调](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-07%20%E8%89%B2%E5%BD%A9%E4%B8%8E%E5%BD%B1%E8%B0%83.md) · [A2-07 电影视觉风格坐标系与术语总纲](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-07%20%E7%94%B5%E5%BD%B1%E8%A7%86%E8%A7%89%E9%A3%8E%E6%A0%BC%E5%9D%90%E6%A0%87%E7%B3%BB%E4%B8%8E%E6%9C%AF%E8%AF%AD%E6%80%BB%E7%BA%B2.md)
+Knowledge notes: [A1-07 Color and Tone](../../knowledge/A-Theory/A1-Cinematography/A1-07-Color-and-Tone.md) · [A2-07 Film Style and Genre Visual Atlas: Pick a Style by Sight, Choose a Final Look by Combination](../../knowledge/A-Theory/A2-Directing/A2-07-Film-Visual-Style-Coordinate-System-and-Glossary.md)
 
-## 色彩与影调：19 · 后末日褪色（19-faded-post-apocalypse，原创教学示意）
+## Color and Tone: 19 - Post-Apocalyptic Faded (19-faded-post-apocalypse, original teaching illustration)
 
-![色彩与影调：19 · 后末日褪色（19-faded-post-apocalypse，原创教学示意）](../assets/examples/photorealistic/color-tone/19-faded-post-apocalypse.jpg)
+![Color and Tone: 19 - Post-Apocalyptic Faded (19-faded-post-apocalypse, original teaching illustration)](../assets/examples/photorealistic/color-tone/19-faded-post-apocalypse.jpg)
 
-知识讲解：[A1-07 色彩与影调](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-07%20%E8%89%B2%E5%BD%A9%E4%B8%8E%E5%BD%B1%E8%B0%83.md) · [A2-07 电影视觉风格坐标系与术语总纲](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-07%20%E7%94%B5%E5%BD%B1%E8%A7%86%E8%A7%89%E9%A3%8E%E6%A0%BC%E5%9D%90%E6%A0%87%E7%B3%BB%E4%B8%8E%E6%9C%AF%E8%AF%AD%E6%80%BB%E7%BA%B2.md)
+Knowledge notes: [A1-07 Color and Tone](../../knowledge/A-Theory/A1-Cinematography/A1-07-Color-and-Tone.md) · [A2-07 Film Style and Genre Visual Atlas: Pick a Style by Sight, Choose a Final Look by Combination](../../knowledge/A-Theory/A2-Directing/A2-07-Film-Visual-Style-Coordinate-System-and-Glossary.md)
 
-## 色彩与影调：20 · 记忆暖滤镜（20-warm-memory-filter，原创教学示意）
+## Color and Tone: 20 - Warm Memory Filter (20-warm-memory-filter, original teaching illustration)
 
-![色彩与影调：20 · 记忆暖滤镜（20-warm-memory-filter，原创教学示意）](../assets/examples/photorealistic/color-tone/20-warm-memory-filter.jpg)
+![Color and Tone: 20 - Warm Memory Filter (20-warm-memory-filter, original teaching illustration)](../assets/examples/photorealistic/color-tone/20-warm-memory-filter.jpg)
 
-知识讲解：[A1-07 色彩与影调](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-07%20%E8%89%B2%E5%BD%A9%E4%B8%8E%E5%BD%B1%E8%B0%83.md)
+Knowledge note: [A1-07 Color and Tone](../../knowledge/A-Theory/A1-Cinematography/A1-07-Color-and-Tone.md)
 
-## 色彩与影调：21 · 梦境柔化（21-dream-softening，原创教学示意）
+## Color and Tone: 21 - Dream Softening (21-dream-softening, original teaching illustration)
 
-![色彩与影调：21 · 梦境柔化（21-dream-softening，原创教学示意）](../assets/examples/photorealistic/color-tone/21-dream-softening.jpg)
+![Color and Tone: 21 - Dream Softening (21-dream-softening, original teaching illustration)](../assets/examples/photorealistic/color-tone/21-dream-softening.jpg)
 
-知识讲解：[A1-07 色彩与影调](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-07%20%E8%89%B2%E5%BD%A9%E4%B8%8E%E5%BD%B1%E8%B0%83.md) · [A2-07 电影视觉风格坐标系与术语总纲](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-07%20%E7%94%B5%E5%BD%B1%E8%A7%86%E8%A7%89%E9%A3%8E%E6%A0%BC%E5%9D%90%E6%A0%87%E7%B3%BB%E4%B8%8E%E6%9C%AF%E8%AF%AD%E6%80%BB%E7%BA%B2.md)
+Knowledge notes: [A1-07 Color and Tone](../../knowledge/A-Theory/A1-Cinematography/A1-07-Color-and-Tone.md) · [A2-07 Film Style and Genre Visual Atlas: Pick a Style by Sight, Choose a Final Look by Combination](../../knowledge/A-Theory/A2-Directing/A2-07-Film-Visual-Style-Coordinate-System-and-Glossary.md)
 
-## 色彩与影调：视觉示意 · 蓝橙互补色对比（22-orange-teal-complementary，原创教学示意）
+## Color and Tone: Visual Illustration - Complementary Teal-Orange Contrast (22-orange-teal-complementary, original teaching illustration)
 
-![色彩与影调：视觉示意 · 蓝橙互补色对比（22-orange-teal-complementary，原创教学示意）](../assets/examples/photorealistic/color-tone/22-orange-teal-complementary.jpg)
+![Color and Tone: Visual Illustration - Complementary Teal-Orange Contrast (22-orange-teal-complementary, original teaching illustration)](../assets/examples/photorealistic/color-tone/22-orange-teal-complementary.jpg)
 
-知识讲解：[A1-07 色彩与影调](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-07%20%E8%89%B2%E5%BD%A9%E4%B8%8E%E5%BD%B1%E8%B0%83.md)
+Knowledge note: [A1-07 Color and Tone](../../knowledge/A-Theory/A1-Cinematography/A1-07-Color-and-Tone.md)
 
-## 色彩与影调：视觉示意 · 低饱和／去饱和调色（23-desaturation-grading，原创教学示意）
+## Color and Tone: Visual Illustration - Low Saturation / Desaturation Grading (23-desaturation-grading, original teaching illustration)
 
-![色彩与影调：视觉示意 · 低饱和／去饱和调色（23-desaturation-grading，原创教学示意）](../assets/examples/photorealistic/color-tone/23-desaturation-grading.jpg)
+![Color and Tone: Visual Illustration - Low Saturation / Desaturation Grading (23-desaturation-grading, original teaching illustration)](../assets/examples/photorealistic/color-tone/23-desaturation-grading.jpg)
 
-知识讲解：[A1-07 色彩与影调](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-07%20%E8%89%B2%E5%BD%A9%E4%B8%8E%E5%BD%B1%E8%B0%83.md)
+Knowledge note: [A1-07 Color and Tone](../../knowledge/A-Theory/A1-Cinematography/A1-07-Color-and-Tone.md)
 
-## 色彩与影调：视觉示意 · 单色配色方案（24-monochromatic-color，原创教学示意）
+## Color and Tone: Visual Illustration - Monochromatic Color Scheme (24-monochromatic-color, original teaching illustration)
 
-![色彩与影调：视觉示意 · 单色配色方案（24-monochromatic-color，原创教学示意）](../assets/examples/photorealistic/color-tone/24-monochromatic-color.jpg)
+![Color and Tone: Visual Illustration - Monochromatic Color Scheme (24-monochromatic-color, original teaching illustration)](../assets/examples/photorealistic/color-tone/24-monochromatic-color.jpg)
 
-知识讲解：[A1-07 色彩与影调](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-07%20%E8%89%B2%E5%BD%A9%E4%B8%8E%E5%BD%B1%E8%B0%83.md)
+Knowledge note: [A1-07 Color and Tone](../../knowledge/A-Theory/A1-Cinematography/A1-07-Color-and-Tone.md)

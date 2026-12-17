@@ -1,147 +1,147 @@
 # sound-music · 1—24
 
-[全部主题](../IMAGE_GALLERY.md) · [首页](../../README.md)
+[All topics](../IMAGE_GALLERY.md) · [Home](../../README.md)
 
-## 声音与音乐：环境声｜Ambient Sound（01-ambient-sound，原创教学示意）
+## Sound and Music: Ambient Sound (01-ambient-sound, original teaching illustration)
 
-![声音与音乐：环境声｜Ambient Sound（01-ambient-sound，原创教学示意）](../assets/examples/photorealistic/sound-music/01-ambient-sound.jpg)
+![Sound and Music: Ambient Sound (01-ambient-sound, original teaching illustration)](../assets/examples/photorealistic/sound-music/01-ambient-sound.jpg)
 
-知识讲解：[A2-03 声音与音乐](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-03%20%E5%A3%B0%E9%9F%B3%E4%B8%8E%E9%9F%B3%E4%B9%90.md)
+Knowledge note: [A2-03 Sound and Music](../../knowledge/A-Theory/A2-Directing/A2-03-Sound-and-Music.md)
 
-## 声音与音乐：低频轰鸣｜Low-Frequency Rumble（02-low-frequency-rumble，原创教学示意）
+## Sound and Music: Low-Frequency Rumble (02-low-frequency-rumble, original teaching illustration)
 
-![声音与音乐：低频轰鸣｜Low-Frequency Rumble（02-low-frequency-rumble，原创教学示意）](../assets/examples/photorealistic/sound-music/02-low-frequency-rumble.jpg)
+![Sound and Music: Low-Frequency Rumble (02-low-frequency-rumble, original teaching illustration)](../assets/examples/photorealistic/sound-music/02-low-frequency-rumble.jpg)
 
-知识讲解：[A2-03 声音与音乐](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-03%20%E5%A3%B0%E9%9F%B3%E4%B8%8E%E9%9F%B3%E4%B9%90.md)
+Knowledge note: [A2-03 Sound and Music](../../knowledge/A-Theory/A2-Directing/A2-03-Sound-and-Music.md)
 
-## 声音与音乐：心跳声｜Heartbeat（03-heartbeat，原创教学示意）
+## Sound and Music: Heartbeat (03-heartbeat, original teaching illustration)
 
-![声音与音乐：心跳声｜Heartbeat（03-heartbeat，原创教学示意）](../assets/examples/photorealistic/sound-music/03-heartbeat.jpg)
+![Sound and Music: Heartbeat (03-heartbeat, original teaching illustration)](../assets/examples/photorealistic/sound-music/03-heartbeat.jpg)
 
-知识讲解：[A2-03 声音与音乐](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-03%20%E5%A3%B0%E9%9F%B3%E4%B8%8E%E9%9F%B3%E4%B9%90.md)
+Knowledge note: [A2-03 Sound and Music](../../knowledge/A-Theory/A2-Directing/A2-03-Sound-and-Music.md)
 
-## 声音与音乐：呼吸声｜Breathing（04-breathing，原创教学示意）
+## Sound and Music: Breathing (04-breathing, original teaching illustration)
 
-![声音与音乐：呼吸声｜Breathing（04-breathing，原创教学示意）](../assets/examples/photorealistic/sound-music/04-breathing.jpg)
+![Sound and Music: Breathing (04-breathing, original teaching illustration)](../assets/examples/photorealistic/sound-music/04-breathing.jpg)
 
-知识讲解：[A2-03 声音与音乐](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-03%20%E5%A3%B0%E9%9F%B3%E4%B8%8E%E9%9F%B3%E4%B9%90.md)
+Knowledge note: [A2-03 Sound and Music](../../knowledge/A-Theory/A2-Directing/A2-03-Sound-and-Music.md)
 
-## 声音与音乐：无声处理｜Silence Treatment（05-silence-treatment，原创教学示意）
+## Sound and Music: Silence Treatment (05-silence-treatment, original teaching illustration)
 
-![声音与音乐：无声处理｜Silence Treatment（05-silence-treatment，原创教学示意）](../assets/examples/photorealistic/sound-music/05-silence-treatment.jpg)
+![Sound and Music: Silence Treatment (05-silence-treatment, original teaching illustration)](../assets/examples/photorealistic/sound-music/05-silence-treatment.jpg)
 
-知识讲解：[A2-03 声音与音乐](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-03%20%E5%A3%B0%E9%9F%B3%E4%B8%8E%E9%9F%B3%E4%B9%90.md)
+Knowledge note: [A2-03 Sound and Music](../../knowledge/A-Theory/A2-Directing/A2-03-Sound-and-Music.md)
 
-## 声音与音乐：声音先行｜Sound Pre-Lap / J-Cut（06-sound-prelap，原创教学示意）
+## Sound and Music: Sound Pre-Lap / J-Cut (06-sound-prelap, original teaching illustration)
 
-![声音与音乐：声音先行｜Sound Pre-Lap / J-Cut（06-sound-prelap，原创教学示意）](../assets/examples/photorealistic/sound-music/06-sound-prelap.jpg)
+![Sound and Music: Sound Pre-Lap / J-Cut (06-sound-prelap, original teaching illustration)](../assets/examples/photorealistic/sound-music/06-sound-prelap.jpg)
 
-知识讲解：[A2-03 声音与音乐](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-03%20%E5%A3%B0%E9%9F%B3%E4%B8%8E%E9%9F%B3%E4%B9%90.md)
+Knowledge note: [A2-03 Sound and Music](../../knowledge/A-Theory/A2-Directing/A2-03-Sound-and-Music.md)
 
-## 声音与音乐：声音延迟｜Delayed Sound（07-sound-delay，原创教学示意）
+## Sound and Music: Delayed Sound (07-sound-delay, original teaching illustration)
 
-![声音与音乐：声音延迟｜Delayed Sound（07-sound-delay，原创教学示意）](../assets/examples/photorealistic/sound-music/07-sound-delay.jpg)
+![Sound and Music: Delayed Sound (07-sound-delay, original teaching illustration)](../assets/examples/photorealistic/sound-music/07-sound-delay.jpg)
 
-知识讲解：[A2-03 声音与音乐](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-03%20%E5%A3%B0%E9%9F%B3%E4%B8%8E%E9%9F%B3%E4%B9%90.md)
+Knowledge note: [A2-03 Sound and Music](../../knowledge/A-Theory/A2-Directing/A2-03-Sound-and-Music.md)
 
-## 声音与音乐：声音桥｜Sound Bridge（08-sound-bridge，原创教学示意）
+## Sound and Music: Sound Bridge (08-sound-bridge, original teaching illustration)
 
-![声音与音乐：声音桥｜Sound Bridge（08-sound-bridge，原创教学示意）](../assets/examples/photorealistic/sound-music/08-sound-bridge.jpg)
+![Sound and Music: Sound Bridge (08-sound-bridge, original teaching illustration)](../assets/examples/photorealistic/sound-music/08-sound-bridge.jpg)
 
-知识讲解：[A2-03 声音与音乐](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-03%20%E5%A3%B0%E9%9F%B3%E4%B8%8E%E9%9F%B3%E4%B9%90.md)
+Knowledge note: [A2-03 Sound and Music](../../knowledge/A-Theory/A2-Directing/A2-03-Sound-and-Music.md)
 
-## 声音与音乐：音乐主题｜Leitmotif（09-leitmotif，原创教学示意）
+## Sound and Music: Leitmotif (09-leitmotif, original teaching illustration)
 
-![声音与音乐：音乐主题｜Leitmotif（09-leitmotif，原创教学示意）](../assets/examples/photorealistic/sound-music/09-leitmotif.jpg)
+![Sound and Music: Leitmotif (09-leitmotif, original teaching illustration)](../assets/examples/photorealistic/sound-music/09-leitmotif.jpg)
 
-知识讲解：[A2-03 声音与音乐](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-03%20%E5%A3%B0%E9%9F%B3%E4%B8%8E%E9%9F%B3%E4%B9%90.md)
+Knowledge note: [A2-03 Sound and Music](../../knowledge/A-Theory/A2-Directing/A2-03-Sound-and-Music.md)
 
-## 声音与音乐：战争耳鸣｜War Tinnitus（10-war-tinnitus，原创教学示意）
+## Sound and Music: War Tinnitus (10-war-tinnitus, original teaching illustration)
 
-![声音与音乐：战争耳鸣｜War Tinnitus（10-war-tinnitus，原创教学示意）](../assets/examples/photorealistic/sound-music/10-war-tinnitus.jpg)
+![Sound and Music: War Tinnitus (10-war-tinnitus, original teaching illustration)](../assets/examples/photorealistic/sound-music/10-war-tinnitus.jpg)
 
-知识讲解：[A2-03 声音与音乐](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-03%20%E5%A3%B0%E9%9F%B3%E4%B8%8E%E9%9F%B3%E4%B9%90.md)
+Knowledge note: [A2-03 Sound and Music](../../knowledge/A-Theory/A2-Directing/A2-03-Sound-and-Music.md)
 
-## 声音与音乐：深海压迫声｜Deep-Sea Pressure Sound（11-deep-sea-pressure，原创教学示意）
+## Sound and Music: Deep-Sea Pressure Sound (11-deep-sea-pressure, original teaching illustration)
 
-![声音与音乐：深海压迫声｜Deep-Sea Pressure Sound（11-deep-sea-pressure，原创教学示意）](../assets/examples/photorealistic/sound-music/11-deep-sea-pressure.jpg)
+![Sound and Music: Deep-Sea Pressure Sound (11-deep-sea-pressure, original teaching illustration)](../assets/examples/photorealistic/sound-music/11-deep-sea-pressure.jpg)
 
-知识讲解：[A2-03 声音与音乐](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-03%20%E5%A3%B0%E9%9F%B3%E4%B8%8E%E9%9F%B3%E4%B9%90.md)
+Knowledge note: [A2-03 Sound and Music](../../knowledge/A-Theory/A2-Directing/A2-03-Sound-and-Music.md)
 
-## 声音与音乐：机械低频｜Mechanical Low Frequency（12-mechanical-low-frequency，原创教学示意）
+## Sound and Music: Mechanical Low Frequency (12-mechanical-low-frequency, original teaching illustration)
 
-![声音与音乐：机械低频｜Mechanical Low Frequency（12-mechanical-low-frequency，原创教学示意）](../assets/examples/photorealistic/sound-music/12-mechanical-low-frequency.jpg)
+![Sound and Music: Mechanical Low Frequency (12-mechanical-low-frequency, original teaching illustration)](../assets/examples/photorealistic/sound-music/12-mechanical-low-frequency.jpg)
 
-知识讲解：[A2-03 声音与音乐](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-03%20%E5%A3%B0%E9%9F%B3%E4%B8%8E%E9%9F%B3%E4%B9%90.md)
+Knowledge note: [A2-03 Sound and Music](../../knowledge/A-Theory/A2-Directing/A2-03-Sound-and-Music.md)
 
-## 声音与音乐：AI声音设计｜AI Voice Design（13-ai-voice-design，原创教学示意）
+## Sound and Music: AI Voice Design (13-ai-voice-design, original teaching illustration)
 
-![声音与音乐：AI声音设计｜AI Voice Design（13-ai-voice-design，原创教学示意）](../assets/examples/photorealistic/sound-music/13-ai-voice-design.jpg)
+![Sound and Music: AI Voice Design (13-ai-voice-design, original teaching illustration)](../assets/examples/photorealistic/sound-music/13-ai-voice-design.jpg)
 
-知识讲解：[A2-03 声音与音乐](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-03%20%E5%A3%B0%E9%9F%B3%E4%B8%8E%E9%9F%B3%E4%B9%90.md)
+Knowledge note: [A2-03 Sound and Music](../../knowledge/A-Theory/A2-Directing/A2-03-Sound-and-Music.md)
 
-## 声音与音乐：广播声｜Broadcast Sound（14-broadcast-sound，原创教学示意）
+## Sound and Music: Broadcast Sound (14-broadcast-sound, original teaching illustration)
 
-![声音与音乐：广播声｜Broadcast Sound（14-broadcast-sound，原创教学示意）](../assets/examples/photorealistic/sound-music/14-broadcast-sound.jpg)
+![Sound and Music: Broadcast Sound (14-broadcast-sound, original teaching illustration)](../assets/examples/photorealistic/sound-music/14-broadcast-sound.jpg)
 
-知识讲解：[A2-03 声音与音乐](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-03%20%E5%A3%B0%E9%9F%B3%E4%B8%8E%E9%9F%B3%E4%B9%90.md)
+Knowledge note: [A2-03 Sound and Music](../../knowledge/A-Theory/A2-Directing/A2-03-Sound-and-Music.md)
 
-## 声音与音乐：警报声｜Alarm Sound（15-alarm-sound，原创教学示意）
+## Sound and Music: Alarm Sound (15-alarm-sound, original teaching illustration)
 
-![声音与音乐：警报声｜Alarm Sound（15-alarm-sound，原创教学示意）](../assets/examples/photorealistic/sound-music/15-alarm-sound.jpg)
+![Sound and Music: Alarm Sound (15-alarm-sound, original teaching illustration)](../assets/examples/photorealistic/sound-music/15-alarm-sound.jpg)
 
-知识讲解：[A2-03 声音与音乐](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-03%20%E5%A3%B0%E9%9F%B3%E4%B8%8E%E9%9F%B3%E4%B9%90.md)
+Knowledge note: [A2-03 Sound and Music](../../knowledge/A-Theory/A2-Directing/A2-03-Sound-and-Music.md)
 
-## 声音与音乐：雨声｜Rain Sound（16-rain-sound，原创教学示意）
+## Sound and Music: Rain Sound (16-rain-sound, original teaching illustration)
 
-![声音与音乐：雨声｜Rain Sound（16-rain-sound，原创教学示意）](../assets/examples/photorealistic/sound-music/16-rain-sound.jpg)
+![Sound and Music: Rain Sound (16-rain-sound, original teaching illustration)](../assets/examples/photorealistic/sound-music/16-rain-sound.jpg)
 
-知识讲解：[A2-03 声音与音乐](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-03%20%E5%A3%B0%E9%9F%B3%E4%B8%8E%E9%9F%B3%E4%B9%90.md)
+Knowledge note: [A2-03 Sound and Music](../../knowledge/A-Theory/A2-Directing/A2-03-Sound-and-Music.md)
 
-## 声音与音乐：海浪声｜Ocean Waves（17-ocean-waves，原创教学示意）
+## Sound and Music: Ocean Waves (17-ocean-waves, original teaching illustration)
 
-![声音与音乐：海浪声｜Ocean Waves（17-ocean-waves，原创教学示意）](../assets/examples/photorealistic/sound-music/17-ocean-waves.jpg)
+![Sound and Music: Ocean Waves (17-ocean-waves, original teaching illustration)](../assets/examples/photorealistic/sound-music/17-ocean-waves.jpg)
 
-知识讲解：[A2-03 声音与音乐](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-03%20%E5%A3%B0%E9%9F%B3%E4%B8%8E%E9%9F%B3%E4%B9%90.md)
+Knowledge note: [A2-03 Sound and Music](../../knowledge/A-Theory/A2-Directing/A2-03-Sound-and-Music.md)
 
-## 声音与音乐：金属摩擦｜Metal Scrape（18-metal-scrape，原创教学示意）
+## Sound and Music: Metal Scrape (18-metal-scrape, original teaching illustration)
 
-![声音与音乐：金属摩擦｜Metal Scrape（18-metal-scrape，原创教学示意）](../assets/examples/photorealistic/sound-music/18-metal-scrape.jpg)
+![Sound and Music: Metal Scrape (18-metal-scrape, original teaching illustration)](../assets/examples/photorealistic/sound-music/18-metal-scrape.jpg)
 
-知识讲解：[A2-03 声音与音乐](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-03%20%E5%A3%B0%E9%9F%B3%E4%B8%8E%E9%9F%B3%E4%B9%90.md)
+Knowledge note: [A2-03 Sound and Music](../../knowledge/A-Theory/A2-Directing/A2-03-Sound-and-Music.md)
 
-## 声音与音乐：液压声｜Hydraulic Sound（19-hydraulic-sound，原创教学示意）
+## Sound and Music: Hydraulic Sound (19-hydraulic-sound, original teaching illustration)
 
-![声音与音乐：液压声｜Hydraulic Sound（19-hydraulic-sound，原创教学示意）](../assets/examples/photorealistic/sound-music/19-hydraulic-sound.jpg)
+![Sound and Music: Hydraulic Sound (19-hydraulic-sound, original teaching illustration)](../assets/examples/photorealistic/sound-music/19-hydraulic-sound.jpg)
 
-知识讲解：[A2-03 声音与音乐](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-03%20%E5%A3%B0%E9%9F%B3%E4%B8%8E%E9%9F%B3%E4%B9%90.md)
+Knowledge note: [A2-03 Sound and Music](../../knowledge/A-Theory/A2-Directing/A2-03-Sound-and-Music.md)
 
-## 声音与音乐：爆炸后失聪｜Post-Blast Deafness（20-post-blast-deafness，原创教学示意）
+## Sound and Music: Post-Blast Deafness (20-post-blast-deafness, original teaching illustration)
 
-![声音与音乐：爆炸后失聪｜Post-Blast Deafness（20-post-blast-deafness，原创教学示意）](../assets/examples/photorealistic/sound-music/20-post-blast-deafness.jpg)
+![Sound and Music: Post-Blast Deafness (20-post-blast-deafness, original teaching illustration)](../assets/examples/photorealistic/sound-music/20-post-blast-deafness.jpg)
 
-知识讲解：[A2-03 声音与音乐](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-03%20%E5%A3%B0%E9%9F%B3%E4%B8%8E%E9%9F%B3%E4%B9%90.md)
+Knowledge note: [A2-03 Sound and Music](../../knowledge/A-Theory/A2-Directing/A2-03-Sound-and-Music.md)
 
-## 声音与音乐：人群噪声｜Crowd Noise（21-crowd-noise，原创教学示意）
+## Sound and Music: Crowd Noise (21-crowd-noise, original teaching illustration)
 
-![声音与音乐：人群噪声｜Crowd Noise（21-crowd-noise，原创教学示意）](../assets/examples/photorealistic/sound-music/21-crowd-noise.jpg)
+![Sound and Music: Crowd Noise (21-crowd-noise, original teaching illustration)](../assets/examples/photorealistic/sound-music/21-crowd-noise.jpg)
 
-知识讲解：[A2-03 声音与音乐](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-03%20%E5%A3%B0%E9%9F%B3%E4%B8%8E%E9%9F%B3%E4%B9%90.md)
+Knowledge note: [A2-03 Sound and Music](../../knowledge/A-Theory/A2-Directing/A2-03-Sound-and-Music.md)
 
-## 声音与音乐：远处战斗声｜Distant Battle Sound（22-distant-battle-sound，原创教学示意）
+## Sound and Music: Distant Battle Sound (22-distant-battle-sound, original teaching illustration)
 
-![声音与音乐：远处战斗声｜Distant Battle Sound（22-distant-battle-sound，原创教学示意）](../assets/examples/photorealistic/sound-music/22-distant-battle-sound.jpg)
+![Sound and Music: Distant Battle Sound (22-distant-battle-sound, original teaching illustration)](../assets/examples/photorealistic/sound-music/22-distant-battle-sound.jpg)
 
-知识讲解：[A2-03 声音与音乐](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-03%20%E5%A3%B0%E9%9F%B3%E4%B8%8E%E9%9F%B3%E4%B9%90.md)
+Knowledge note: [A2-03 Sound and Music](../../knowledge/A-Theory/A2-Directing/A2-03-Sound-and-Music.md)
 
-## 声音与音乐：画外声｜Offscreen Sound（23-offscreen-sound，原创教学示意）
+## Sound and Music: Offscreen Sound (23-offscreen-sound, original teaching illustration)
 
-![声音与音乐：画外声｜Offscreen Sound（23-offscreen-sound，原创教学示意）](../assets/examples/photorealistic/sound-music/23-offscreen-sound.jpg)
+![Sound and Music: Offscreen Sound (23-offscreen-sound, original teaching illustration)](../assets/examples/photorealistic/sound-music/23-offscreen-sound.jpg)
 
-知识讲解：[A2-03 声音与音乐](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-03%20%E5%A3%B0%E9%9F%B3%E4%B8%8E%E9%9F%B3%E4%B9%90.md)
+Knowledge note: [A2-03 Sound and Music](../../knowledge/A-Theory/A2-Directing/A2-03-Sound-and-Music.md)
 
-## 声音与音乐：旁白｜Voice-Over（24-voice-over，原创教学示意）
+## Sound and Music: Voice-Over (24-voice-over, original teaching illustration)
 
-![声音与音乐：旁白｜Voice-Over（24-voice-over，原创教学示意）](../assets/examples/photorealistic/sound-music/24-voice-over.jpg)
+![Sound and Music: Voice-Over (24-voice-over, original teaching illustration)](../assets/examples/photorealistic/sound-music/24-voice-over.jpg)
 
-知识讲解：[A2-03 声音与音乐](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-03%20%E5%A3%B0%E9%9F%B3%E4%B8%8E%E9%9F%B3%E4%B9%90.md)
+Knowledge note: [A2-03 Sound and Music](../../knowledge/A-Theory/A2-Directing/A2-03-Sound-and-Music.md)

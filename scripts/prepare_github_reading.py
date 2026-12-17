@@ -28,10 +28,10 @@ DESCRIPTIVE_NOTICE = re.compile(
     r"Source and reuse rights are pending verification\.\]\s*$"
 )
 MANIFEST_NOTICE = re.compile(
-    r"^\s*-\s*\*\*正文嵌入\*\*：`\[Image omitted from the public edition pending source and reuse-rights verification\.\]`\s*$"
+    r"^\s*-\s*\*\*Inline embed\*\*:\s*`\[Image omitted from the public edition pending source and reuse-rights verification\.\]`\s*$"
 )
 HEADING = re.compile(r"^(#{1,6})\s+\S")
-PUBLIC_NOTE_MARKER = "> **公开图像说明：**"
+PUBLIC_NOTE_MARKER = "> **Public image notice:**"
 
 
 @dataclass(frozen=True)
@@ -44,58 +44,58 @@ class PublicVisual:
 
 PUBLIC_VISUALS = (
     PublicVisual(
-        "knowledge/A-理论层/A1-摄影组/A1-01 景别系统.md",
-        "## 八级景别合同（统一记录字段）",
+        "knowledge/A-Theory/A1-Cinematography/A1-01-Shot-Scale-System.md",
+        "## Eight-Level Shot Scale Contract",
         "shot-scale-ladder.svg",
-        "人物在八种景别中的画面占比递进示意",
+        "Progressive diagram of a human subject's frame proportion across eight shot scales",
     ),
     PublicVisual(
-        "knowledge/A-理论层/A1-摄影组/A1-02 镜头角度系统.md",
-        "### 机位方位罗盘",
+        "knowledge/A-Theory/A1-Cinematography/A1-02-Camera-Angle-System.md",
+        "### Camera Azimuth Compass",
         "camera-coordinate-system.svg",
-        "摄影机高度、俯仰、横滚与方位角坐标示意",
+        "Coordinate diagram of camera height, pitch, roll, and azimuth angle",
     ),
     PublicVisual(
-        "knowledge/A-理论层/A2-导演组/A2-01 调度与场面调度.md",
-        "## AI分镜必须走“双通道”",
+        "knowledge/A-Theory/A2-Directing/A2-01-Blocking-and-Mise-en-Scene.md",
+        "## AI Storyboarding Must Use a \"Dual-Channel\" Approach",
         "blocking-dual-channel.svg",
-        "人物世界坐标与摄影机画面投影的双通道调度示意",
+        "Dual-channel blocking diagram separating world-space coordinates from camera-frame projection",
     ),
     PublicVisual(
-        "knowledge/A-理论层/A3-编剧组/A3-10 结构压力链：六节点升级.md",
-        "## 六节点压力链",
+        "knowledge/A-Theory/A3-Screenwriting/A3-10-Structural-Pressure-Chain-Six-Node-Escalation.md",
+        "## The Six-Node Pressure Chain",
         "story-pressure-chain.svg",
-        "六节点剧情压力链从缺口到不可逆选择的递进示意",
+        "Six-node dramatic pressure chain progressing from deficiency to irreversible choice",
     ),
     PublicVisual(
-        "knowledge/B-实战层/B2-提示词工程组/B2-02 四步工作流程.md",
-        "## 四步流程总览",
+        "knowledge/B-Practice/B2-Prompt-Engineering/B2-02-Four-Step-Workflow.md",
+        "## Four-Step Workflow Overview",
         "prompt-four-step.svg",
-        "提示词从意图、拆解、组装到审核退回的四步流程",
+        "Four-step prompt workflow from intent and decomposition to assembly and review return",
     ),
     PublicVisual(
-        "knowledge/C-审核与验收层/C1-01 状态与证据等级.md",
-        "## 先分开四类事实",
+        "knowledge/C-Review-and-Acceptance/C1-01-Status-and-Evidence-Levels.md",
+        "## First Separate Four Classes of Fact",
         "evidence-ladder.svg",
-        "结构、内容、真实结果与审核接受的证据等级阶梯",
+        "Evidence-level ladder separating structure, content, real output, and reviewer acceptance",
     ),
     PublicVisual(
-        "knowledge/C-审核与验收层/C1-03 失败定位与定向退回.md",
-        "# 失败定位与定向退回",
+        "knowledge/C-Review-and-Acceptance/C1-03-Failure-Localization-and-Directed-Return.md",
+        "# Failure Localization and Directed Return",
         "review-return-loop.svg",
-        "审核失败后退回最早断裂决策并重新验证的闭环",
+        "Closed-loop review return back to the earliest broken decision for re-verification",
     ),
     PublicVisual(
-        "knowledge/C-审核与验收层/C1-04 AI影视成品五门验收.md",
-        "# AI影视成品五门验收",
+        "knowledge/C-Review-and-Acceptance/C1-04-AI-Film-Five-Gate-Acceptance.md",
+        "# Five-Gate Acceptance Check for AI Film Deliverables",
         "five-gate-film-check.svg",
-        "AI影视成品的故事、连续性、视觉、时间声音与交付五门验收",
+        "Five-gate AI film acceptance check covering story, continuity, visuals, time and sound, and delivery",
     ),
     PublicVisual(
-        "knowledge/C-审核与验收层/C1-06 知识与图片公开过闸.md",
-        "# 知识与图片公开过闸",
+        "knowledge/C-Review-and-Acceptance/C1-06-Public-Knowledge-and-Image-Release-Gate.md",
+        "# Public Knowledge and Image Release Gate",
         "public-image-gate.svg",
-        "公开图片从作者、隐私、用途、登记到发布的五项过闸流程",
+        "Five-step public image release gate covering authorship, privacy, purpose, manifest registration, and publication",
     ),
 )
 
@@ -146,8 +146,8 @@ def add_page_rights_note(path: Path, lines: list[str]) -> list[str]:
         return lines
     register = relative_link(path, VISUAL_REGISTER)
     note = (
-        f"{PUBLIC_NOTE_MARKER} 本库教学图已公开，图片性质与来源按登记说明使用。"
-        f"详见 [视觉资产登记]({register})。"
+        f"{PUBLIC_NOTE_MARKER} Teaching illustrations in this library are publicly released; "
+        f"see [Visual Asset Register]({register}) for scope and provenance."
     )
     for index, line in enumerate(lines):
         if line.startswith("# "):
@@ -163,8 +163,8 @@ def clean_note(path: Path, text: str) -> tuple[str, dict[str, int]]:
         descriptive = DESCRIPTIVE_NOTICE.match(line)
         if descriptive:
             description = descriptive.group(1).strip()
-            punctuation = "" if description.endswith(("。", "！", "？", ".", "!", "?")) else "。"
-            output.append(f"> **文字化视觉示例：** {description}{punctuation}")
+            punctuation = "" if description.endswith((".", "!", "?")) else "."
+            output.append(f"> **Textual visual example:** {description}{punctuation}")
             stats["descriptive"] += 1
             affected = True
             continue
@@ -173,7 +173,7 @@ def clean_note(path: Path, text: str) -> tuple[str, dict[str, int]]:
             affected = True
             continue
         if MANIFEST_NOTICE.match(line):
-            output.append("- **公开版图像状态**：源图未进入公开仓库，正文不保留逐图占位。")
+            output.append("- **Public edition image status**: Source images are managed via the public visual register.")
             stats["manifest"] += 1
             affected = True
             continue

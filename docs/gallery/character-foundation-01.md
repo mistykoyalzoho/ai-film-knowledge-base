@@ -1,39 +1,39 @@
 # character-foundation · 1—6
 
-[全部主题](../IMAGE_GALLERY.md) · [首页](../../README.md)
+[All topics](../IMAGE_GALLERY.md) · [Home](../../README.md)
 
-## 人物成立法则：欲望｜他要什么（01-desire，原创教学示意）
+## Character Foundation Rules: Desire - What They Want (01-desire, original teaching illustration)
 
-![人物成立法则：欲望｜他要什么（01-desire，原创教学示意）](../assets/examples/photorealistic/character-foundation/01-desire.jpg)
+![Character Foundation Rules: Desire - What They Want (01-desire, original teaching illustration)](../assets/examples/photorealistic/character-foundation/01-desire.jpg)
 
-知识讲解：[A3-06 人物成立法则](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-06%20%E4%BA%BA%E7%89%A9%E6%88%90%E7%AB%8B%E6%B3%95%E5%88%99.md)
+Knowledge note: [A3-06 Character Foundation Principles](../../knowledge/A-Theory/A3-Screenwriting/A3-06-Character-Foundation-Principles.md)
 
-## 人物成立法则：恐惧｜最怕什么发生（02-fear，原创教学示意）
+## Character Foundation Principles: Fear | What They Fear Most Happening (02-fear, original teaching illustration)
 
-![人物成立法则：恐惧｜最怕什么发生（02-fear，原创教学示意）](../assets/examples/photorealistic/character-foundation/02-fear.jpg)
+![Character Foundation Principles: Fear | What They Fear Most Happening (02-fear, original teaching illustration)](../assets/examples/photorealistic/character-foundation/02-fear.jpg)
 
-知识讲解：[A3-06 人物成立法则](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-06%20%E4%BA%BA%E7%89%A9%E6%88%90%E7%AB%8B%E6%B3%95%E5%88%99.md)
+Knowledge note: [A3-06 Character Foundation Principles](../../knowledge/A-Theory/A3-Screenwriting/A3-06-Character-Foundation-Principles.md)
 
-## 人物成立法则：缺陷｜制造什么后果（03-defect-consequence，原创教学示意）
+## Character Foundation Principles: Flaw | What Consequences It Causes (03-defect-consequence, original teaching illustration)
 
-![人物成立法则：缺陷｜制造什么后果（03-defect-consequence，原创教学示意）](../assets/examples/photorealistic/character-foundation/03-defect-consequence.jpg)
+![Character Foundation Principles: Flaw | What Consequences It Causes (03-defect-consequence, original teaching illustration)](../assets/examples/photorealistic/character-foundation/03-defect-consequence.jpg)
 
-知识讲解：[A3-06 人物成立法则](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-06%20%E4%BA%BA%E7%89%A9%E6%88%90%E7%AB%8B%E6%B3%95%E5%88%99.md)
+Knowledge note: [A3-06 Character Foundation Principles](../../knowledge/A-Theory/A3-Screenwriting/A3-06-Character-Foundation-Principles.md)
 
-## 人物成立法则：选择｜被迫舍弃什么（04-forced-choice，原创教学示意）
+## Character Foundation Principles: Choice | What They Are Forced to Give Up (04-forced-choice, original teaching illustration)
 
-![人物成立法则：选择｜被迫舍弃什么（04-forced-choice，原创教学示意）](../assets/examples/photorealistic/character-foundation/04-forced-choice.jpg)
+![Character Foundation Principles: Choice | What They Are Forced to Give Up (04-forced-choice, original teaching illustration)](../assets/examples/photorealistic/character-foundation/04-forced-choice.jpg)
 
-知识讲解：[A3-06 人物成立法则](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-06%20%E4%BA%BA%E7%89%A9%E6%88%90%E7%AB%8B%E6%B3%95%E5%88%99.md)
+Knowledge note: [A3-06 Character Foundation Principles](../../knowledge/A-Theory/A3-Screenwriting/A3-06-Character-Foundation-Principles.md)
 
-## 人物成立法则：开掘人物的第一个问题（05-sacrifice-boundary，原创教学示意）
+## Character Foundation Principles: The First Question for Digging Into a Character (05-sacrifice-boundary, original teaching illustration)
 
-![人物成立法则：开掘人物的第一个问题（05-sacrifice-boundary，原创教学示意）](../assets/examples/photorealistic/character-foundation/05-sacrifice-boundary.jpg)
+![Character Foundation Principles: The First Question for Digging Into a Character (05-sacrifice-boundary, original teaching illustration)](../assets/examples/photorealistic/character-foundation/05-sacrifice-boundary.jpg)
 
-知识讲解：[A3-06 人物成立法则](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-06%20%E4%BA%BA%E7%89%A9%E6%88%90%E7%AB%8B%E6%B3%95%E5%88%99.md)
+Knowledge note: [A3-06 Character Foundation Principles](../../knowledge/A-Theory/A3-Screenwriting/A3-06-Character-Foundation-Principles.md)
 
-## 人物成立法则：避坑（06-action-not-label，原创教学示意）
+## Character Foundation Principles: Pitfalls to Avoid (06-action-not-label, original teaching illustration)
 
-![人物成立法则：避坑（06-action-not-label，原创教学示意）](../assets/examples/photorealistic/character-foundation/06-action-not-label.jpg)
+![Character Foundation Principles: Pitfalls to Avoid (06-action-not-label, original teaching illustration)](../assets/examples/photorealistic/character-foundation/06-action-not-label.jpg)
 
-知识讲解：[A3-06 人物成立法则](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-06%20%E4%BA%BA%E7%89%A9%E6%88%90%E7%AB%8B%E6%B3%95%E5%88%99.md)
+Knowledge note: [A3-06 Character Foundation Principles](../../knowledge/A-Theory/A3-Screenwriting/A3-06-Character-Foundation-Principles.md)

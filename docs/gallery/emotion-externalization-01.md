@@ -1,141 +1,141 @@
 # emotion-externalization · 1—23
 
-[全部主题](../IMAGE_GALLERY.md) · [首页](../../README.md)
+[All topics](../IMAGE_GALLERY.md) · [Home](../../README.md)
 
-## 情绪外化：动作与物件：很痛苦 → 杯子反复放不稳（01-translate-pain-cup，原创教学示意）
+## Emotion Externalization: Actions and Objects: Deep Pain -> Repeatedly Failing to Set the Cup Steady (01-translate-pain-cup, original teaching illustration)
 
-![情绪外化：动作与物件：很痛苦 → 杯子反复放不稳（01-translate-pain-cup，原创教学示意）](../assets/examples/photorealistic/emotion-externalization/01-translate-pain-cup.jpg)
+![Emotion Externalization: Actions and Objects: Deep Pain -> Repeatedly Failing to Set the Cup Steady (01-translate-pain-cup, original teaching illustration)](../assets/examples/photorealistic/emotion-externalization/01-translate-pain-cup.jpg)
 
-知识讲解：[A3-16 情绪外化：动作与物件](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-16%20%E6%83%85%E7%BB%AA%E5%A4%96%E5%8C%96%EF%BC%9A%E5%8A%A8%E4%BD%9C%E4%B8%8E%E7%89%A9%E4%BB%B6.md)
+Knowledge note: [A3-16 Emotion Externalization: Actions and Props](../../knowledge/A-Theory/A3-Screenwriting/A3-16-Emotion-Externalization-Actions-and-Props.md)
 
-## 情绪外化：动作与物件：很紧张 → 打火机始终没按到底（02-translate-nervous-lighter，原创教学示意）
+## Emotion Externalization: Actions and Objects: Extreme Nervousness -> Failing to Press the Lighter All the Way Down (02-translate-nervous-lighter, original teaching illustration)
 
-![情绪外化：动作与物件：很紧张 → 打火机始终没按到底（02-translate-nervous-lighter，原创教学示意）](../assets/examples/photorealistic/emotion-externalization/02-translate-nervous-lighter.jpg)
+![Emotion Externalization: Actions and Objects: Extreme Nervousness -> Failing to Press the Lighter All the Way Down (02-translate-nervous-lighter, original teaching illustration)](../assets/examples/photorealistic/emotion-externalization/02-translate-nervous-lighter.jpg)
 
-知识讲解：[A3-16 情绪外化：动作与物件](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-16%20%E6%83%85%E7%BB%AA%E5%A4%96%E5%8C%96%EF%BC%9A%E5%8A%A8%E4%BD%9C%E4%B8%8E%E7%89%A9%E4%BB%B6.md)
+Knowledge note: [A3-16 Emotion Externalization: Actions and Props](../../knowledge/A-Theory/A3-Screenwriting/A3-16-Emotion-Externalization-Actions-and-Props.md)
 
-## 情绪外化：动作与物件：很生气 → 把咖啡推远（03-translate-anger-coffee，原创教学示意）
+## Emotion Externalization: Actions and Objects: Anger -> Pushing the Coffee Away (03-translate-anger-coffee, original teaching illustration)
 
-![情绪外化：动作与物件：很生气 → 把咖啡推远（03-translate-anger-coffee，原创教学示意）](../assets/examples/photorealistic/emotion-externalization/03-translate-anger-coffee.jpg)
+![Emotion Externalization: Actions and Objects: Anger -> Pushing the Coffee Away (03-translate-anger-coffee, original teaching illustration)](../assets/examples/photorealistic/emotion-externalization/03-translate-anger-coffee.jpg)
 
-知识讲解：[A3-16 情绪外化：动作与物件](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-16%20%E6%83%85%E7%BB%AA%E5%A4%96%E5%8C%96%EF%BC%9A%E5%8A%A8%E4%BD%9C%E4%B8%8E%E7%89%A9%E4%BB%B6.md)
+Knowledge note: [A3-16 Emotion Externalization: Actions and Props](../../knowledge/A-Theory/A3-Screenwriting/A3-16-Emotion-Externalization-Actions-and-Props.md)
 
-## 情绪外化：动作与物件：崩溃了 → 手机翻扣又翻回（04-translate-collapse-phone，原创教学示意）
+## Emotion Externalization: Actions and Objects: Breakdown -> Flipping the Phone Face Down and Back Up Again (04-translate-collapse-phone, original teaching illustration)
 
-![情绪外化：动作与物件：崩溃了 → 手机翻扣又翻回（04-translate-collapse-phone，原创教学示意）](../assets/examples/photorealistic/emotion-externalization/04-translate-collapse-phone.jpg)
+![Emotion Externalization: Actions and Objects: Breakdown -> Flipping the Phone Face Down and Back Up Again (04-translate-collapse-phone, original teaching illustration)](../assets/examples/photorealistic/emotion-externalization/04-translate-collapse-phone.jpg)
 
-知识讲解：[A3-16 情绪外化：动作与物件](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-16%20%E6%83%85%E7%BB%AA%E5%A4%96%E5%8C%96%EF%BC%9A%E5%8A%A8%E4%BD%9C%E4%B8%8E%E7%89%A9%E4%BB%B6.md)
+Knowledge note: [A3-16 Emotion Externalization: Actions and Props](../../knowledge/A-Theory/A3-Screenwriting/A3-16-Emotion-Externalization-Actions-and-Props.md)
 
-## 情绪外化：动作与物件：很压抑 → 环境各处失常（05-translate-oppressive-room，原创教学示意）
+## Emotion Externalization: Actions and Objects: Oppressive Dread -> Subtle Disorders Across the Room (05-translate-oppressive-room, original teaching illustration)
 
-![情绪外化：动作与物件：很压抑 → 环境各处失常（05-translate-oppressive-room，原创教学示意）](../assets/examples/photorealistic/emotion-externalization/05-translate-oppressive-room.jpg)
+![Emotion Externalization: Actions and Objects: Oppressive Dread -> Subtle Disorders Across the Room (05-translate-oppressive-room, original teaching illustration)](../assets/examples/photorealistic/emotion-externalization/05-translate-oppressive-room.jpg)
 
-知识讲解：[A3-16 情绪外化：动作与物件](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-16%20%E6%83%85%E7%BB%AA%E5%A4%96%E5%8C%96%EF%BC%9A%E5%8A%A8%E4%BD%9C%E4%B8%8E%E7%89%A9%E4%BB%B6.md)
+Knowledge note: [A3-16 Emotion Externalization: Actions and Props](../../knowledge/A-Theory/A3-Screenwriting/A3-16-Emotion-Externalization-Actions-and-Props.md)
 
-## 情绪外化：动作与物件：关系破裂 → 两把钥匙分开（06-translate-broken-relationship-keys，原创教学示意）
+## Emotion Externalization: Actions and Objects: Broken Relationship -> Two Keys Separated (06-translate-broken-relationship-keys, original teaching illustration)
 
-![情绪外化：动作与物件：关系破裂 → 两把钥匙分开（06-translate-broken-relationship-keys，原创教学示意）](../assets/examples/photorealistic/emotion-externalization/06-translate-broken-relationship-keys.jpg)
+![Emotion Externalization: Actions and Objects: Broken Relationship -> Two Keys Separated (06-translate-broken-relationship-keys, original teaching illustration)](../assets/examples/photorealistic/emotion-externalization/06-translate-broken-relationship-keys.jpg)
 
-知识讲解：[A3-16 情绪外化：动作与物件](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-16%20%E6%83%85%E7%BB%AA%E5%A4%96%E5%8C%96%EF%BC%9A%E5%8A%A8%E4%BD%9C%E4%B8%8E%E7%89%A9%E4%BB%B6.md)
+Knowledge note: [A3-16 Emotion Externalization: Actions and Props](../../knowledge/A-Theory/A3-Screenwriting/A3-16-Emotion-Externalization-Actions-and-Props.md)
 
-## 情绪外化：动作与物件：犹豫／挣扎（07-action-hesitation-report，原创教学示意）
+## Emotion Externalization: Actions and Objects: Hesitation / Struggle (07-action-hesitation-report, original teaching illustration)
 
-![情绪外化：动作与物件：犹豫／挣扎（07-action-hesitation-report，原创教学示意）](../assets/examples/photorealistic/emotion-externalization/07-action-hesitation-report.jpg)
+![Emotion Externalization: Actions and Objects: Hesitation / Struggle (07-action-hesitation-report, original teaching illustration)](../assets/examples/photorealistic/emotion-externalization/07-action-hesitation-report.jpg)
 
-知识讲解：[A3-16 情绪外化：动作与物件](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-16%20%E6%83%85%E7%BB%AA%E5%A4%96%E5%8C%96%EF%BC%9A%E5%8A%A8%E4%BD%9C%E4%B8%8E%E7%89%A9%E4%BB%B6.md)
+Knowledge note: [A3-16 Emotion Externalization: Actions and Props](../../knowledge/A-Theory/A3-Screenwriting/A3-16-Emotion-Externalization-Actions-and-Props.md)
 
-## 情绪外化：动作与物件：后悔（08-action-regret-cup，原创教学示意）
+## Emotion Externalization: Actions and Objects: Regret (08-action-regret-cup, original teaching illustration)
 
-![情绪外化：动作与物件：后悔（08-action-regret-cup，原创教学示意）](../assets/examples/photorealistic/emotion-externalization/08-action-regret-cup.jpg)
+![Emotion Externalization: Actions and Objects: Regret (08-action-regret-cup, original teaching illustration)](../assets/examples/photorealistic/emotion-externalization/08-action-regret-cup.jpg)
 
-知识讲解：[A3-16 情绪外化：动作与物件](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-16%20%E6%83%85%E7%BB%AA%E5%A4%96%E5%8C%96%EF%BC%9A%E5%8A%A8%E4%BD%9C%E4%B8%8E%E7%89%A9%E4%BB%B6.md)
+Knowledge note: [A3-16 Emotion Externalization: Actions and Props](../../knowledge/A-Theory/A3-Screenwriting/A3-16-Emotion-Externalization-Actions-and-Props.md)
 
-## 情绪外化：动作与物件：暗下决心（09-action-decision-water，原创教学示意）
+## Emotion Externalization: Actions and Objects: Quiet Resolve (09-action-decision-water, original teaching illustration)
 
-![情绪外化：动作与物件：暗下决心（09-action-decision-water，原创教学示意）](../assets/examples/photorealistic/emotion-externalization/09-action-decision-water.jpg)
+![Emotion Externalization: Actions and Objects: Quiet Resolve (09-action-decision-water, original teaching illustration)](../assets/examples/photorealistic/emotion-externalization/09-action-decision-water.jpg)
 
-知识讲解：[A3-16 情绪外化：动作与物件](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-16%20%E6%83%85%E7%BB%AA%E5%A4%96%E5%8C%96%EF%BC%9A%E5%8A%A8%E4%BD%9C%E4%B8%8E%E7%89%A9%E4%BB%B6.md)
+Knowledge note: [A3-16 Emotion Externalization: Actions and Props](../../knowledge/A-Theory/A3-Screenwriting/A3-16-Emotion-Externalization-Actions-and-Props.md)
 
-## 情绪外化：动作与物件：不安（10-action-unease-door，原创教学示意）
+## Emotion Externalization: Actions and Objects: Unease (10-action-unease-door, original teaching illustration)
 
-![情绪外化：动作与物件：不安（10-action-unease-door，原创教学示意）](../assets/examples/photorealistic/emotion-externalization/10-action-unease-door.jpg)
+![Emotion Externalization: Actions and Objects: Unease (10-action-unease-door, original teaching illustration)](../assets/examples/photorealistic/emotion-externalization/10-action-unease-door.jpg)
 
-知识讲解：[A3-16 情绪外化：动作与物件](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-16%20%E6%83%85%E7%BB%AA%E5%A4%96%E5%8C%96%EF%BC%9A%E5%8A%A8%E4%BD%9C%E4%B8%8E%E7%89%A9%E4%BB%B6.md)
+Knowledge note: [A3-16 Emotion Externalization: Actions and Props](../../knowledge/A-Theory/A3-Screenwriting/A3-16-Emotion-Externalization-Actions-and-Props.md)
 
-## 情绪外化：动作与物件：释怀（11-action-release-amulet，原创教学示意）
+## Emotion Externalization: Actions and Objects: Letting Go (11-action-release-amulet, original teaching illustration)
 
-![情绪外化：动作与物件：释怀（11-action-release-amulet，原创教学示意）](../assets/examples/photorealistic/emotion-externalization/11-action-release-amulet.jpg)
+![Emotion Externalization: Actions and Objects: Letting Go (11-action-release-amulet, original teaching illustration)](../assets/examples/photorealistic/emotion-externalization/11-action-release-amulet.jpg)
 
-知识讲解：[A3-16 情绪外化：动作与物件](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-16%20%E6%83%85%E7%BB%AA%E5%A4%96%E5%8C%96%EF%BC%9A%E5%8A%A8%E4%BD%9C%E4%B8%8E%E7%89%A9%E4%BB%B6.md)
+Knowledge note: [A3-16 Emotion Externalization: Actions and Props](../../knowledge/A-Theory/A3-Screenwriting/A3-16-Emotion-Externalization-Actions-and-Props.md)
 
-## 情绪外化：动作与物件：注意力的变化（12-action-attention-tea，原创教学示意）
+## Emotion Externalization: Actions and Objects: Shift in Attention (12-action-attention-tea, original teaching illustration)
 
-![情绪外化：动作与物件：注意力的变化（12-action-attention-tea，原创教学示意）](../assets/examples/photorealistic/emotion-externalization/12-action-attention-tea.jpg)
+![Emotion Externalization: Actions and Objects: Shift in Attention (12-action-attention-tea, original teaching illustration)](../assets/examples/photorealistic/emotion-externalization/12-action-attention-tea.jpg)
 
-知识讲解：[A3-16 情绪外化：动作与物件](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-16%20%E6%83%85%E7%BB%AA%E5%A4%96%E5%8C%96%EF%BC%9A%E5%8A%A8%E4%BD%9C%E4%B8%8E%E7%89%A9%E4%BB%B6.md)
+Knowledge note: [A3-16 Emotion Externalization: Actions and Props](../../knowledge/A-Theory/A3-Screenwriting/A3-16-Emotion-Externalization-Actions-and-Props.md)
 
-## 情绪外化：动作与物件：用一个物件细节替代形容词（13-detail-price-tag，原创教学示意）
+## Emotion Externalization: Actions and Objects: Replacing an Adjective with an Object Detail (13-detail-price-tag, original teaching illustration)
 
-![情绪外化：动作与物件：用一个物件细节替代形容词（13-detail-price-tag，原创教学示意）](../assets/examples/photorealistic/emotion-externalization/13-detail-price-tag.jpg)
+![Emotion Externalization: Actions and Objects: Replacing an Adjective with an Object Detail (13-detail-price-tag, original teaching illustration)](../assets/examples/photorealistic/emotion-externalization/13-detail-price-tag.jpg)
 
-知识讲解：[A3-16 情绪外化：动作与物件](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-16%20%E6%83%85%E7%BB%AA%E5%A4%96%E5%8C%96%EF%BC%9A%E5%8A%A8%E4%BD%9C%E4%B8%8E%E7%89%A9%E4%BB%B6.md)
+Knowledge note: [A3-16 Emotion Externalization: Actions and Props](../../knowledge/A-Theory/A3-Screenwriting/A3-16-Emotion-Externalization-Actions-and-Props.md)
 
-## 情绪外化：动作与物件：用一个动作细节替代形容词（14-detail-straighten-frame，原创教学示意）
+## Emotion Externalization: Actions and Objects: Replacing an Adjective with an Action Detail (14-detail-straighten-frame, original teaching illustration)
 
-![情绪外化：动作与物件：用一个动作细节替代形容词（14-detail-straighten-frame，原创教学示意）](../assets/examples/photorealistic/emotion-externalization/14-detail-straighten-frame.jpg)
+![Emotion Externalization: Actions and Objects: Replacing an Adjective with an Action Detail (14-detail-straighten-frame, original teaching illustration)](../assets/examples/photorealistic/emotion-externalization/14-detail-straighten-frame.jpg)
 
-知识讲解：[A3-16 情绪外化：动作与物件](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-16%20%E6%83%85%E7%BB%AA%E5%A4%96%E5%8C%96%EF%BC%9A%E5%8A%A8%E4%BD%9C%E4%B8%8E%E7%89%A9%E4%BB%B6.md)
+Knowledge note: [A3-16 Emotion Externalization: Actions and Props](../../knowledge/A-Theory/A3-Screenwriting/A3-16-Emotion-Externalization-Actions-and-Props.md)
 
-## 情绪外化：动作与物件：想念（15-object-missing-old-item，原创教学示意）
+## Emotion Externalization: Actions and Objects: Longing (15-object-missing-old-item, original teaching illustration)
 
-![情绪外化：动作与物件：想念（15-object-missing-old-item，原创教学示意）](../assets/examples/photorealistic/emotion-externalization/15-object-missing-old-item.jpg)
+![Emotion Externalization: Actions and Objects: Longing (15-object-missing-old-item, original teaching illustration)](../assets/examples/photorealistic/emotion-externalization/15-object-missing-old-item.jpg)
 
-知识讲解：[A3-16 情绪外化：动作与物件](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-16%20%E6%83%85%E7%BB%AA%E5%A4%96%E5%8C%96%EF%BC%9A%E5%8A%A8%E4%BD%9C%E4%B8%8E%E7%89%A9%E4%BB%B6.md)
+Knowledge note: [A3-16 Emotion Externalization: Actions and Props](../../knowledge/A-Theory/A3-Screenwriting/A3-16-Emotion-Externalization-Actions-and-Props.md)
 
-## 情绪外化：动作与物件：愤怒（16-object-anger-can，原创教学示意）
+## Emotion Externalization: Actions and Objects: Anger (16-object-anger-can, original teaching illustration)
 
-![情绪外化：动作与物件：愤怒（16-object-anger-can，原创教学示意）](../assets/examples/photorealistic/emotion-externalization/16-object-anger-can.jpg)
+![Emotion Externalization: Actions and Objects: Anger (16-object-anger-can, original teaching illustration)](../assets/examples/photorealistic/emotion-externalization/16-object-anger-can.jpg)
 
-知识讲解：[A3-16 情绪外化：动作与物件](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-16%20%E6%83%85%E7%BB%AA%E5%A4%96%E5%8C%96%EF%BC%9A%E5%8A%A8%E4%BD%9C%E4%B8%8E%E7%89%A9%E4%BB%B6.md)
+Knowledge note: [A3-16 Emotion Externalization: Actions and Props](../../knowledge/A-Theory/A3-Screenwriting/A3-16-Emotion-Externalization-Actions-and-Props.md)
 
-## 情绪外化：动作与物件：犹豫（17-object-hesitation-ring，原创教学示意）
+## Emotion Externalization: Actions and Objects: Hesitation (17-object-hesitation-ring, original teaching illustration)
 
-![情绪外化：动作与物件：犹豫（17-object-hesitation-ring，原创教学示意）](../assets/examples/photorealistic/emotion-externalization/17-object-hesitation-ring.jpg)
+![Emotion Externalization: Actions and Objects: Hesitation (17-object-hesitation-ring, original teaching illustration)](../assets/examples/photorealistic/emotion-externalization/17-object-hesitation-ring.jpg)
 
-知识讲解：[A3-16 情绪外化：动作与物件](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-16%20%E6%83%85%E7%BB%AA%E5%A4%96%E5%8C%96%EF%BC%9A%E5%8A%A8%E4%BD%9C%E4%B8%8E%E7%89%A9%E4%BB%B6.md)
+Knowledge note: [A3-16 Emotion Externalization: Actions and Props](../../knowledge/A-Theory/A3-Screenwriting/A3-16-Emotion-Externalization-Actions-and-Props.md)
 
-## 情绪外化：动作与物件：告别（18-object-farewell-leave-item，原创教学示意）
+## Emotion Externalization: Actions and Objects: Farewell (18-object-farewell-leave-item, original teaching illustration)
 
-![情绪外化：动作与物件：告别（18-object-farewell-leave-item，原创教学示意）](../assets/examples/photorealistic/emotion-externalization/18-object-farewell-leave-item.jpg)
+![Emotion Externalization: Actions and Objects: Farewell (18-object-farewell-leave-item, original teaching illustration)](../assets/examples/photorealistic/emotion-externalization/18-object-farewell-leave-item.jpg)
 
-知识讲解：[A3-16 情绪外化：动作与物件](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-16%20%E6%83%85%E7%BB%AA%E5%A4%96%E5%8C%96%EF%BC%9A%E5%8A%A8%E4%BD%9C%E4%B8%8E%E7%89%A9%E4%BB%B6.md)
+Knowledge note: [A3-16 Emotion Externalization: Actions and Props](../../knowledge/A-Theory/A3-Screenwriting/A3-16-Emotion-Externalization-Actions-and-Props.md)
 
-## 情绪外化：动作与物件：原谅（19-object-forgiveness-repair，原创教学示意）
+## Emotion Externalization: Actions and Objects: Forgiveness (19-object-forgiveness-repair, original teaching illustration)
 
-![情绪外化：动作与物件：原谅（19-object-forgiveness-repair，原创教学示意）](../assets/examples/photorealistic/emotion-externalization/19-object-forgiveness-repair.jpg)
+![Emotion Externalization: Actions and Objects: Forgiveness (19-object-forgiveness-repair, original teaching illustration)](../assets/examples/photorealistic/emotion-externalization/19-object-forgiveness-repair.jpg)
 
-知识讲解：[A3-16 情绪外化：动作与物件](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-16%20%E6%83%85%E7%BB%AA%E5%A4%96%E5%8C%96%EF%BC%9A%E5%8A%A8%E4%BD%9C%E4%B8%8E%E7%89%A9%E4%BB%B6.md)
+Knowledge note: [A3-16 Emotion Externalization: Actions and Props](../../knowledge/A-Theory/A3-Screenwriting/A3-16-Emotion-Externalization-Actions-and-Props.md)
 
-## 情绪外化：动作与物件：恐惧（20-object-fear-check-lock，原创教学示意）
+## Emotion Externalization: Actions and Objects: Fear (20-object-fear-check-lock, original teaching illustration)
 
-![情绪外化：动作与物件：恐惧（20-object-fear-check-lock，原创教学示意）](../assets/examples/photorealistic/emotion-externalization/20-object-fear-check-lock.jpg)
+![Emotion Externalization: Actions and Objects: Fear (20-object-fear-check-lock, original teaching illustration)](../assets/examples/photorealistic/emotion-externalization/20-object-fear-check-lock.jpg)
 
-知识讲解：[A3-16 情绪外化：动作与物件](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-16%20%E6%83%85%E7%BB%AA%E5%A4%96%E5%8C%96%EF%BC%9A%E5%8A%A8%E4%BD%9C%E4%B8%8E%E7%89%A9%E4%BB%B6.md)
+Knowledge note: [A3-16 Emotion Externalization: Actions and Props](../../knowledge/A-Theory/A3-Screenwriting/A3-16-Emotion-Externalization-Actions-and-Props.md)
 
-## 情绪外化：动作与物件：羞耻（21-object-shame-hide-badge，原创教学示意）
+## Emotion Externalization: Actions and Objects: Shame (21-object-shame-hide-badge, original teaching illustration)
 
-![情绪外化：动作与物件：羞耻（21-object-shame-hide-badge，原创教学示意）](../assets/examples/photorealistic/emotion-externalization/21-object-shame-hide-badge.jpg)
+![Emotion Externalization: Actions and Objects: Shame (21-object-shame-hide-badge, original teaching illustration)](../assets/examples/photorealistic/emotion-externalization/21-object-shame-hide-badge.jpg)
 
-知识讲解：[A3-16 情绪外化：动作与物件](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-16%20%E6%83%85%E7%BB%AA%E5%A4%96%E5%8C%96%EF%BC%9A%E5%8A%A8%E4%BD%9C%E4%B8%8E%E7%89%A9%E4%BB%B6.md)
+Knowledge note: [A3-16 Emotion Externalization: Actions and Props](../../knowledge/A-Theory/A3-Screenwriting/A3-16-Emotion-Externalization-Actions-and-Props.md)
 
-## 情绪外化：动作与物件：改变（22-object-changed-use，原创教学示意）
+## Emotion Externalization: Actions and Objects: Change (22-object-changed-use, original teaching illustration)
 
-![情绪外化：动作与物件：改变（22-object-changed-use，原创教学示意）](../assets/examples/photorealistic/emotion-externalization/22-object-changed-use.jpg)
+![Emotion Externalization: Actions and Objects: Change (22-object-changed-use, original teaching illustration)](../assets/examples/photorealistic/emotion-externalization/22-object-changed-use.jpg)
 
-知识讲解：[A3-16 情绪外化：动作与物件](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-16%20%E6%83%85%E7%BB%AA%E5%A4%96%E5%8C%96%EF%BC%9A%E5%8A%A8%E4%BD%9C%E4%B8%8E%E7%89%A9%E4%BB%B6.md)
+Knowledge note: [A3-16 Emotion Externalization: Actions and Props](../../knowledge/A-Theory/A3-Screenwriting/A3-16-Emotion-Externalization-Actions-and-Props.md)
 
-## 情绪外化：动作与物件：一物三次出现（物件递进）（23-object-three-appearances，原创教学示意）
+## Emotion Externalization: Actions and Objects: One Object Appearing Three Times (Object Progression) (23-object-three-appearances, original teaching illustration)
 
-![情绪外化：动作与物件：一物三次出现（物件递进）（23-object-three-appearances，原创教学示意）](../assets/examples/photorealistic/emotion-externalization/23-object-three-appearances.jpg)
+![Emotion Externalization: Actions and Objects: One Object Appearing Three Times (Object Progression) (23-object-three-appearances, original teaching illustration)](../assets/examples/photorealistic/emotion-externalization/23-object-three-appearances.jpg)
 
-知识讲解：[A3-16 情绪外化：动作与物件](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-16%20%E6%83%85%E7%BB%AA%E5%A4%96%E5%8C%96%EF%BC%9A%E5%8A%A8%E4%BD%9C%E4%B8%8E%E7%89%A9%E4%BB%B6.md)
+Knowledge note: [A3-16 Emotion Externalization: Actions and Props](../../knowledge/A-Theory/A3-Screenwriting/A3-16-Emotion-Externalization-Actions-and-Props.md)

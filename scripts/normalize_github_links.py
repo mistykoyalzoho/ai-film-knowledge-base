@@ -19,7 +19,7 @@ TITLE = re.compile(r"(?m)^#\s+(.+?)\s*$")
 def github_fragment(value: str) -> str:
     value = value.strip().lower()
     value = re.sub(r"[\s]+", "-", value)
-    value = re.sub(r"[`~!@#$%^&*()+=\[\]{}\\|;:'\",.<>/?，。；：！？（）【】《》]", "", value)
+    value = re.sub(r"[`~!@#$%^&*()+=\[\]{}\\|;:'\",.<>/?]", "", value)
     return value
 
 

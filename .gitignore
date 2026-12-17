@@ -4,7 +4,7 @@ Desktop.ini
 .obsidian/
 .obsidian-mcp/
 .codex-temp/
-_待审核/
+_pending-review/
 __pycache__/
 *.pyc
 .venv/

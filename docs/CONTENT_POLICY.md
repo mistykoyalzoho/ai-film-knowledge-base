@@ -11,12 +11,12 @@
 
 ## Public knowledge structure
 
-- Theory belongs under `knowledge/A-理论层/`.
-- Practice belongs under `knowledge/B-实战层/`.
-- Public review and acceptance methods belong under `knowledge/C-审核与验收层/`.
-- Public navigation, policy, and errata belong under `knowledge/00-总纲/`.
+- Theory belongs under `knowledge/A-Theory/`.
+- Practice belongs under `knowledge/B-Practice/`.
+- Public review and acceptance methods belong under `knowledge/C-Review-and-Acceptance/`.
+- Public navigation, policy, and errata belong under `knowledge/00-Overview/`.
 
-The public C layer is newly authored, reusable guidance. It is not the private `C-AI基础设施` layer, the private `D-复盘与验证层`, or the private `E-灵感参照层`. Those private layers remain forbidden in the public corpus.
+The public C layer is newly authored, reusable guidance. It is not the private AI-infrastructure layer, the private retrospective/validation layer, or the private inspiration-reference layer. Those private layers remain forbidden in the public corpus.
 
 The `knowledge/` directory is Markdown-only. Images, scripts, application state, caches, and generated binaries do not belong inside it.
 
@@ -58,6 +58,5 @@ When a contribution fails, the return record must identify the failed gate, obse
 - Link to primary and authoritative sources when a claim may change over time.
 - Mark dead or unreadable links instead of reconstructing their content from memory.
 - Separate source fact, interpretation, practical experience, candidate method, and unknown.
-- Keep the Simplified Chinese note canonical unless its status explicitly changes.
-- Store translations separately and link them from the source; do not silently overwrite it.
-- A translation may improve clarity but must not add factual claims without updating the source note and evidence.
+- Keep all notes and diagrams in pure English in this edition.
+- A translation or editorial revision may improve clarity but must not add unsupported factual claims without evidence.

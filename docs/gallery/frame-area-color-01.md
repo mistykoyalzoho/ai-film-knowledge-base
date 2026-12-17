@@ -1,63 +1,63 @@
 # frame-area-color · 1—10
 
-[全部主题](../IMAGE_GALLERY.md) · [首页](../../README.md)
+[All topics](../IMAGE_GALLERY.md) · [Home](../../README.md)
 
-## 画面区域色彩分配：基础信息（01-foreground-occlusion-color，原创教学示意）
+## Frame Area Color Allocation: Core Concepts (01-foreground-occlusion-color, original teaching illustration)
 
-![画面区域色彩分配：基础信息（01-foreground-occlusion-color，原创教学示意）](../assets/examples/photorealistic/frame-area-color/01-foreground-occlusion-color.jpg)
+![Frame Area Color Allocation: Core Concepts (01-foreground-occlusion-color, original teaching illustration)](../assets/examples/photorealistic/frame-area-color/01-foreground-occlusion-color.jpg)
 
-知识讲解：[A1-11 画面区域色彩分配](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-11%20%E7%94%BB%E9%9D%A2%E5%8C%BA%E5%9F%9F%E8%89%B2%E5%BD%A9%E5%88%86%E9%85%8D.md)
+Knowledge note: [A1-11 Frame Area Color Allocation](../../knowledge/A-Theory/A1-Cinematography/A1-11-Frame-Area-Color-Allocation.md)
 
-## 画面区域色彩分配：基础信息（02-background-color-oppression，原创教学示意）
+## Frame Area Color Allocation: Core Concepts (02-background-color-oppression, original teaching illustration)
 
-![画面区域色彩分配：基础信息（02-background-color-oppression，原创教学示意）](../assets/examples/photorealistic/frame-area-color/02-background-color-oppression.jpg)
+![Frame Area Color Allocation: Core Concepts (02-background-color-oppression, original teaching illustration)](../assets/examples/photorealistic/frame-area-color/02-background-color-oppression.jpg)
 
-知识讲解：[A1-11 画面区域色彩分配](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-11%20%E7%94%BB%E9%9D%A2%E5%8C%BA%E5%9F%9F%E8%89%B2%E5%BD%A9%E5%88%86%E9%85%8D.md)
+Knowledge note: [A1-11 Frame Area Color Allocation](../../knowledge/A-Theory/A1-Cinematography/A1-11-Frame-Area-Color-Allocation.md)
 
-## 画面区域色彩分配：基础信息（03-subject-background-separation，原创教学示意）
+## Frame Area Color Allocation: Core Concepts (03-subject-background-separation, original teaching illustration)
 
-![画面区域色彩分配：基础信息（03-subject-background-separation，原创教学示意）](../assets/examples/photorealistic/frame-area-color/03-subject-background-separation.jpg)
+![Frame Area Color Allocation: Core Concepts (03-subject-background-separation, original teaching illustration)](../assets/examples/photorealistic/frame-area-color/03-subject-background-separation.jpg)
 
-知识讲解：[A1-11 画面区域色彩分配](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-11%20%E7%94%BB%E9%9D%A2%E5%8C%BA%E5%9F%9F%E8%89%B2%E5%BD%A9%E5%88%86%E9%85%8D.md)
+Knowledge note: [A1-11 Frame Area Color Allocation](../../knowledge/A-Theory/A1-Cinematography/A1-11-Frame-Area-Color-Allocation.md)
 
-## 画面区域色彩分配：基础信息（04-prop-color-narrative，原创教学示意）
+## Frame Area Color Allocation: Core Concepts (04-prop-color-narrative, original teaching illustration)
 
-![画面区域色彩分配：基础信息（04-prop-color-narrative，原创教学示意）](../assets/examples/photorealistic/frame-area-color/04-prop-color-narrative.jpg)
+![Frame Area Color Allocation: Core Concepts (04-prop-color-narrative, original teaching illustration)](../assets/examples/photorealistic/frame-area-color/04-prop-color-narrative.jpg)
 
-知识讲解：[A1-11 画面区域色彩分配](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-11%20%E7%94%BB%E9%9D%A2%E5%8C%BA%E5%9F%9F%E8%89%B2%E5%BD%A9%E5%88%86%E9%85%8D.md)
+Knowledge note: [A1-11 Frame Area Color Allocation](../../knowledge/A-Theory/A1-Cinematography/A1-11-Frame-Area-Color-Allocation.md)
 
-## 画面区域色彩分配：基础信息（05-visual-center-color-guidance，原创教学示意）
+## Frame Area Color Allocation: Core Concepts (05-visual-center-color-guidance, original teaching illustration)
 
-![画面区域色彩分配：基础信息（05-visual-center-color-guidance，原创教学示意）](../assets/examples/photorealistic/frame-area-color/05-visual-center-color-guidance.jpg)
+![Frame Area Color Allocation: Core Concepts (05-visual-center-color-guidance, original teaching illustration)](../assets/examples/photorealistic/frame-area-color/05-visual-center-color-guidance.jpg)
 
-知识讲解：[A1-11 画面区域色彩分配](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-11%20%E7%94%BB%E9%9D%A2%E5%8C%BA%E5%9F%9F%E8%89%B2%E5%BD%A9%E5%88%86%E9%85%8D.md)
+Knowledge note: [A1-11 Frame Area Color Allocation](../../knowledge/A-Theory/A1-Cinematography/A1-11-Frame-Area-Color-Allocation.md)
 
-## 画面区域色彩分配：基础信息（06-environment-color-worldbuilding，原创教学示意）
+## Frame Area Color Allocation: Core Concepts (06-environment-color-worldbuilding, original teaching illustration)
 
-![画面区域色彩分配：基础信息（06-environment-color-worldbuilding，原创教学示意）](../assets/examples/photorealistic/frame-area-color/06-environment-color-worldbuilding.jpg)
+![Frame Area Color Allocation: Core Concepts (06-environment-color-worldbuilding, original teaching illustration)](../assets/examples/photorealistic/frame-area-color/06-environment-color-worldbuilding.jpg)
 
-知识讲解：[A1-11 画面区域色彩分配](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-11%20%E7%94%BB%E9%9D%A2%E5%8C%BA%E5%9F%9F%E8%89%B2%E5%BD%A9%E5%88%86%E9%85%8D.md)
+Knowledge note: [A1-11 Frame Area Color Allocation](../../knowledge/A-Theory/A1-Cinematography/A1-11-Frame-Area-Color-Allocation.md)
 
-## 画面区域色彩分配：基础信息（07-danger-zone-color-cueing，原创教学示意）
+## Frame Area Color Allocation: Core Concepts (07-danger-zone-color-cueing, original teaching illustration)
 
-![画面区域色彩分配：基础信息（07-danger-zone-color-cueing，原创教学示意）](../assets/examples/photorealistic/frame-area-color/07-danger-zone-color-cueing.jpg)
+![Frame Area Color Allocation: Core Concepts (07-danger-zone-color-cueing, original teaching illustration)](../assets/examples/photorealistic/frame-area-color/07-danger-zone-color-cueing.jpg)
 
-知识讲解：[A1-11 画面区域色彩分配](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-11%20%E7%94%BB%E9%9D%A2%E5%8C%BA%E5%9F%9F%E8%89%B2%E5%BD%A9%E5%88%86%E9%85%8D.md)
+Knowledge note: [A1-11 Frame Area Color Allocation](../../knowledge/A-Theory/A1-Cinematography/A1-11-Frame-Area-Color-Allocation.md)
 
-## 画面区域色彩分配：基础信息（08-worldview-color-rules，原创教学示意）
+## Frame Area Color Allocation: Core Concepts (08-worldview-color-rules, original teaching illustration)
 
-![画面区域色彩分配：基础信息（08-worldview-color-rules，原创教学示意）](../assets/examples/photorealistic/frame-area-color/08-worldview-color-rules.jpg)
+![Frame Area Color Allocation: Core Concepts (08-worldview-color-rules, original teaching illustration)](../assets/examples/photorealistic/frame-area-color/08-worldview-color-rules.jpg)
 
-知识讲解：[A1-11 画面区域色彩分配](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-11%20%E7%94%BB%E9%9D%A2%E5%8C%BA%E5%9F%9F%E8%89%B2%E5%BD%A9%E5%88%86%E9%85%8D.md)
+Knowledge note: [A1-11 Frame Area Color Allocation](../../knowledge/A-Theory/A1-Cinematography/A1-11-Frame-Area-Color-Allocation.md)
 
-## 画面区域色彩分配：基础信息（09-transition-color-matching，原创教学示意）
+## Frame Area Color Allocation: Core Concepts (09-transition-color-matching, original teaching illustration)
 
-![画面区域色彩分配：基础信息（09-transition-color-matching，原创教学示意）](../assets/examples/photorealistic/frame-area-color/09-transition-color-matching.jpg)
+![Frame Area Color Allocation: Core Concepts (09-transition-color-matching, original teaching illustration)](../assets/examples/photorealistic/frame-area-color/09-transition-color-matching.jpg)
 
-知识讲解：[A1-11 画面区域色彩分配](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-11%20%E7%94%BB%E9%9D%A2%E5%8C%BA%E5%9F%9F%E8%89%B2%E5%BD%A9%E5%88%86%E9%85%8D.md)
+Knowledge note: [A1-11 Frame Area Color Allocation](../../knowledge/A-Theory/A1-Cinematography/A1-11-Frame-Area-Color-Allocation.md)
 
-## 画面区域色彩分配：基础信息（10-z-axis-color-distribution，原创教学示意）
+## Frame Area Color Allocation: Core Concepts (10-z-axis-color-distribution, original teaching illustration)
 
-![画面区域色彩分配：基础信息（10-z-axis-color-distribution，原创教学示意）](../assets/examples/photorealistic/frame-area-color/10-z-axis-color-distribution.jpg)
+![Frame Area Color Allocation: Core Concepts (10-z-axis-color-distribution, original teaching illustration)](../assets/examples/photorealistic/frame-area-color/10-z-axis-color-distribution.jpg)
 
-知识讲解：[A1-11 画面区域色彩分配](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A1-%E6%91%84%E5%BD%B1%E7%BB%84/A1-11%20%E7%94%BB%E9%9D%A2%E5%8C%BA%E5%9F%9F%E8%89%B2%E5%BD%A9%E5%88%86%E9%85%8D.md)
+Knowledge note: [A1-11 Frame Area Color Allocation](../../knowledge/A-Theory/A1-Cinematography/A1-11-Frame-Area-Color-Allocation.md)

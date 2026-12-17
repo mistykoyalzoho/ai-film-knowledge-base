@@ -7,7 +7,7 @@ body:
     id: note
     attributes:
       label: Note path
-      placeholder: knowledge/A-理论层/...
+      placeholder: knowledge/A-Theory/...
     validations:
       required: true
   - type: textarea

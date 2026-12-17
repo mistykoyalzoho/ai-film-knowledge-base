@@ -7,7 +7,7 @@ body:
     id: topic
     attributes:
       label: Topic and destination layer
-      placeholder: B-实战层 / prompt continuity checks
+      placeholder: B-Practice / prompt continuity checks
     validations:
       required: true
   - type: dropdown

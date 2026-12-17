@@ -1,39 +1,39 @@
 # character-arc · 1—6
 
-[全部主题](../IMAGE_GALLERY.md) · [首页](../../README.md)
+[All topics](../IMAGE_GALLERY.md) · [Home](../../README.md)
 
-## 人物弧光与缺陷：弧光前半｜旧办法连续失效（01-arc-first-half，原创教学示意）
+## Character Arc and Flaw: First Half of the Arc | Old Methods Repeatedly Fail (01-arc-first-half, original teaching illustration)
 
-![人物弧光与缺陷：弧光前半｜旧办法连续失效（01-arc-first-half，原创教学示意）](../assets/examples/photorealistic/character-arc/01-arc-first-half.jpg)
+![Character Arc and Flaw: First Half of the Arc | Old Methods Repeatedly Fail (01-arc-first-half, original teaching illustration)](../assets/examples/photorealistic/character-arc/01-arc-first-half.jpg)
 
-知识讲解：[A3-07 人物弧光与缺陷](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-07%20%E4%BA%BA%E7%89%A9%E5%BC%A7%E5%85%89%E4%B8%8E%E7%BC%BA%E9%99%B7.md)
+Knowledge note: [A3-07 Character Arc and Flaws](../../knowledge/A-Theory/A3-Screenwriting/A3-07-Character-Arc-and-Flaws.md)
 
-## 人物弧光与缺陷：弧光后半｜代价逼出新选择（02-arc-second-half，原创教学示意）
+## Character Arc and Flaw: Second Half of the Arc | Costs Force a New Choice (02-arc-second-half, original teaching illustration)
 
-![人物弧光与缺陷：弧光后半｜代价逼出新选择（02-arc-second-half，原创教学示意）](../assets/examples/photorealistic/character-arc/02-arc-second-half.jpg)
+![Character Arc and Flaw: Second Half of the Arc | Costs Force a New Choice (02-arc-second-half, original teaching illustration)](../assets/examples/photorealistic/character-arc/02-arc-second-half.jpg)
 
-知识讲解：[A3-07 人物弧光与缺陷](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-07%20%E4%BA%BA%E7%89%A9%E5%BC%A7%E5%85%89%E4%B8%8E%E7%BC%BA%E9%99%B7.md)
+Knowledge note: [A3-07 Character Arc and Flaws](../../knowledge/A-Theory/A3-Screenwriting/A3-07-Character-Arc-and-Flaws.md)
 
-## 人物弧光与缺陷：缺陷是行动障碍（03-action-obstacle，原创教学示意）
+## Character Arc and Flaw: A Flaw Is an Obstacle to Action (03-action-obstacle, original teaching illustration)
 
-![人物弧光与缺陷：缺陷是行动障碍（03-action-obstacle，原创教学示意）](../assets/examples/photorealistic/character-arc/03-action-obstacle.jpg)
+![Character Arc and Flaw: A Flaw Is an Obstacle to Action (03-action-obstacle, original teaching illustration)](../assets/examples/photorealistic/character-arc/03-action-obstacle.jpg)
 
-知识讲解：[A3-07 人物弧光与缺陷](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-07%20%E4%BA%BA%E7%89%A9%E5%BC%A7%E5%85%89%E4%B8%8E%E7%BC%BA%E9%99%B7.md)
+Knowledge note: [A3-07 Character Arc and Flaws](../../knowledge/A-Theory/A3-Screenwriting/A3-07-Character-Arc-and-Flaws.md)
 
-## 人物弧光与缺陷：把缺陷推到极端（04-flaw-extreme，原创教学示意）
+## Character Arc and Flaw: Pushing the Flaw to the Extreme (04-flaw-extreme, original teaching illustration)
 
-![人物弧光与缺陷：把缺陷推到极端（04-flaw-extreme，原创教学示意）](../assets/examples/photorealistic/character-arc/04-flaw-extreme.jpg)
+![Character Arc and Flaw: Pushing the Flaw to the Extreme (04-flaw-extreme, original teaching illustration)](../assets/examples/photorealistic/character-arc/04-flaw-extreme.jpg)
 
-知识讲解：[A3-07 人物弧光与缺陷](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-07%20%E4%BA%BA%E7%89%A9%E5%BC%A7%E5%85%89%E4%B8%8E%E7%BC%BA%E9%99%B7.md)
+Knowledge note: [A3-07 Character Arc and Flaws](../../knowledge/A-Theory/A3-Screenwriting/A3-07-Character-Arc-and-Flaws.md)
 
-## 人物弧光与缺陷：修复必须付出代价（05-repair-cost，原创教学示意）
+## Character Arc and Flaw: Repair Must Come at a Cost (05-repair-cost, original teaching illustration)
 
-![人物弧光与缺陷：修复必须付出代价（05-repair-cost，原创教学示意）](../assets/examples/photorealistic/character-arc/05-repair-cost.jpg)
+![Character Arc and Flaw: Repair Must Come at a Cost (05-repair-cost, original teaching illustration)](../assets/examples/photorealistic/character-arc/05-repair-cost.jpg)
 
-知识讲解：[A3-07 人物弧光与缺陷](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-07%20%E4%BA%BA%E7%89%A9%E5%BC%A7%E5%85%89%E4%B8%8E%E7%BC%BA%E9%99%B7.md)
+Knowledge note: [A3-07 Character Arc and Flaws](../../knowledge/A-Theory/A3-Screenwriting/A3-07-Character-Arc-and-Flaws.md)
 
-## 人物弧光与缺陷：弧光检验（06-new-action，原创教学示意）
+## Character Arc and Flaw: Arc Verification (06-new-action, original teaching illustration)
 
-![人物弧光与缺陷：弧光检验（06-new-action，原创教学示意）](../assets/examples/photorealistic/character-arc/06-new-action.jpg)
+![Character Arc and Flaw: Arc Verification (06-new-action, original teaching illustration)](../assets/examples/photorealistic/character-arc/06-new-action.jpg)
 
-知识讲解：[A3-07 人物弧光与缺陷](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A3-%E7%BC%96%E5%89%A7%E7%BB%84/A3-07%20%E4%BA%BA%E7%89%A9%E5%BC%A7%E5%85%89%E4%B8%8E%E7%BC%BA%E9%99%B7.md)
+Knowledge note: [A3-07 Character Arc and Flaws](../../knowledge/A-Theory/A3-Screenwriting/A3-07-Character-Arc-and-Flaws.md)

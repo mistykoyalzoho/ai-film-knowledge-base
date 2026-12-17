@@ -1,147 +1,147 @@
 # style-mechanisms · 1—24
 
-[全部主题](../IMAGE_GALLERY.md) · [首页](../../README.md)
+[All topics](../IMAGE_GALLERY.md) · [Home](../../README.md)
 
-## 导演与摄影指导风格：克里斯托弗·诺兰｜Christopher Nolan（01-nolan，原创教学示意）
+## Director and Cinematographer Styles: Christopher Nolan (01-nolan, original teaching illustration)
 
-![导演与摄影指导风格：克里斯托弗·诺兰｜Christopher Nolan（01-nolan，原创教学示意）](../assets/examples/photorealistic/style-mechanisms/01-nolan.jpg)
+![Director and Cinematographer Styles: Christopher Nolan (01-nolan, original teaching illustration)](../assets/examples/photorealistic/style-mechanisms/01-nolan.jpg)
 
-知识讲解：[A2-05 导演与摄影指导风格](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-05%20%E5%AF%BC%E6%BC%94%E4%B8%8E%E6%91%84%E5%BD%B1%E6%8C%87%E5%AF%BC%E9%A3%8E%E6%A0%BC.md)
+Knowledge note: [A2-05 Director and Cinematographer Styles](../../knowledge/A-Theory/A2-Directing/A2-05-Director-and-Cinematographer-Styles.md)
 
-## 导演与摄影指导风格：史蒂文·斯皮尔伯格｜Steven Spielberg（02-spielberg，原创教学示意）
+## Director and Cinematographer Styles: Steven Spielberg (02-spielberg, original teaching illustration)
 
-![导演与摄影指导风格：史蒂文·斯皮尔伯格｜Steven Spielberg（02-spielberg，原创教学示意）](../assets/examples/photorealistic/style-mechanisms/02-spielberg.jpg)
+![Director and Cinematographer Styles: Steven Spielberg (02-spielberg, original teaching illustration)](../assets/examples/photorealistic/style-mechanisms/02-spielberg.jpg)
 
-知识讲解：[A2-05 导演与摄影指导风格](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-05%20%E5%AF%BC%E6%BC%94%E4%B8%8E%E6%91%84%E5%BD%B1%E6%8C%87%E5%AF%BC%E9%A3%8E%E6%A0%BC.md)
+Knowledge note: [A2-05 Director and Cinematographer Styles](../../knowledge/A-Theory/A2-Directing/A2-05-Director-and-Cinematographer-Styles.md)
 
-## 导演与摄影指导风格：迈克尔·贝｜Michael Bay（03-michael-bay，原创教学示意）
+## Director and Cinematographer Styles: Michael Bay (03-michael-bay, original teaching illustration)
 
-![导演与摄影指导风格：迈克尔·贝｜Michael Bay（03-michael-bay，原创教学示意）](../assets/examples/photorealistic/style-mechanisms/03-michael-bay.jpg)
+![Director and Cinematographer Styles: Michael Bay (03-michael-bay, original teaching illustration)](../assets/examples/photorealistic/style-mechanisms/03-michael-bay.jpg)
 
-知识讲解：[A2-05 导演与摄影指导风格](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-05%20%E5%AF%BC%E6%BC%94%E4%B8%8E%E6%91%84%E5%BD%B1%E6%8C%87%E5%AF%BC%E9%A3%8E%E6%A0%BC.md)
+Knowledge note: [A2-05 Director and Cinematographer Styles](../../knowledge/A-Theory/A2-Directing/A2-05-Director-and-Cinematographer-Styles.md)
 
-## 导演与摄影指导风格：丹尼斯·维伦纽瓦｜Denis Villeneuve（04-villeneuve，原创教学示意）
+## Director and Cinematographer Styles: Denis Villeneuve (04-villeneuve, original teaching illustration)
 
-![导演与摄影指导风格：丹尼斯·维伦纽瓦｜Denis Villeneuve（04-villeneuve，原创教学示意）](../assets/examples/photorealistic/style-mechanisms/04-villeneuve.jpg)
+![Director and Cinematographer Styles: Denis Villeneuve (04-villeneuve, original teaching illustration)](../assets/examples/photorealistic/style-mechanisms/04-villeneuve.jpg)
 
-知识讲解：[A2-05 导演与摄影指导风格](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-05%20%E5%AF%BC%E6%BC%94%E4%B8%8E%E6%91%84%E5%BD%B1%E6%8C%87%E5%AF%BC%E9%A3%8E%E6%A0%BC.md) · [A2-07 电影视觉风格坐标系与术语总纲](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-07%20%E7%94%B5%E5%BD%B1%E8%A7%86%E8%A7%89%E9%A3%8E%E6%A0%BC%E5%9D%90%E6%A0%87%E7%B3%BB%E4%B8%8E%E6%9C%AF%E8%AF%AD%E6%80%BB%E7%BA%B2.md)
+Knowledge notes: [A2-05 Director and Cinematographer Styles](../../knowledge/A-Theory/A2-Directing/A2-05-Director-and-Cinematographer-Styles.md) · [A2-07 Film Style and Genre Visual Atlas: Pick a Style by Sight, Choose a Final Look by Combination](../../knowledge/A-Theory/A2-Directing/A2-07-Film-Visual-Style-Coordinate-System-and-Glossary.md)
 
-## 导演与摄影指导风格：雷德利·斯科特｜Ridley Scott（05-ridley-scott，原创教学示意）
+## Director and Cinematographer Styles: Ridley Scott (05-ridley-scott, original teaching illustration)
 
-![导演与摄影指导风格：雷德利·斯科特｜Ridley Scott（05-ridley-scott，原创教学示意）](../assets/examples/photorealistic/style-mechanisms/05-ridley-scott.jpg)
+![Director and Cinematographer Styles: Ridley Scott (05-ridley-scott, original teaching illustration)](../assets/examples/photorealistic/style-mechanisms/05-ridley-scott.jpg)
 
-知识讲解：[A2-05 导演与摄影指导风格](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-05%20%E5%AF%BC%E6%BC%94%E4%B8%8E%E6%91%84%E5%BD%B1%E6%8C%87%E5%AF%BC%E9%A3%8E%E6%A0%BC.md)
+Knowledge note: [A2-05 Director and Cinematographer Styles](../../knowledge/A-Theory/A2-Directing/A2-05-Director-and-Cinematographer-Styles.md)
 
-## 导演与摄影指导风格：大卫·芬奇｜David Fincher（06-fincher，原创教学示意）
+## Director and Cinematographer Styles: David Fincher (06-fincher, original teaching illustration)
 
-![导演与摄影指导风格：大卫·芬奇｜David Fincher（06-fincher，原创教学示意）](../assets/examples/photorealistic/style-mechanisms/06-fincher.jpg)
+![Director and Cinematographer Styles: David Fincher (06-fincher, original teaching illustration)](../assets/examples/photorealistic/style-mechanisms/06-fincher.jpg)
 
-知识讲解：[A2-05 导演与摄影指导风格](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-05%20%E5%AF%BC%E6%BC%94%E4%B8%8E%E6%91%84%E5%BD%B1%E6%8C%87%E5%AF%BC%E9%A3%8E%E6%A0%BC.md)
+Knowledge note: [A2-05 Director and Cinematographer Styles](../../knowledge/A-Theory/A2-Directing/A2-05-Director-and-Cinematographer-Styles.md)
 
-## 导演与摄影指导风格：斯坦利·库布里克｜Stanley Kubrick（07-kubrick，原创教学示意）
+## Director and Cinematographer Styles: Stanley Kubrick (07-kubrick, original teaching illustration)
 
-![导演与摄影指导风格：斯坦利·库布里克｜Stanley Kubrick（07-kubrick，原创教学示意）](../assets/examples/photorealistic/style-mechanisms/07-kubrick.jpg)
+![Director and Cinematographer Styles: Stanley Kubrick (07-kubrick, original teaching illustration)](../assets/examples/photorealistic/style-mechanisms/07-kubrick.jpg)
 
-知识讲解：[A2-05 导演与摄影指导风格](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-05%20%E5%AF%BC%E6%BC%94%E4%B8%8E%E6%91%84%E5%BD%B1%E6%8C%87%E5%AF%BC%E9%A3%8E%E6%A0%BC.md)
+Knowledge note: [A2-05 Director and Cinematographer Styles](../../knowledge/A-Theory/A2-Directing/A2-05-Director-and-Cinematographer-Styles.md)
 
-## 导演与摄影指导风格：罗杰·迪金斯｜Roger Deakins（08-deakins，原创教学示意）
+## Director and Cinematographer Styles: Roger Deakins (08-deakins, original teaching illustration)
 
-![导演与摄影指导风格：罗杰·迪金斯｜Roger Deakins（08-deakins，原创教学示意）](../assets/examples/photorealistic/style-mechanisms/08-deakins.jpg)
+![Director and Cinematographer Styles: Roger Deakins (08-deakins, original teaching illustration)](../assets/examples/photorealistic/style-mechanisms/08-deakins.jpg)
 
-知识讲解：[A2-05 导演与摄影指导风格](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-05%20%E5%AF%BC%E6%BC%94%E4%B8%8E%E6%91%84%E5%BD%B1%E6%8C%87%E5%AF%BC%E9%A3%8E%E6%A0%BC.md)
+Knowledge note: [A2-05 Director and Cinematographer Styles](../../knowledge/A-Theory/A2-Directing/A2-05-Director-and-Cinematographer-Styles.md)
 
-## 导演与摄影指导风格：1. 詹姆斯·卡梅隆 James Cameron（导演）（09-cameron，原创教学示意）
+## Director and Cinematographer Styles: 1. James Cameron (Director) (09-cameron, original teaching illustration)
 
-![导演与摄影指导风格：1. 詹姆斯·卡梅隆 James Cameron（导演）（09-cameron，原创教学示意）](../assets/examples/photorealistic/style-mechanisms/09-cameron.jpg)
+![Director and Cinematographer Styles: 1. James Cameron (Director) (09-cameron, original teaching illustration)](../assets/examples/photorealistic/style-mechanisms/09-cameron.jpg)
 
-知识讲解：[A2-05 导演与摄影指导风格](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-05%20%E5%AF%BC%E6%BC%94%E4%B8%8E%E6%91%84%E5%BD%B1%E6%8C%87%E5%AF%BC%E9%A3%8E%E6%A0%BC.md)
+Knowledge note: [A2-05 Director and Cinematographer Styles](../../knowledge/A-Theory/A2-Directing/A2-05-Director-and-Cinematographer-Styles.md)
 
-## 导演与摄影指导风格：2. 阿尔弗雷德·希区柯克 Alfred Hitchcock（导演）（10-hitchcock，原创教学示意）
+## Director and Cinematographer Styles: 2. Alfred Hitchcock (Director) (10-hitchcock, original teaching illustration)
 
-![导演与摄影指导风格：2. 阿尔弗雷德·希区柯克 Alfred Hitchcock（导演）（10-hitchcock，原创教学示意）](../assets/examples/photorealistic/style-mechanisms/10-hitchcock.jpg)
+![Director and Cinematographer Styles: 2. Alfred Hitchcock (Director) (10-hitchcock, original teaching illustration)](../assets/examples/photorealistic/style-mechanisms/10-hitchcock.jpg)
 
-知识讲解：[A2-05 导演与摄影指导风格](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-05%20%E5%AF%BC%E6%BC%94%E4%B8%8E%E6%91%84%E5%BD%B1%E6%8C%87%E5%AF%BC%E9%A3%8E%E6%A0%BC.md)
+Knowledge note: [A2-05 Director and Cinematographer Styles](../../knowledge/A-Theory/A2-Directing/A2-05-Director-and-Cinematographer-Styles.md)
 
-## 导演与摄影指导风格：3. 黑泽明 Akira Kurosawa（导演）（11-kurosawa，原创教学示意）
+## Director and Cinematographer Styles: 3. Akira Kurosawa (Director) (11-kurosawa, original teaching illustration)
 
-![导演与摄影指导风格：3. 黑泽明 Akira Kurosawa（导演）（11-kurosawa，原创教学示意）](../assets/examples/photorealistic/style-mechanisms/11-kurosawa.jpg)
+![Director and Cinematographer Styles: 3. Akira Kurosawa (Director) (11-kurosawa, original teaching illustration)](../assets/examples/photorealistic/style-mechanisms/11-kurosawa.jpg)
 
-知识讲解：[A2-05 导演与摄影指导风格](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-05%20%E5%AF%BC%E6%BC%94%E4%B8%8E%E6%91%84%E5%BD%B1%E6%8C%87%E5%AF%BC%E9%A3%8E%E6%A0%BC.md) · [A2-07 电影视觉风格坐标系与术语总纲](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-07%20%E7%94%B5%E5%BD%B1%E8%A7%86%E8%A7%89%E9%A3%8E%E6%A0%BC%E5%9D%90%E6%A0%87%E7%B3%BB%E4%B8%8E%E6%9C%AF%E8%AF%AD%E6%80%BB%E7%BA%B2.md)
+Knowledge notes: [A2-05 Director and Cinematographer Styles](../../knowledge/A-Theory/A2-Directing/A2-05-Director-and-Cinematographer-Styles.md) · [A2-07 Film Style and Genre Visual Atlas: Pick a Style by Sight, Choose a Final Look by Combination](../../knowledge/A-Theory/A2-Directing/A2-07-Film-Visual-Style-Coordinate-System-and-Glossary.md)
 
-## 导演与摄影指导风格：4. 马丁·斯科塞斯 Martin Scorsese（导演）（12-scorsese，原创教学示意）
+## Director and Cinematographer Styles: 4. Martin Scorsese (Director) (12-scorsese, original teaching illustration)
 
-![导演与摄影指导风格：4. 马丁·斯科塞斯 Martin Scorsese（导演）（12-scorsese，原创教学示意）](../assets/examples/photorealistic/style-mechanisms/12-scorsese.jpg)
+![Director and Cinematographer Styles: 4. Martin Scorsese (Director) (12-scorsese, original teaching illustration)](../assets/examples/photorealistic/style-mechanisms/12-scorsese.jpg)
 
-知识讲解：[A2-05 导演与摄影指导风格](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-05%20%E5%AF%BC%E6%BC%94%E4%B8%8E%E6%91%84%E5%BD%B1%E6%8C%87%E5%AF%BC%E9%A3%8E%E6%A0%BC.md)
+Knowledge note: [A2-05 Director and Cinematographer Styles](../../knowledge/A-Theory/A2-Directing/A2-05-Director-and-Cinematographer-Styles.md)
 
-## 导演与摄影指导风格：5. 王家卫 Wong Kar-wai（导演）（13-wong-kar-wai，原创教学示意）
+## Director and Cinematographer Styles: 5. Wong Kar-wai (Director) (13-wong-kar-wai, original teaching illustration)
 
-![导演与摄影指导风格：5. 王家卫 Wong Kar-wai（导演）（13-wong-kar-wai，原创教学示意）](../assets/examples/photorealistic/style-mechanisms/13-wong-kar-wai.jpg)
+![Director and Cinematographer Styles: 5. Wong Kar-wai (Director) (13-wong-kar-wai, original teaching illustration)](../assets/examples/photorealistic/style-mechanisms/13-wong-kar-wai.jpg)
 
-知识讲解：[A2-05 导演与摄影指导风格](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-05%20%E5%AF%BC%E6%BC%94%E4%B8%8E%E6%91%84%E5%BD%B1%E6%8C%87%E5%AF%BC%E9%A3%8E%E6%A0%BC.md) · [A2-07 电影视觉风格坐标系与术语总纲](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-07%20%E7%94%B5%E5%BD%B1%E8%A7%86%E8%A7%89%E9%A3%8E%E6%A0%BC%E5%9D%90%E6%A0%87%E7%B3%BB%E4%B8%8E%E6%9C%AF%E8%AF%AD%E6%80%BB%E7%BA%B2.md)
+Knowledge notes: [A2-05 Director and Cinematographer Styles](../../knowledge/A-Theory/A2-Directing/A2-05-Director-and-Cinematographer-Styles.md) · [A2-07 Film Style and Genre Visual Atlas: Pick a Style by Sight, Choose a Final Look by Combination](../../knowledge/A-Theory/A2-Directing/A2-07-Film-Visual-Style-Coordinate-System-and-Glossary.md)
 
-## 导演与摄影指导风格：6. 张艺谋 Zhang Yimou（导演）（14-zhang-yimou，原创教学示意）
+## Director and Cinematographer Styles: 6. Zhang Yimou (Director) (14-zhang-yimou, original teaching illustration)
 
-![导演与摄影指导风格：6. 张艺谋 Zhang Yimou（导演）（14-zhang-yimou，原创教学示意）](../assets/examples/photorealistic/style-mechanisms/14-zhang-yimou.jpg)
+![Director and Cinematographer Styles: 6. Zhang Yimou (Director) (14-zhang-yimou, original teaching illustration)](../assets/examples/photorealistic/style-mechanisms/14-zhang-yimou.jpg)
 
-知识讲解：[A2-05 导演与摄影指导风格](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-05%20%E5%AF%BC%E6%BC%94%E4%B8%8E%E6%91%84%E5%BD%B1%E6%8C%87%E5%AF%BC%E9%A3%8E%E6%A0%BC.md)
+Knowledge note: [A2-05 Director and Cinematographer Styles](../../knowledge/A-Theory/A2-Directing/A2-05-Director-and-Cinematographer-Styles.md)
 
-## 导演与摄影指导风格：7. 安德烈·塔可夫斯基 Andrei Tarkovsky（导演）（15-tarkovsky，原创教学示意）
+## Director and Cinematographer Styles: 7. Andrei Tarkovsky (Director) (15-tarkovsky, original teaching illustration)
 
-![导演与摄影指导风格：7. 安德烈·塔可夫斯基 Andrei Tarkovsky（导演）（15-tarkovsky，原创教学示意）](../assets/examples/photorealistic/style-mechanisms/15-tarkovsky.jpg)
+![Director and Cinematographer Styles: 7. Andrei Tarkovsky (Director) (15-tarkovsky, original teaching illustration)](../assets/examples/photorealistic/style-mechanisms/15-tarkovsky.jpg)
 
-知识讲解：[A2-05 导演与摄影指导风格](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-05%20%E5%AF%BC%E6%BC%94%E4%B8%8E%E6%91%84%E5%BD%B1%E6%8C%87%E5%AF%BC%E9%A3%8E%E6%A0%BC.md)
+Knowledge note: [A2-05 Director and Cinematographer Styles](../../knowledge/A-Theory/A2-Directing/A2-05-Director-and-Cinematographer-Styles.md)
 
-## 导演与摄影指导风格：8. 托尼·斯科特 Tony Scott（导演）（16-tony-scott，原创教学示意）
+## Director and Cinematographer Styles: 8. Tony Scott (Director) (16-tony-scott, original teaching illustration)
 
-![导演与摄影指导风格：8. 托尼·斯科特 Tony Scott（导演）（16-tony-scott，原创教学示意）](../assets/examples/photorealistic/style-mechanisms/16-tony-scott.jpg)
+![Director and Cinematographer Styles: 8. Tony Scott (Director) (16-tony-scott, original teaching illustration)](../assets/examples/photorealistic/style-mechanisms/16-tony-scott.jpg)
 
-知识讲解：[A2-05 导演与摄影指导风格](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-05%20%E5%AF%BC%E6%BC%94%E4%B8%8E%E6%91%84%E5%BD%B1%E6%8C%87%E5%AF%BC%E9%A3%8E%E6%A0%BC.md)
+Knowledge note: [A2-05 Director and Cinematographer Styles](../../knowledge/A-Theory/A2-Directing/A2-05-Director-and-Cinematographer-Styles.md)
 
-## 导演与摄影指导风格：9. 保罗·格林格拉斯 Paul Greengrass（导演）（17-greengrass，原创教学示意）
+## Director and Cinematographer Styles: 9. Paul Greengrass (Director) (17-greengrass, original teaching illustration)
 
-![导演与摄影指导风格：9. 保罗·格林格拉斯 Paul Greengrass（导演）（17-greengrass，原创教学示意）](../assets/examples/photorealistic/style-mechanisms/17-greengrass.jpg)
+![Director and Cinematographer Styles: 9. Paul Greengrass (Director) (17-greengrass, original teaching illustration)](../assets/examples/photorealistic/style-mechanisms/17-greengrass.jpg)
 
-知识讲解：[A2-05 导演与摄影指导风格](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-05%20%E5%AF%BC%E6%BC%94%E4%B8%8E%E6%91%84%E5%BD%B1%E6%8C%87%E5%AF%BC%E9%A3%8E%E6%A0%BC.md)
+Knowledge note: [A2-05 Director and Cinematographer Styles](../../knowledge/A-Theory/A2-Directing/A2-05-Director-and-Cinematographer-Styles.md)
 
-## 导演与摄影指导风格：10. 阿方索·卡隆 Alfonso Cuarón（导演）（18-cuaron，原创教学示意）
+## Director and Cinematographer Styles: 10. Alfonso Cuarón (Director) (18-cuaron, original teaching illustration)
 
-![导演与摄影指导风格：10. 阿方索·卡隆 Alfonso Cuarón（导演）（18-cuaron，原创教学示意）](../assets/examples/photorealistic/style-mechanisms/18-cuaron.jpg)
+![Director and Cinematographer Styles: 10. Alfonso Cuarón (Director) (18-cuaron, original teaching illustration)](../assets/examples/photorealistic/style-mechanisms/18-cuaron.jpg)
 
-知识讲解：[A2-05 导演与摄影指导风格](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-05%20%E5%AF%BC%E6%BC%94%E4%B8%8E%E6%91%84%E5%BD%B1%E6%8C%87%E5%AF%BC%E9%A3%8E%E6%A0%BC.md)
+Knowledge note: [A2-05 Director and Cinematographer Styles](../../knowledge/A-Theory/A2-Directing/A2-05-Director-and-Cinematographer-Styles.md)
 
-## 导演与摄影指导风格：11. 乔治·米勒 George Miller（导演）（19-george-miller，原创教学示意）
+## Director and Cinematographer Styles: 11. George Miller (Director) (19-george-miller, original teaching illustration)
 
-![导演与摄影指导风格：11. 乔治·米勒 George Miller（导演）（19-george-miller，原创教学示意）](../assets/examples/photorealistic/style-mechanisms/19-george-miller.jpg)
+![Director and Cinematographer Styles: 11. George Miller (Director) (19-george-miller, original teaching illustration)](../assets/examples/photorealistic/style-mechanisms/19-george-miller.jpg)
 
-知识讲解：[A2-05 导演与摄影指导风格](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-05%20%E5%AF%BC%E6%BC%94%E4%B8%8E%E6%91%84%E5%BD%B1%E6%8C%87%E5%AF%BC%E9%A3%8E%E6%A0%BC.md)
+Knowledge note: [A2-05 Director and Cinematographer Styles](../../knowledge/A-Theory/A2-Directing/A2-05-Director-and-Cinematographer-Styles.md)
 
-## 导演与摄影指导风格：12. 山姆·门德斯 Sam Mendes（导演）（20-sam-mendes，原创教学示意）
+## Director and Cinematographer Styles: 12. Sam Mendes (Director) (20-sam-mendes, original teaching illustration)
 
-![导演与摄影指导风格：12. 山姆·门德斯 Sam Mendes（导演）（20-sam-mendes，原创教学示意）](../assets/examples/photorealistic/style-mechanisms/20-sam-mendes.jpg)
+![Director and Cinematographer Styles: 12. Sam Mendes (Director) (20-sam-mendes, original teaching illustration)](../assets/examples/photorealistic/style-mechanisms/20-sam-mendes.jpg)
 
-知识讲解：[A2-05 导演与摄影指导风格](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-05%20%E5%AF%BC%E6%BC%94%E4%B8%8E%E6%91%84%E5%BD%B1%E6%8C%87%E5%AF%BC%E9%A3%8E%E6%A0%BC.md)
+Knowledge note: [A2-05 Director and Cinematographer Styles](../../knowledge/A-Theory/A2-Directing/A2-05-Director-and-Cinematographer-Styles.md)
 
-## 导演与摄影指导风格：二·1 罗杰·迪金斯 Roger Deakins（摄影师/DP）（21-deakins-deep，原创教学示意）
+## Director and Cinematographer Styles: 2.1 Roger Deakins (Cinematographer / DP) (21-deakins-deep, original teaching illustration)
 
-![导演与摄影指导风格：二·1 罗杰·迪金斯 Roger Deakins（摄影师/DP）（21-deakins-deep，原创教学示意）](../assets/examples/photorealistic/style-mechanisms/21-deakins-deep.jpg)
+![Director and Cinematographer Styles: 2.1 Roger Deakins (Cinematographer / DP) (21-deakins-deep, original teaching illustration)](../assets/examples/photorealistic/style-mechanisms/21-deakins-deep.jpg)
 
-知识讲解：[A2-05 导演与摄影指导风格](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-05%20%E5%AF%BC%E6%BC%94%E4%B8%8E%E6%91%84%E5%BD%B1%E6%8C%87%E5%AF%BC%E9%A3%8E%E6%A0%BC.md)
+Knowledge note: [A2-05 Director and Cinematographer Styles](../../knowledge/A-Theory/A2-Directing/A2-05-Director-and-Cinematographer-Styles.md)
 
-## 导演与摄影指导风格：二·2 艾曼努埃尔·卢贝兹基 Emmanuel Lubezki（摄影师/DP）（22-lubezki，原创教学示意）
+## Director and Cinematographer Styles: 2.2 Emmanuel Lubezki (Cinematographer / DP) (22-lubezki, original teaching illustration)
 
-![导演与摄影指导风格：二·2 艾曼努埃尔·卢贝兹基 Emmanuel Lubezki（摄影师/DP）（22-lubezki，原创教学示意）](../assets/examples/photorealistic/style-mechanisms/22-lubezki.jpg)
+![Director and Cinematographer Styles: 2.2 Emmanuel Lubezki (Cinematographer / DP) (22-lubezki, original teaching illustration)](../assets/examples/photorealistic/style-mechanisms/22-lubezki.jpg)
 
-知识讲解：[A2-05 导演与摄影指导风格](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-05%20%E5%AF%BC%E6%BC%94%E4%B8%8E%E6%91%84%E5%BD%B1%E6%8C%87%E5%AF%BC%E9%A3%8E%E6%A0%BC.md)
+Knowledge note: [A2-05 Director and Cinematographer Styles](../../knowledge/A-Theory/A2-Directing/A2-05-Director-and-Cinematographer-Styles.md)
 
-## 导演与摄影指导风格：二·3 戈登·威利斯 Gordon Willis（摄影师/DP）（23-gordon-willis，原创教学示意）
+## Director and Cinematographer Styles: 2.3 Gordon Willis (Cinematographer / DP) (23-gordon-willis, original teaching illustration)
 
-![导演与摄影指导风格：二·3 戈登·威利斯 Gordon Willis（摄影师/DP）（23-gordon-willis，原创教学示意）](../assets/examples/photorealistic/style-mechanisms/23-gordon-willis.jpg)
+![Director and Cinematographer Styles: 2.3 Gordon Willis (Cinematographer / DP) (23-gordon-willis, original teaching illustration)](../assets/examples/photorealistic/style-mechanisms/23-gordon-willis.jpg)
 
-知识讲解：[A2-05 导演与摄影指导风格](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-05%20%E5%AF%BC%E6%BC%94%E4%B8%8E%E6%91%84%E5%BD%B1%E6%8C%87%E5%AF%BC%E9%A3%8E%E6%A0%BC.md)
+Knowledge note: [A2-05 Director and Cinematographer Styles](../../knowledge/A-Theory/A2-Directing/A2-05-Director-and-Cinematographer-Styles.md)
 
-## 导演与摄影指导风格：二·4 维托里奥·斯托拉罗 Vittorio Storaro（摄影师/DP）（24-storaro，原创教学示意）
+## Director and Cinematographer Styles: 2.4 Vittorio Storaro (Cinematographer / DP) (24-storaro, original teaching illustration)
 
-![导演与摄影指导风格：二·4 维托里奥·斯托拉罗 Vittorio Storaro（摄影师/DP）（24-storaro，原创教学示意）](../assets/examples/photorealistic/style-mechanisms/24-storaro.jpg)
+![Director and Cinematographer Styles: 2.4 Vittorio Storaro (Cinematographer / DP) (24-storaro, original teaching illustration)](../assets/examples/photorealistic/style-mechanisms/24-storaro.jpg)
 
-知识讲解：[A2-05 导演与摄影指导风格](../../knowledge/A-%E7%90%86%E8%AE%BA%E5%B1%82/A2-%E5%AF%BC%E6%BC%94%E7%BB%84/A2-05%20%E5%AF%BC%E6%BC%94%E4%B8%8E%E6%91%84%E5%BD%B1%E6%8C%87%E5%AF%BC%E9%A3%8E%E6%A0%BC.md)
+Knowledge note: [A2-05 Director and Cinematographer Styles](../../knowledge/A-Theory/A2-Directing/A2-05-Director-and-Cinematographer-Styles.md)
