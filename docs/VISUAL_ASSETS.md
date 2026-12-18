@@ -1,6 +1,6 @@
 # Visual asset register
 
-The public library contains **696 original source teaching images** and **10 original public-method SVGs**. Publication of the existing knowledge illustrations was expressly authorized by the repository maintainer on 2026-10-20. The 689 raster image files are byte-for-byte originals, and the 7 editable SVG diagrams under `docs/assets/examples/` have their embedded text translated to pure English, with 730 placements restored in 41 knowledge notes.
+The public library contains **696 original source teaching images** and **10 original public-method SVGs**. Publication of the existing knowledge illustrations was expressly authorized by the repository maintainer on 2026-10-20. The 13 text-free raster plates are byte-for-byte originals, while the 676 overlaid raster teaching images and 7 editable SVG diagrams under `docs/assets/examples/` have their embedded Chinese overlay captions and labels translated to pure English, with 730 placements restored in 41 knowledge notes.
 
 [Browse every image](IMAGE_GALLERY.md) · [Per-image records](IMAGE_MANIFEST.json)
 
@@ -23,4 +23,4 @@ The JSON register records the file, author/creation basis, educational purpose t
 
 ## Counting and permission
 
-The old 730-file / 622-candidate classification was not a current file inventory. This release resolves the actual public-note image references: **696 unique image files and 730 placements**. No missing file was found in this set. The raster source files remain unchanged, while the embedded labels in the SVG diagrams are translated into pure English. The maintainer authorization resolves the previous publication hold; it does not certify every depicted technique, confer rights to linked film footage, or represent user aesthetic acceptance.
+The old 730-file / 622-candidate classification was not a current file inventory. This release resolves the actual public-note image references: **696 unique image files and 730 placements**. No missing file was found in this set. The 13 text-free raster plates remain byte-for-byte unchanged, while embedded overlay captions on the 676 overlaid raster plates and labels on the SVG diagrams are translated into pure English. The maintainer authorization resolves the previous publication hold; it does not certify every depicted technique, confer rights to linked film footage, or represent user aesthetic acceptance.
