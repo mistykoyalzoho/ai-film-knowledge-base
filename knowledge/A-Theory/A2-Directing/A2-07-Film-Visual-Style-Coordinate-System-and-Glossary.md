@@ -32,12 +32,12 @@ You can mix terms freely as input, and the atlas will separate them for you; at 
 
 | What You Are Looking For | Go Directly To |
 |---|---|
-| Visual appearances such as 2D, 3D, cel, ink-wash, low-poly, clay, etc. | Section 1: "Production Medium and Visual Appearance" |
-| Genre worlds such as sci-fi, cyberpunk, fantasy, wuxia, horror, romance, war, etc. | Section 2: "Genre and Worldbuilding" |
-| Stylistic roots such as Expressionism, Neorealism, Film Noir, Gothic, Art Deco, etc. | Section 3: "Film History and Art-Historical Lineages" |
-| Photographic qualities such as cinematic feel, film grain, neon, low-key lighting, pastel, dreamy, etc. | Section 4: "Cinematography and Image Surface" |
-| Colloquial labels such as "Shinkai feel, Ghibli feel, Pixar feel, Wong Kar-wai feel" | Section 5: "Decoding Colloquial Style Labels" |
-| What visual results emerge when multiple styles are blended | Section 6: "Combined Output Library" |
+| Visual appearances such as 2D, 3D, cel, ink-wash, low-poly, clay, etc. | Section 1: "Production Medium and Visual Appearance Atlas" |
+| Genre worlds such as sci-fi, cyberpunk, fantasy, wuxia, horror, romance, war, etc. | Section 2: "Genre and Worldbuilding Visual Atlas" |
+| Stylistic roots such as Expressionism, Neorealism, Film Noir, Gothic, Art Deco, etc. | Section 3: "Film History Traditions and Art-Design Lineages Atlas" |
+| Photographic qualities such as cinematic look, film grain, neon, low-key lighting, pastel, dreamy, etc. | Section 4: "Cinematography, Light & Color, and Image Surface Atlas" |
+| Colloquial labels such as "Shinkai look, Ghibli look, Pixar look, Wong Kar-wai look" | Section 5: "Decoding Colloquial Style Labels" |
+| What visual results emerge when multiple styles are blended | Section 6: "Combined Style Library" |
 | When you only have a vague feeling and don't know what to pick | Section 7: "Reverse-Lookup Styles by Target Goal" |
 
 ---
@@ -80,8 +80,8 @@ You can mix terms freely as input, and the atlas will separate them for you; at 
 | Silhouette Animation | Black contours, lateral action, negative space dominant | Fairy tales, mythology, gothic, fables | Silhouettes must remain readable; don't crush all detail into solid black |
 | Rotoscope | Realistic live-action motion, with lines/color blocks shifting across frames | Psychology, identity, memory, dance | Not a one-click filter; must define tracing fidelity and degree of graphic reconstruction |
 | Ink-Wash 2D | Ink linework, wet/dry tonal gradation, negative space, ink bleed and brushwork momentum | Wuxia, mythology, poetic nature, philosophy | Not "black-and-white + fog"; motion paths and spatial negative space must work together |
-| Watercolor Animation | Transparent glazing, wet edges, paper grain, pigment bleed | Coming-of-age, romance, memory, four seasons | Must control cross-frame boiling and keep character contours stable |
-| Oil Painting / Frame-by-Frame Paint | Impasto brushstrokes, repainted color, tactile canvas materiality | Biography, mythology, memory, art film | Do not let frame-by-frame painterly showboating overwhelm motion continuity |
+| Watercolor Animation | Transparent glazing, wet edges, paper grain, pigment bleed | Coming-of-age, romance, memory, four seasons | Must control line boil (frame-to-frame flicker) and keep character contours stable |
+| Oil Painting / Frame-by-Frame Paint | Impasto brushstrokes, repainted color, tactile canvas materiality | Biography, mythology, memory, art film | Do not let frame-by-frame painterly excess overwhelm motion continuity |
 | Pencil / Sketch | Line drafts, erasure marks, negative space, unfinished immediacy | Diaries, trauma, creative process, monochrome fables | Can be paired with selective spot-color accents |
 | Comic / Halftone | Ben-Day/halftone dots, speed lines, panel framing, exaggerated perspective, onomatopoeia graphics | Action, youth, superhero, dark comedy | Decide upfront whether comic panel layouts enter the film frame itself |
 | Pixel Art | Visible pixel grid, limited palette, graphic light and shadow | Game-like narrative, retro sci-fi, post-apocalyptic, experimental shorts | Pixel scale, color palette, and camera zoom rules must stay unified |
@@ -115,7 +115,7 @@ Key visual takeaway: the character, posture, bridge railing, train, and dusk dir
 | Miniature / Diorama-Look 3D | Shallow depth of field, scale-model proportions, intricate small props, high-angle or tilt-shift feel | Cities, war, worldbuilding, humor | Not equivalent to shooting real physical miniatures |
 | Isometric / Orthographic 3D | Parallel projection, clear information hierarchy, chessboard-like space | Strategy, explainers, system showcases, fables | It is a projection and composition method, not a synonym for 2.5D |
 | Real-Time Engine Visuals | Assets, lights, and cameras directed in real time | Virtual production, machinima, interactive narrative | An engine is a pipeline; it does not dictate the final art style |
-| MoCap Realistic 3D | Human body rhythm and micro-acting close to live action | Realistic characters, sports, action, digital doubles | Raw capture data must go through character retargeting and animation cleanup |
+| Motion-Capture Realistic 3D | Human body rhythm and micro-acting close to live action | Realistic characters, sports, action, digital doubles | Raw capture data must go through character retargeting and animation cleanup |
 | Stop-Motion-Look 3D | Stepped frame rates, replacement expressions, subtle material jitter | Handcrafted intimacy, grotesque, comedy | Must be called "stop-motion look" unless physical objects are genuinely shot frame by frame |
 
 #### Same Street-Corner Character, Four 3D Rendering Families
@@ -222,10 +222,10 @@ Key visual takeaway: all four panels simultaneously alter energy systems, transp
 | Folklore | Regional life, oral traditions, spirits/creatures, and local customs | Specific regional materials, labor, folk dress, seasonal cycles |
 | Magical Realism | Everyday society matter-of-factly absorbing extraordinary events | Realistic performance and spaces; the supernatural is never treated as spectacle |
 | Surrealist | Dreams, desire, and the subconscious actively breaking rational causality | Impossible juxtapositions, object metamorphosis, subjective time |
-| Wuxia | Martial physical craft, jianghu social codes, sect ethics, and spatial movement routes | Weapons, footwork and body mechanics, terrain, negative space, group blocking |
+| Wuxia | Martial physical craft, martial-world social codes, sect ethics, and spatial movement routes | Weapons, footwork and body mechanics, terrain, negative space, group blocking |
 | Xianxia | Cultivation, immortal sects, cosmic laws, power tiers, and supernatural systems | Energy rules, spirit artifacts, tiered realms, celestial phenomena |
 | Eastern Fantasy | East Asian cultural materials combined with an original fantasy world | Must specify concrete region, era, materials, and institutions |
-| Classical Zhiguai (Strange Tales) | Ordinary mortal life intersecting with otherworldly beings, karmic causality, and ethics | Period daily-life details, restrained anomalies, liminal spirit boundaries |
+| Classical Strange Tales (*Zhiguai*) | Ordinary mortal life intersecting with otherworldly beings, karmic causality, and ethics | Period daily-life details, restrained anomalies, liminal spirit boundaries |
 
 ### 2.3 Horror, Mystery, Crime, and Noir Traditions
 
@@ -280,7 +280,7 @@ Key visual takeaway: all four panels simultaneously alter energy systems, transp
 
 ---
 
-## 3. Atlas of Film History Traditions and Art-Design Lineages
+## 3. Film History Traditions and Art-Design Lineages Atlas
 
 ### 3.1 Film Traditions Are Not Filters — They Are Complete Ways of Seeing
 
@@ -306,7 +306,7 @@ Key visual takeaway: all four panels simultaneously alter energy systems, transp
 | Experimental / Abstract Film | Light, color, form, and rhythm can detach from character narrative | Make formal relationships themselves the subject |
 | Postmodern / Pastiche | Quotation, mashup, self-reflexivity, and genre rewriting | Quotation must carry a point of view, not a stylistic grab bag |
 | Camp | Exaggeration, artifice, over-the-top performance, and aesthetic inversion | Requires an explicit viewing stance and cultural context |
-| Giallo / Grindhouse Tradition | Intense sensory impact, low-budget production, genre extremification | Distinguish historical production conditions from contemporary retro imitation |
+| Giallo / Grindhouse Tradition | Intense sensory impact, low-budget production, extreme genre stylization | Distinguish historical production conditions from contemporary retro imitation |
 
 ### 3.2 Art, Architecture, and Graphic Languages
 
@@ -323,7 +323,7 @@ Key visual takeaway: all four panels simultaneously alter energy systems, transp
 | Symbolism | Recurring motifs, myth, dreams, and metaphor | Mystery, poetic, psychological, religious |
 | Art Nouveau | Botanical curves, ornamental lines, feminine figures, and organic structures | Fantasy, magic, romance, eco-future |
 | Art Deco | Geometric luxury, stepped silhouettes, metal, and modern metropolis | Noir, dieselpunk, corporate future, musical |
-| Bauhaus | Functional geometry, grids, primary colors, and clear hierarchy | Popular science, future institutions, minimalist space |
+| Bauhaus | Functional geometry, grids, primary colors, and clear hierarchy | Science explainers, future institutions, minimalist space |
 | Constructivism | Diagonal lines, red and black, industry, propaganda, and collective power | War, politics, mecha, systemic allegory |
 | Brutalism | Exposed concrete, monumental mass, repetitive structure, and institutional weight | Hard sci-fi, dystopia, war, thriller |
 | Mid-century Modern | Clean-lined furniture, streamlines, wood, glass, and mid-century palettes | Atompunk, period comedy, family, commercial |
@@ -339,25 +339,25 @@ Key visual takeaway: all four panels simultaneously alter energy systems, transp
 | Synthwave | 1980s electronic retro, grids, sunsets, and neon | Retro-future, music, racing; not equivalent to cyberpunk |
 | Vaporwave | Consumer imagery, early digital graphics, classical statues, and deadpan irony | Experimental, internet culture, consumer satire |
 | Y2K | Turn-of-the-millennium metallic plastics, liquid interfaces, bright digital optimism | Youth, tech comedy, fashion, retro-future |
-| Eco-organic | Biomorphic forms, recycled materials, natural ventilation, and living ecosystems | Solarpunk, healing, future public spaces |
+| Eco-organic | Biomorphic forms, recycled materials, natural ventilation, and living ecosystems | Solarpunk, restorative/cozy dramas, future public spaces |
 
 > When drawing on regional cultures, you must specify the exact country, region, ethnic group, era, materials, and way of life; "Eastern", "African", or "ethnic style" cannot stand alone as a finished art-direction plan.
 
 ---
 
-## 4. Atlas of Cinematography, Light & Color, and Image Surface
+## 4. Cinematography, Light & Color, and Image Surface Atlas
 
-### 4.1 Four Common Finished-Image Temperaments
+### 4.1 Four Common Photographic Looks
 
-![Film Visual Style Coordinate System and Glossary: 4.1 Four Common Finished-Image Temperaments (17-noir-high-contrast, original teaching illustration)](../../../docs/assets/examples/photorealistic/color-tone/17-noir-high-contrast.jpg)
+![Film Visual Style Coordinate System and Glossary: 4.1 Four Common Photographic Looks (17-noir-high-contrast, original teaching illustration)](../../../docs/assets/examples/photorealistic/color-tone/17-noir-high-contrast.jpg)
 
-![Film Visual Style Coordinate System and Glossary: 4.1 Four Common Finished-Image Temperaments (18-cyberpunk-neon, original teaching illustration)](../../../docs/assets/examples/photorealistic/color-tone/18-cyberpunk-neon.jpg)
+![Film Visual Style Coordinate System and Glossary: 4.1 Four Common Photographic Looks (18-cyberpunk-neon, original teaching illustration)](../../../docs/assets/examples/photorealistic/color-tone/18-cyberpunk-neon.jpg)
 
-![Film Visual Style Coordinate System and Glossary: 4.1 Four Common Finished-Image Temperaments (21-dream-softening, original teaching illustration)](../../../docs/assets/examples/photorealistic/color-tone/21-dream-softening.jpg)
+![Film Visual Style Coordinate System and Glossary: 4.1 Four Common Photographic Looks (21-dream-softening, original teaching illustration)](../../../docs/assets/examples/photorealistic/color-tone/21-dream-softening.jpg)
 
-![Film Visual Style Coordinate System and Glossary: 4.1 Four Common Finished-Image Temperaments (19-faded-post-apocalypse, original teaching illustration)](../../../docs/assets/examples/photorealistic/color-tone/19-faded-post-apocalypse.jpg)
+![Film Visual Style Coordinate System and Glossary: 4.1 Four Common Photographic Looks (19-faded-post-apocalypse, original teaching illustration)](../../../docs/assets/examples/photorealistic/color-tone/19-faded-post-apocalypse.jpg)
 
-### 4.2 Quick Reference for Cinematography and Image Temperament
+### 4.2 Quick Reference for Cinematography and Photographic Look
 
 | Style Entry Point | Observable Result | Common Applications |
 |---|---|---|
@@ -371,7 +371,7 @@ Key visual takeaway: all four panels simultaneously alter energy systems, transp
 | Practical Functional Light | Screens, instrument panels, fluorescent tubes, streetlights, and other in-frame sources dominating | Hard sci-fi, industrial, night scenes, tech thriller |
 | Neon Lighting | Colored light sources tinting subjects, reflections, and scattering in mist | Urban night scenes, music, neo-noir, cyberpunk |
 | Candlelight / Firelight | Warm flicker, localized exposure, dark backgrounds | Historical, gothic, religious, intimate scenes |
-| Backlight / Rim Light | Bright subject edges, palpable air and spatial depth | Youth, epic, dreamlike, heroic moments |
+| Backlight / Rim Light | Bright subject edges, atmospheric depth, and spatial separation | Youth, epic, dreamlike, heroic moments |
 | Volumetric Light | Light beams made visible by fog, dust, or smoke | Sacred, industrial, horror, stage |
 | High-contrast Black & White | Form, texture, and shadow replacing color | Noir, expressionism, documentary, experimental |
 | Monochrome | A single hue governing the entire frame | Dream sequences, institutional spaces, emotional passages |
@@ -379,8 +379,8 @@ Key visual takeaway: all four panels simultaneously alter energy systems, transp
 | High Saturation | Intense color, outward graphic energy and emotional projection | Comedy, musical, fairy tale, pop |
 | Pastel | Low-contrast soft hues, clean surfaces, sense of intimacy or artifice | Youth, cozy, storybook, satire |
 | Cold Industrial | Blue-gray, green-gray, hard surfaces, and functional lighting | Military, hard sci-fi, institutional thriller |
-| Warm Memory | Warm amber, soft contrast, light haze, and medium artifacts | Flashbacks, family, coming-of-age, nostalgia |
-| Teal & Orange | Cool backgrounds complementing warm skin tones | Action, commercial genre, sunset; requires restraint against template feel |
+| Warm Memory | Warm amber, soft contrast, light haze, and analog medium artifacts | Flashbacks, family, coming-of-age, nostalgia |
+| Teal & Orange | Cool backgrounds complementing warm skin tones | Action, commercial genre, sunset; requires restraint against cookie-cutter grading |
 | Film Grain | Grain, soft highlights, nonlinear color response, and subtle instability | Period piece, memory, drama, retro genre |
 | Bleach Bypass | Desaturated, high contrast, silver-retention sheen and gritty texture | War, crime, disaster |
 | VHS / Analog Video | Scanlines, color shift, low resolution, tape noise, and timecode | Found footage, period, horror, media archaeology |
@@ -393,9 +393,9 @@ Key visual takeaway: all four panels simultaneously alter energy systems, transp
 | Ultra-wide Monumental | Contrast in scale between human figures and geography or architecture | Epic, sci-fi, war, adventure |
 | Surveillance / Screen POV | Fixed high angles, UI overlays, degraded image quality, and access restrictions | Tech thriller, crime, screenlife |
 
-> For full selections of shot scale, angle, camera position, camera movement, focal length, and temporal sampling, see A2-Directing: *Lens Language Mechanisms and Camera Behavior* (A2-08); this knowledge note covers only overall cinematographic temperament.
+> For full selections of shot scale, angle, camera position, camera movement, focal length, and temporal sampling, see `A2-Directing`: *Camera Language Mechanisms and Camera Behavior* (A2-08); this knowledge note covers only overall photographic look and texture.
 
-![Film Visual Style Coordinate System and Glossary: 4.2 Quick Reference for Cinematography and Image Temperament (00-six-camera-axes, original teaching illustration)](../../../docs/assets/examples/photorealistic/camera-language-mechanisms/00-six-camera-axes.png)
+![Film Visual Style Coordinate System and Glossary: 4.2 Quick Reference for Cinematography and Photographic Look (00-six-camera-axes, original teaching illustration)](../../../docs/assets/examples/photorealistic/camera-language-mechanisms/00-six-camera-axes.png)
 
 ---
 
@@ -405,23 +405,23 @@ Key visual takeaway: all four panels simultaneously alter energy systems, transp
 
 | Colloquial Label | Truly Observable Mechanisms | Recommended Rewrite |
 |---|---|---|
-| "Makoto Shinkai vibe / Shinkai style" | High-detail modern cities and transit spaces, dramatic skies and weather, strong backlighting/highlights, cool-warm separation, youthful distance and missed connections | Digital 2D; high-detail urban backgrounds; cumulus clouds and rain-shower weather lighting; cool blue shadows + warm sunset glow; youthful alienation in commuter spaces |
-| "Studio Ghibli vibe" | Hand-drawn 2D, lived-in environments, coexistence of nature and machinery, warm materials, restrained fantasy, and clear physical action | Hand-drawn 2D; organic nature; aged wood/metal everyday objects; daily labor; warm natural light; subtle supernatural elements |
-| "Pixar vibe" | Stylized 3D, clear silhouettes and proportions, material storytelling, expressive faces, and clear emotional objectives | Rounded stylized 3D; distinct character silhouette contrast; tactile materials; clear eye lines and body acting; family adventure |
-| "Disney vibe" | Varies widely across eras; may refer to classic hand-drawn animation, musical fairy tales, or contemporary stylized 3D | Must specify the era, 2D/3D medium, musical/fairy-tale elements, character proportions, and acting density |
+| "Makoto Shinkai look / style" | High-detail modern cities and transit spaces, dramatic skies and weather, strong backlighting/highlights, cool-warm separation, youthful distance and missed connections | Digital 2D; high-detail urban backgrounds; cumulus clouds and rain-shower weather lighting; cool blue shadows + warm sunset glow; youthful alienation in commuter spaces |
+| "Studio Ghibli look" | Hand-drawn 2D, lived-in environments, coexistence of nature and machinery, warm materials, restrained fantasy, and clear physical action | Hand-drawn 2D; organic nature; aged wood/metal everyday objects; daily labor; warm natural light; subtle supernatural elements |
+| "Pixar look" | Stylized 3D, clear silhouettes and proportions, material storytelling, expressive faces, and clear emotional objectives | Rounded stylized 3D; distinct character silhouette contrast; tactile materials; clear eye lines and body acting; family adventure |
+| "Disney look" | Varies widely across eras; may refer to classic hand-drawn animation, musical fairy tales, or contemporary stylized 3D | Must specify the era, 2D/3D medium, musical/fairy-tale elements, character proportions, and acting density |
 | "Japanese Animation / Anime" | A broad industry and cultural umbrella, not a single unified art style | Further specify linework, shading, background realism, action frame density, genre, and lighting/color |
 | "Chinese Animation / Donghua style" | Covers ink-wash, cel-shaded, photorealistic 3D, stylized 3D cartoon, paper-cut, and other paths | Further specify the exact craft, cultural source, character proportions, materials, and motion |
 | "American Comics style" | May refer to comic halftones, superhero realism, exaggerated cartooning, and more | Specify paneling/Ben-Day dots/ink lines/massing/palette, and whether it is 3D |
-| "Manhwa / Webtoon vibe" | Clean digital linework, vertical-scroll panel pacing, detailed characters, simplified or 3D-assisted backgrounds | Specify aspect ratio, shot density, linework, and the detail budget between characters and backgrounds |
-| "Wes Anderson vibe" | Dead-on frontal framing, strict symmetry, limited pastel palette, planar blocking, storybook art direction | Frontal eye-level camera; central symmetry; limited pastel palette; lateral planar tracking; precise prop arrangement |
-| "Wong Kar-wai vibe" | Urban intimacy and missed connections, foreground obstruction/reflections, localized colored practicals, slow-shutter/step-printing feel, subjective time and music | Close urban characters; foreground obstruction; colored practical lighting inside the frame; controlled slow-shutter motion blur; fragmented subjective time |
-| "Villeneuve vibe" | Monumental architectural scale, restrained color, fog/dust, institutional spaces, tiny human figures, slow oppressive tension | Ultra-wide monumental scale; small character frame share; low saturation; volumetric fog; steady, slow cinematography |
-| "Nolan vibe" | Large-format scale, practical-feeling effects, cross-cut timelines, clear mission mechanics, austere material world | Tactile large-scale set pieces; clear spatial objectives; cross-cut multiple timelines; desaturated cool slate vs. warm earth contrast |
-| "Fincher vibe" | Exact camera placement, controlled camera movement, low-light digital texture, cool hues, informational and psychological control | Stable precision framing; subtle controlled push-ins; low-key cool green/yellow cast; clean shadows; procedural spaces |
-| "Tim Burton vibe" | Gothic fairy tale, elongated or exaggerated silhouettes, warped architecture, black-and-white with a single accent color, macabre warmth | Gothic fairy tale; elongated silhouettes; skewed suburban architecture; black-and-white + single warm accent; stop-motion material feel |
-| "Zhang Yimou vibe" | Large color blocks, crowd formations, ritual, spatial power dynamics, and color-driven storytelling | Single dominant hue; crowd geometry; architectural axes; faction-coded costume colors; ritualized blocking |
-| "Akira Kurosawa vibe" | Weather, telephoto crowds, lateral movement, clear terrain, and physical conflict | Wind, rain, and dust; multi-layered crowd composition; lateral action; active terrain; simultaneous foreground-background storytelling |
-| "Tarkovsky vibe" | Duration, elemental matter like water/fire/wind, ruins/nature, permeation of dream and memory | Restrained long takes; real water/fire/wind; decaying spaces; slow transitions between subjective and objective time |
+| "Manhwa / Webtoon look" | Clean digital linework, vertical-scroll panel pacing, detailed characters, simplified or 3D-assisted backgrounds | Specify aspect ratio, shot density, linework, and the detail budget between characters and backgrounds |
+| "Wes Anderson look" | Dead-on frontal framing, strict symmetry, limited pastel palette, planar blocking, storybook art direction | Frontal eye-level camera; central symmetry; limited pastel palette; lateral planar tracking; precise prop arrangement |
+| "Wong Kar-wai look" | Urban intimacy and missed connections, foreground obstruction/reflections, localized colored practicals, slow-shutter/step-printing feel, subjective time and music | Close urban characters; foreground obstruction; colored practical lighting inside the frame; controlled slow-shutter motion blur; fragmented subjective time |
+| "Villeneuve look" | Monumental architectural scale, restrained color, fog/dust, institutional spaces, tiny human figures, slow oppressive tension | Ultra-wide monumental scale; small character frame share; low saturation; volumetric fog; steady, slow cinematography |
+| "Nolan look" | Large-format scale, practical-feeling effects, cross-cut timelines, clear mission mechanics, austere material world | Tactile large-scale set pieces; clear spatial objectives; cross-cut multiple timelines; desaturated cool slate vs. warm earth contrast |
+| "Fincher look" | Exact camera placement, controlled camera movement, low-light digital texture, cool hues, informational and psychological control | Stable precision framing; subtle controlled push-ins; low-key cool green/yellow cast; clean shadows; procedural spaces |
+| "Tim Burton look" | Gothic fairy tale, elongated or exaggerated silhouettes, warped architecture, black-and-white with a single accent color, macabre warmth | Gothic fairy tale; elongated silhouettes; skewed suburban architecture; black-and-white + single warm accent; stop-motion material feel |
+| "Zhang Yimou look" | Large color blocks, crowd formations, ritual, spatial power dynamics, and color-driven storytelling | Single dominant hue; crowd geometry; architectural axes; faction-coded costume colors; ritualized blocking |
+| "Akira Kurosawa look" | Weather, telephoto crowds, lateral movement, clear terrain, and physical conflict | Wind, rain, and dust; multi-layered crowd composition; lateral action; active terrain; simultaneous foreground-background storytelling |
+| "Tarkovsky look" | Duration, elemental matter like water/fire/wind, ruins/nature, permeation of dream and memory | Restrained long takes; real water/fire/wind; decaying spaces; slow transitions between subjective and objective time |
 
 > These names are knowledge-search entry points, not licenses to copy. Official designs and AI prompts should use only the general mechanisms in the right two columns, without asking models to imitate living creators.
 
@@ -447,7 +447,7 @@ No director or studio names are used as generation instructions in this figure; 
 
 ---
 
-## 6. Library of Complete Style Combinations
+## 6. Combined Style Library
 
 ### 6.1 Combining Styles Is Not "Stuffing Every Noun In", It Means Assigning One Job to Each Term
 
@@ -487,7 +487,7 @@ Once the same basic action is rebuilt by four different combinations, the charac
 |---|---|---|---|
 | 2D-01 | Digital Cel 2D + Crisp Urban Weather Light + Youth Romance | Translucent cityscapes, cloud layers, and commuter spaces carry emotional distance | Reduced to generic wallpaper skies |
 | 2D-02 | Ink-Wash 2D + Wuxia + Negative Space + Expressive Motion | Brushwork energy and terrain jointly convey physical force | Black-and-white mist replacing action choreography |
-| 2D-03 | Frame-by-Frame Watercolor + Solarpunk + Coming-of-Age | Ecological communities and seasonal shifts build a gentle future | Drawing nothing but greenery |
+| 2D-03 | Frame-by-Frame Watercolor + Solarpunk + Coming-of-Age | Ecological communities and seasonal shifts build a gentle future | Reducing solarpunk to decorative greenery |
 | 2D-04 | Comic Halftone + Cyberpunk + Neo-noir | Graphic urban oppression and identity conflict | Halftone dots, neon, and UI fighting each other |
 | 2D-05 | Flat Vector + Black Comedy + Mid-century | Clean geometry and absurd institutions create satire | Looking like a corporate explainer video |
 | 2D-06 | Pixel Art + Post-Apocalyptic + Limited Palette | Resource systems and survival states are highly legible | Inconsistent pixel scale across shots |
@@ -503,7 +503,7 @@ Once the same basic action is rebuilt by four different combinations, the charac
 | ID | Combination Formula | Final Visual Result | Primary Risk |
 |---|---|---|---|
 | 3D-01 | PBR 3D + Hard Sci-Fi + Brutalism + Observational Documentary | Credible engineering, heavy institutions, and small human scale | Nothing but cold gray metal |
-| 3D-02 | Stylized 3D + Cozy Fantasy + Pastel | Soft forms and safe daily routines create a healing tone | Becoming overly juvenile or saccharine |
+| 3D-02 | Stylized 3D + Cozy Fantasy + Pastel | Soft forms and safe daily routines create a comforting, restorative tone | Becoming overly juvenile or saccharine |
 | 3D-03 | Cel Shading 3D + Cyberpunk + Neo-noir + Art Deco | 3D blocking coexists with comic-book graphic punch | Outlines, shadows, and neon competing for visual hierarchy |
 | 3D-04 | Painterly NPR + Dark Fantasy + Art Nouveau | Painterly surfaces unify with organic magic | Brushstrokes boiling across frames |
 | 3D-05 | Low-poly + Fable + Minimalism | Simplified forms make rules and emotions clearer | Mistaken for low-budget production |
@@ -527,7 +527,7 @@ Once the same basic action is rebuilt by four different combinations, the charac
 | LIVE-06 | Live-Action + Social Realism + Handheld Natural Light + Production Sound | Direct access to characters' circumstances and environmental ties | Roughness masquerading as authenticity |
 | LIVE-07 | Live-Action + Youth + French New Wave Mechanisms + Jump Cuts | Lightness, self-reflexivity, and immediacy | Aimless handheld shaking and random jump cuts |
 | LIVE-08 | Live-Action + War / Disaster + Bleach Bypass | Gritty materiality, attrition, and urgency | Uniform muddy gray with no information hierarchy |
-| LIVE-09 | Live-Action + Wuxia + Wide Continuous Blocking + Weather | Clear relationships between bodies, weapons, and terrain | Chasing wire-fu flying and slow motion only |
+| LIVE-09 | Live-Action + Wuxia + Wide Continuous Blocking + Weather | Clear relationships between bodies, weapons, and terrain | Chasing weightless wire-fu and slow motion only |
 | LIVE-10 | Live-Action + Surrealism + Soft Focus / Impossible Connections | Everyday reality is gradually rewritten by the subconscious | Random dream collage |
 | LIVE-11 | Virtual Production + Space Opera + Classical Symmetry | Actors and interstellar megastructures share the same stage | Flat LED-wall appearance |
 | LIVE-12 | Screenlife + Tech Thriller + Real-Time Pacing | Actions, permissions, and countdowns drive the plot | UI acting as pure decoration |
@@ -536,7 +536,7 @@ Once the same basic action is rebuilt by four different combinations, the charac
 
 | ID | Combination Formula | Final Visual Result | Primary Risk |
 |---|---|---|---|
-| MIX-01 | Puppet Stop-Motion + Gothic Romance + German Expressionism | Material tactility combines with psychologically warped spaces | Set design overpowering character relationships |
+| MIX-01 | Puppet Stop-Motion + Gothic Romance + German Expressionism | Tactile materiality combines with psychologically warped spaces | Set design overpowering character relationships |
 | MIX-02 | Clay Stop-Motion + Black Comedy + Candy Colors | Soft appearance plays in counterpoint against cruel content | Contrast without thematic substance |
 | MIX-03 | Object Animation + Consumer Satire + Pop Art | Products, repetition, and sound jointly critique consumerism | Brand and copyright issues spiraling out of control |
 | MIX-04 | Cutout Stop-Motion + Folklore + Regional Motifs | Silhouettes, materials, and oral tradition align | Generic pan-cultural pastiche |
@@ -571,7 +571,7 @@ Deliver instead:
 
 ---
 
-## 7. Reverse Lookup by Target: Starting from the Feel You Want When You Do Not Know the Name
+## 7. Reverse-Lookup Styles by Target Goal: Starting from the Feel You Want When You Do Not Know the Name
 
 | Target Look & Feel | Recommended Starting Combination |
 |---|---|
@@ -615,7 +615,7 @@ Deliver instead:
 |---|---|
 | 2D / 3D | Describes the production structure of assets and space; does not dictate genre or mood |
 | 3D CGI / Stereoscopic 3D | The former is 3D asset production; the latter is dual-eye parallax projection |
-| 2.5D | Non-standardized term; rewrite as a concrete setup, e.g., "six 2D flats placed inside 3D camera space" |
+| 2.5D | Non-standardized term; rewrite as a concrete setup, e.g., "2D cards staged inside 3D camera space" |
 | Cel Animation / Cel Style | The former originally refers to layered transparent-cel shooting; the latter may only mean flat fills and hard shadows |
 | Cel Animation / Cel Shading | One is a historical animation craft; the other is a non-photorealistic shader commonly used in 3D |
 | PBR / Realism | PBR is a material and lighting model; if proportions, lensing, animation, and compositing lack credibility, it still will not read as real |
@@ -626,7 +626,7 @@ Deliver instead:
 | Anime / Single Visual Style | Anime is a broad industrial and cultural umbrella encompassing diverse line styles, coloring, motion, and genres |
 | Donghua (Chinese Animation) / Single Visual Style | Donghua encompasses 2D, 3D, ink-wash, paper-cut, photorealistic, and cartoon directions alike |
 | Sci-Fi / Cyberpunk | Sci-fi is the parent genre; cyberpunk is a subgenre centered on high technology, power, the body, and social disorder |
-| Cyberpunk / Neon Night City | Neon is merely a possible lighting outcome; without technological power and class tension, it is just a futuristic nightscape |
+| Cyberpunk / Neon Night City | Neon is only one possible lighting choice; without technological power and class tension, it is just a futuristic nightscape |
 | Solarpunk / Green Architecture | Solarpunk also requires systems of energy, community, labor, repair, and social justice |
 | Steampunk / Dieselpunk / Atompunk | Centered respectively on steam-era, internal-combustion/interwar machine culture, and atomic-age futurism |
 | Film Noir / Neo-noir | Noir primarily denotes a historical cycle and tradition; Neo-noir transposes its themes and forms into later eras |
@@ -642,7 +642,7 @@ Deliver instead:
 - This note covers: picking styles from visual references, identifying styles, combining styles, and shaping an end-to-end production direction.
 - `A2-Directing` *Genre Grammar* covers: why genres work, audience expectations, and narrative mechanics.
 - `A2-Directing` *Director and Cinematographer Styles* covers: complete mechanisms and case studies of specific auteurs and directors of photography.
-- `A2-Directing` *Shot Language Mechanisms and Camera Behavior* covers: shot scale, angle, camera placement, camera movement, focal length, and temporal sampling.
+- `A2-Directing` *Camera Language Mechanisms and Camera Behavior* (A2-08) covers: shot scale, angle, camera placement, camera movement, focal length, and temporal sampling.
 - `A1-Cinematography` notes cover: precise execution of lighting, color, composition, depth of field, and camera parameters.
 - `B2-Prompt-Engineering` notes cover: translating chosen styles into observable single-shot prompts; each shot prompt describes only what actually exists in that frame.
 

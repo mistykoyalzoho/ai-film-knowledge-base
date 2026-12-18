@@ -2,7 +2,7 @@
 
 > Purpose (Quick Reference + Deep Dive): First translate character objectives, relationship shifts, and information order into shootable positions and movement, then invoke the 22 existing blocking illustrations. Covers 30 character-relationship positioning patterns, power shifts, ensemble organization, auteur case-study translation, and the dual-channel AI generation workflow of "top-down spatial map + audience frame."
 
-> Scope: This knowledge note governs how characters and space are organized; for frame headroom, geometric composition, and depth parameters, see the Composition System note in A1-Cinematography; for axis, camera placement, and coverage, see the Film Grammar Mechanics and Camera Behavior note in A2-Directing. Terms like "power positioning" or "Johnnie To-style staging" are entry points, not fixed formulas or style labels that work by surface appearance alone.
+> Scope: This knowledge note governs how characters and space are organized; for framing room, geometric composition, and depth parameters, see *Composition System* (A1-04) in `A1-Cinematography`; for axis, camera placement, and coverage, see *Camera Language Mechanisms and Camera Behavior* (A2-08) in `A2-Directing`. Terms like "power positioning" or "Johnnie To-style staging" are entry points, not rigid formulas or surface-level style skins.
 
 ## Build the Right Model First
 
@@ -96,7 +96,7 @@ If the relationship map before and after the movement is completely identical, t
 The "Definition & Function" column lists common tendencies; actual effects depend on context rather than mechanical one-to-one rules.
 
 > [!visual-note] Visual Note
-> Each item below is paired with a standalone original realistic visual illustration labeled with its Chinese and English titles, character/camera relationship, and a one-line key takeaway. These illustrations build intuitive visual recognition; they are not actual film frames and do not replace real camera placement, focal-length, and location tests.
+> Each item below is paired with a standalone original photorealistic illustration labeled with its English title, character/camera relationship, and a one-line key takeaway. These illustrations build intuitive visual recognition; they are not actual film frames and do not replace real camera placement, focal-length, and location tests.
 
 | Item | Definition & Function | Classic Study Cases | Common Missteps |
 |---|---|---|---|
@@ -248,15 +248,15 @@ There are only five reusable mechanisms:
 
 Translatable principle: Group characters by faction and vector of action first, then reinforce collective will through banners, wind, rain, dust, or running trajectories. The point is not to "add rain," but to align or counter-align environmental motion with the characters' hesitation, rallying, rout, or charge.
 
-### 3. Francis Ford Coppola / Gordon Willis: Static Power Center + Orbiting Others
+### 3. Francis Ford Coppola / Gordon Willis: Static Power Center + Satellite Orbits
 
-![Blocking and Mise-en-Scène: 3. Francis Ford Coppola / Gordon Willis: Static Power Center + Orbiting Others (25-static-power-center-real-scene-v0.1, original teaching illustration)](../../../docs/assets/examples/photorealistic/blocking/25-static-power-center-real-scene-v0.1.png)
+![Blocking and Mise-en-Scène: 3. Francis Ford Coppola / Gordon Willis: Static Power Center + Satellite Orbits (25-static-power-center-real-scene-v0.1, original teaching illustration)](../../../docs/assets/examples/photorealistic/blocking/25-static-power-center-real-scene-v0.1.png)
 
 > [!note]- Precision Blocking Control Diagram (expand if needed)
 
-![Blocking and Mise-en-Scène: 3. Francis Ford Coppola / Gordon Willis: Static Power Center + Orbiting Others (blocking-static-power-orbits, original teaching illustration)](../../../docs/assets/examples/blocking-static-power-orbits.svg)
+![Blocking and Mise-en-Scène: 3. Francis Ford Coppola / Gordon Willis: Static Power Center + Satellite Orbits (blocking-static-power-orbits, original teaching illustration)](../../../docs/assets/examples/blocking-static-power-orbits.svg)
 
-**Ready-to-Use Base Blocking (6 people)**: Power-holder P sits in a fixed position in the background. Visitor V1 enters from the foreground doorway and stops in front of the desk, while V2 waits outside the clearance line. Staffer S1 stays to the rear side taking notes, and S2 skirts along the wall to relay orders. Gatekeeper G occupies the sole entrance. P only needs to make a single gesture of permission or refusal, and the paths, postures, or work tempo of the other five shift in response.
+**Ready-to-Use Base Blocking (6 people)**: Power-holder P sits motionless in the background. Visitor V1 enters from the foreground doorway and stops before the desk, while V2 waits outside the clearance line. Aide S1 stays to the rear flank taking notes, and S2 moves along the perimeter to relay orders. Gatekeeper G guards the sole entrance. P needs only a single gesture of permission or refusal to shift the paths, postures, or tempo of the other five.
 
 - **Depth Planes**: Place the gatekeeper and lateral messenger in the foreground, the petitioner and waiting figure in the midground, and P with the recorder in the background; this establishes the power center without inflating P's physical scale in the frame.
 - **Headcount Variants**: For 3 people, keep "P + visitor + gatekeeper/recorder"; for 9 people, add figures in queue, a second messenger, and a rear-flank observer, while never allowing everyone to crowd around P at once.
@@ -310,7 +310,7 @@ Simply writing "the character is on the left" or "three people form a triangle" 
 - Mark who occludes whom, who can see whom, and who controls the exits;
 - Use strictly as a control reference, and explicitly prohibit grid lines, letters, or arrows from appearing in the final image.
 
-### Channel B: Viewer-Frame Description (Observable Outcome)
+### Channel B: Audience-Frame Description (Observable Outcome)
 
 Write in this order:
 
@@ -338,7 +338,7 @@ Example:
 - BFI, "Where to begin with Johnnie To", 2022 (ensemble heroes, precise composition, tableaux, and restrained stillness): https://www.bfi.org.uk/features/where-begin-with-johnnie-to
 - BAFTA, "Johnnie To: A Life in Pictures", 2015 (ensemble focus, silence-and-eruption pacing, and creative process): https://www.bafta.org/media-centre/press-releases/johnnie-to-a-life-in-pictures/
 
-Reliability note: The definition of blocking and tableau mechanics come from textbooks and film studies; the Johnnie To material is cross-verified across his own interview, BFI, and BAFTA; the 30-type taxonomy and the "dual-channel" method are working frameworks built from those mechanics and this repository's production experience, not claimed as universal industry standards. All psychological effects are context-dependent tendencies.
+Reliability note: The definitions of blocking and tableau mechanics come from textbooks and film studies; the Johnnie To material is cross-verified across his own interview, BFI, and BAFTA; the 30-type taxonomy and the "dual-channel" method are working frameworks built from those mechanics and this repository's production experience, not claimed as universal industry standards. All psychological effects are context-dependent tendencies.
 
 ## Core Blocking Principle
 

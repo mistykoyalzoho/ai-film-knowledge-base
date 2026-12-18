@@ -3,7 +3,7 @@
 > Purpose (Auteur and Cinematography Collaboration Case Library): Layer 1 provides a quick-reference index of the visual mechanisms across 21 directors and directors of photography (DPs); Layer 2 provides 15 in-depth case studies. Names are used solely to locate specific works and collaborative lineages. In actual production, every reference must be translated into observable camera placement, character staging, camera movement, lighting and color, editing, and sound mechanisms—never imitate an auteur's style directly.
 
 > Overall Note Scope: These style breakdowns synthesize representative works rather than exhaustive filmographies. Descriptions of "narrative function" and "psychological effect" reflect common tendencies rather than guaranteed outcomes. Layer 2 preserves original source links and reliability rating fields.
-> Prompt implementation: For Dreamina phrasing, see "Complete Dreamina Camera Movement and Lighting Glossary" in B3-Platform-Practice; for the master cinematic parameter table, see "Cinematic Image Prompt Skill" in B2-Prompt-Engineering.
+> Prompt implementation: For Dreamina phrasing, see *Dreamina Camera Movement and Lighting Glossary* (B3-13) in `B3-Platform-Practice`; for the master cinematic parameter table, see *Cinematic Image Prompt Skill* (B2-09) in `B2-Prompt-Engineering`.
 
 > [!important] An Auteur's Name Is Not a Camera Parameter
 > Phrases like "a Wong Kar-wai shot," "a Nolan shot," or "Deakins lighting" may only serve as search entry points—never as primary technical terminology or final production directives. First go to A2-08 "Camera Language Mechanisms and Camera Behavior" to select the narrative task, viewing POV, camera placement, path, movement texture, time treatment, and continuity, then return to this note to verify whether specific film cases support that combination. The joint output of the director, DP, camera operator, production design, lighting, editing, and color grading must never be attributed to a single name.
@@ -115,7 +115,7 @@
 - Camera movement: Tracking shots, rapid push-ins, rotational/whip moves, and subjective kinetic motion.
 - Lighting/Color: Urban night, neon, stage lighting, and religious motifs.
 - Editing: Music-driven pacing, rapid montages, and psychological rhythm.
-- Sound: Pop music needles, voice-over narration, and urban ambient noise.
+- Sound: Pop-music needle drops, voice-over narration, and urban ambient noise.
 - Narrative function: Makes the audience feel the character's internal compulsion.
 - Case studies: *Taxi Driver*, *Goodfellas*, *Raging Bull*.
 - Common misreading: Dropping in pop songs without establishing character desire.
@@ -127,7 +127,7 @@
 ![Director and Cinematographer Styles: 5. Wong Kar-wai (Director) (14-fragmented-city-time, original teaching illustration)](../../../docs/assets/examples/photorealistic/camera-language-mechanisms/14-fragmented-city-time.png)
 
 - Core visual logic: Memory, missed connections, and emotional afterimages inside cramped spaces. This is a film mechanism formed jointly by directing, cinematography, production design, performance, editing, and music—not a fixed "Wong Kar-wai shot."
-- Mechanism formula (case translation): Cramped real-world space + close observation / partial occlusion + off-center framing / reflections / misaligned figures + mixed practical location lighting + following or partial observation + time treatments such as step-printing / motion blur + ellipsis / repetition / voice-over.
+- Mechanism formula (case translation): Cramped real-world space + close observation / partial occlusion + off-center framing / reflections / misaligned figures + mixed practical location lighting + following or partially obstructed camera + time treatments such as step-printing / motion blur + ellipsis / repetition / voice-over.
 - Lens/Composition: Frame-within-a-frame, back or rear three-quarter angles, mirror and glass reflections, corridors, and staggered figures; not all elements appear simultaneously in every film or sequence.
 - Camera movement and time: Following, handheld, or partial observation; low frame rates, longer exposures, and step-printing / duplicated frames must be verified per specific film and cannot be lazily lumped together as "slow motion."
 - Lighting/Color: Neon, warm hues, deep shadows, and reflections.
@@ -265,18 +265,18 @@
 
 - **Core Visual Logic**: Built on a methodology of "single-camera prime lenses + practical lighting + intimate medium-wide focal lengths," rejecting spectacle for spectacle's sake so that light and framing serve character psychology and narrative pacing. Advocates that the camera should remain "invisible," never letting technical craft upstage the story.
 - **Lens & Framing Approach**: Favors precise single-camera composition over multi-camera coverage; uses relatively wide focal lengths close to the subject to build physical intimacy between audience and character; maintains restrained framing, often centered or slightly off-center, leaving room for environmental information without distracting attention. On *1917*, he primarily used an ARRI Signature Prime 40mm T/1.8 (roughly 90% of the film's shots); on the large-format Alexa Mini LF, 40mm behaves close to a standard field of view rather than a wide-angle, preserving natural human-eye perspective to sustain spatial continuity across the single-take illusion.
-- **Camera Movement Characteristics**: Minimalist camera movement—if a locked-off frame works, keep it still; any movement must serve to "guide the viewer's gaze as it follows characters through space." In *1917*, operators combined Steadicam and the Trinity stabilizer for continuous motion, switching to handheld during combat sequences to heighten immediacy.
-- **Lighting & Color Approach**: Practical light sources first—relying whenever possible on visible in-frame lamps, fire, screens, and daylight as the key light, minimizing traces of conventional artificial lighting. *Blade Runner 2049* makes extensive use of in-frame holographic ads, neon, and searchlights cutting through fog; *No Country for Old Men* relies almost entirely on natural light with high contrast and no fill light. In color, he excels at monochromatic dominance (burnt-orange wasteland / cold-blue rainy night).
-- **Editing Characteristics**: As DP he does not direct the edit, but his single-camera compositions leave clean cut points for the editor; in his collaborations with the Coen Brothers, "hard cuts + environmental pillow shots" frequently establish a sense of place. In *1917*, editing is rendered invisible through the "one-shot" format.
-- **Sound Approach**: Not directly under his remit, yet in-frame sound sources (footsteps, wind, machinery) often form the foundation for ambient sound design; emphasizes authentic alignment between spatial sound and on-screen light sources.
+- **Camera Movement**: Minimalist camera movement—if a locked-off frame works, keep it still; any movement must serve to "guide the viewer's gaze as it follows characters through space." In *1917*, operators combined Steadicam and the ARRI Trinity stabilizer for continuous motion, switching to handheld during combat sequences to heighten immediacy.
+- **Lighting & Color**: Practical light sources first—relying whenever possible on visible in-frame lamps, fire, screens, and daylight as the key light, minimizing traces of conventional artificial lighting. *Blade Runner 2049* makes extensive use of in-frame holographic ads, neon, and searchlights cutting through fog; *No Country for Old Men* relies almost entirely on natural light with high contrast and no fill light. In color, he excels at monochromatic dominance (burnt-orange wasteland / cold-blue rainy night).
+- **Editing**: As DP he does not direct the edit, but his single-camera compositions leave clean cut points for the editor; in his collaborations with the Coen Brothers, "hard cuts + environmental pillow shots" frequently establish a sense of place. In *1917*, editing is rendered invisible through the "one-shot" format.
+- **Sound**: Not directly under his remit, yet in-frame sound sources (footsteps, wind, machinery) often form the foundation for ambient sound design; emphasizes authentic alignment between spatial sound and on-screen light sources.
 - **Narrative Function**: Uses shifts in lighting to mark narrative turning points (such as the palette shift in *Blade Runner 2049* from orange ruins to a cold blue city, mirroring the character's cognitive displacement); uses shot scale and camera distance to externalize character relationships.
 - **Representative Works**:
   - *1917* (2019) | Director: Sam Mendes | DP: Roger Deakins
   - *Blade Runner 2049* (2017) | Director: Denis Villeneuve | DP: Roger Deakins
   - *No Country for Old Men* (2007) | Directors: Coen Brothers | DP: Roger Deakins
   - *The Shawshank Redemption* (1994) | Director: Frank Darabont | DP: Roger Deakins
-- **AI-Adaptable Methods**: Core prompt template — "single-camera locked composition, practical light sources only (visible lamps/screens/fire as key light), intimate camera distance with natural perspective, naturalistic color with one dominant hue, minimal camera movement, deep focus, no fantasy lighting glow". In storyboarding, specify that "light sources must be visible within the frame" and designate a dominant hue (e.g., burnt orange / cold teal blue).
-- **Common Misreadings**: (1) Thinking Deakins "does not light scenes" — in reality he relies heavily on practical fixtures and soft-light control, which is meticulous lighting design rather than an absence of lighting; (2) Taking *1917* as a literal single take — it is actually a "pseudo-oner" stitched together from multiple long takes via foreground wipes, blackouts, and match-on-action cuts.
+- **AI-Translatable Method**: Core prompt template — "single-camera locked composition, practical light sources only (visible lamps/screens/fire as key light), intimate camera distance with natural perspective, naturalistic color with one dominant hue, minimal camera movement, deep focus, no fantasy lighting glow". In storyboarding, specify that "light sources must be visible within the frame" and designate a dominant hue (e.g., burnt orange / cold teal blue).
+- **Common Misconceptions**: (1) Thinking Deakins "does not light scenes" — in reality he relies heavily on practical fixtures and soft-light control, which is meticulous lighting design rather than an absence of lighting; (2) Taking *1917* as a literal single take — it is actually a stitched "oner" (continuous-shot illusion) joined from multiple long takes via foreground wipes, blackouts, and match-on-action cuts.
 - **Source Links**:
   - https://www.studiobinder.com/blog/roger-deakins-cinematography/
   - https://www.studiobinder.com/blog/1917-one-shot-cinematography/
@@ -289,18 +289,18 @@
 
 - **Core Visual Logic**: Pursuing natural light and continuous space-time to the extreme, using long takes to sustain emotional and physical presence. His methodology can be summarized as "natural light + long take + close handheld," refusing artificial fill light to preserve the unrepeatable quality of real light.
 - **Lens & Framing Approach**: Wide-angle handheld close to the subject, with framing improvising around character movement rather than locking into a pre-composed picture; frequently places figures at a tiny scale within the environment to emphasize human smallness against nature (*The Revenant*, *The Tree of Life*).
-- **Camera Movement Characteristics**: Signature orbiting, tracking, and rotating long takes; the camera flows through the scene like "another character"; *Birdman* stitches multiple long takes into the illusion of a single-shot feature, with the camera continuously following characters through corridors, stage wings, and streets.
-- **Lighting & Color Approach**: Pure natural light — using only sun, fire, and moonlight. *The Revenant* was shot entirely in natural light, racing to capture scenes within narrow golden-hour windows; *The Tree of Life* used zero movie lights, shooting interiors solely with window skylight. Color tends toward warm, low-saturation, filmic tones.
-- **Editing Characteristics**: The long take is itself the antithesis of montage; yet *Birdman* achieves seamless stitching through match-on-action, dark transitions, and CG assistance, designing the edit to be "invisible."
-- **Sound Approach**: Breathing, wind, and water generated by in-frame movement form an immersive soundscape; long takes demand uninterrupted synchronization between sound and image, heightening the sense of presence.
+- **Camera Movement**: Signature orbiting, tracking, and rotating long takes; the camera flows through the scene like "another character"; *Birdman* stitches multiple long takes into the illusion of a single-shot feature, with the camera continuously following characters through corridors, stage wings, and streets.
+- **Lighting & Color**: Pure natural light — using only sun, fire, and moonlight. *The Revenant* was shot entirely in natural light, racing to capture scenes within narrow golden-hour windows; *The Tree of Life* used zero movie lights, shooting interiors solely with window skylight. Color tends toward warm, low-saturation, filmic tones.
+- **Editing**: The long take is itself the antithesis of montage; yet *Birdman* achieves seamless stitching through match-on-action, dark transitions, and CG assistance, designing the edit to be "invisible."
+- **Sound**: Breathing, wind, and water generated by in-frame movement form an immersive soundscape; long takes demand uninterrupted synchronization between sound and image, heightening the sense of presence.
 - **Narrative Function**: Continuous, unbroken temporal flow forces the audience to endure hardship alongside the characters, using the long take to create an "inescapable presence"; the temporality of natural light (sunrise and sunset) becomes the narrative beat.
 - **Representative Works**:
   - *The Revenant* (2015) | Director: Alejandro G. Iñárritu | DP: Emmanuel Lubezki
   - *Birdman* (2014) | Director: Alejandro G. Iñárritu | DP: Emmanuel Lubezki
   - *The Tree of Life* (2011) | Director: Terrence Malick | DP: Emmanuel Lubezki
   - *Gravity* (2013) | Director: Alfonso Cuarón | DP: Emmanuel Lubezki
-- **AI-Adaptable Methods**: Core prompt — "available natural light only, golden hour, continuous long take, handheld wide-angle following subject, subject small in vast landscape, warm low-saturation filmic tones, immersive ambient sound, no artificial fill". For video generation, emphasize "single uninterrupted shot, camera orbits subject".
-- **Common Misreadings**: (1) Assuming three consecutive Oscars (2013/2014/2015) are his only distinction — his true significance lies in the paradigm shift his natural-light methodology brought to the industry; (2) Treating *Birdman* as a literal single take — it is in fact a meticulously engineered pseudo-continuous shot.
+- **AI-Translatable Method**: Core prompt — "available natural light only, golden hour, continuous long take, handheld wide-angle following subject, subject small in vast landscape, warm low-saturation filmic tones, immersive ambient sound, no artificial fill". For video generation, emphasize "single uninterrupted shot, camera orbits subject".
+- **Common Misconceptions**: (1) Assuming three consecutive Oscars (2013/2014/2015) are his only distinction — his true significance lies in the paradigm shift his natural-light methodology brought to the industry; (2) Treating *Birdman* as a literal single take — it is in fact a meticulously engineered stitched continuous-shot illusion.
 - **Source Links**:
   - https://en.wikipedia.org/wiki/Emmanuel_Lubezki
 - **Reliability Rating**: B (Originally rated A; under this note's rubric, only a single Wikipedia source is cited, eligible for upgrade once a second cross-verifying source is added)
@@ -311,31 +311,31 @@
 
 - **Core Visual Logic**: Known as the "Prince of Darkness," renowned for extreme underexposure and overhead lighting that casts deep shadows over the eyes, establishing "visual relativity" — controlling the dark areas of the frame so the viewer must actively "look," using shadow to carry information and moral weight.
 - **Lens & Framing Approach**: Heavy use of top lighting so characters' eye sockets fall into shadow (turning eyes into unreadable black voids), heightening mystery and unknowability; deep focus and occluded compositions; in *Manhattan*, uses black-and-white anamorphic widescreen (2.39:1) to present the geometric order of the city.
-- **Camera Movement Characteristics**: Restrained, predominantly locked-off setups and slow push-ins/pull-outs; never relies on movement, letting composition and light-and-shadow carry the tension.
-- **Lighting & Color Approach**: Deliberately underexposed, pushing faces to the edge of shadow; top light as the primary key setup. The opening interior of *The Godfather* is extremely dark against bright exterior windows, with black-and-gold contrast establishing the enigmatic power of the Corleone family. In color, *The Godfather* pairs warm amber tones against cool shadows.
-- **Editing Characteristics**: Collaborates with the director using slow pacing and pauses to let the shadows "speak"; hard cuts paired with dark-field transitions.
-- **Sound Approach**: Whispers in the dark, church echoes, and closing doors are amplified against shadowed frames, with sound filling in the visual negative space.
+- **Camera Movement**: Restrained, predominantly locked-off setups and slow push-ins/pull-outs; never relies on movement, letting composition and light-and-shadow carry the tension.
+- **Lighting & Color**: Deliberately underexposed, pushing faces to the edge of shadow; top light as the primary key setup. The opening interior of *The Godfather* is extremely dark against bright exterior windows, with black-and-gold contrast establishing the enigmatic power of the Corleone family. In color, *The Godfather* pairs warm amber tones against cool shadows.
+- **Editing**: Collaborates with the director using slow pacing and pauses to let the shadows "speak"; hard cuts paired with dark-field transitions.
+- **Sound**: Whispers in the dark, church echoes, and closing doors are amplified against shadowed frames, with sound filling in the visual negative space.
 - **Narrative Function**: Low-key tonality externalizes moral ambiguity and the corruption of power; eyes recessed into shadow imply that the characters cannot be seen through; black-and-white *Manhattan* abstracts urban emotion through light and shadow.
 - **Representative Works**:
   - *The Godfather* (1972) / *The Godfather Part II* (1974) | Director: Francis Ford Coppola | DP: Gordon Willis
   - *Manhattan* (1979) | Director: Woody Allen | DP: Gordon Willis
   - *Annie Hall* (1977) | Director: Woody Allen | DP: Gordon Willis
-- **AI-Adaptable Methods**: Core prompt — "top lighting casting deep eye-socket shadows, underexposed by 1-2 stops, chiaroscuro, faces half in shadow, warm amber key with cold shadow, anamorphic black-and-white for urban geometry, slow deliberate composition". For image generation, explicitly specify "eyes in shadow, top key light".
-- **Common Misreadings**: (1) Assuming "dark = cheap / poor technique" — in reality it represents supreme control over shadow gradation; (2) Treating top-lit shadows as mere stylization — they are a deliberate narrative choice conveying moral unknowability.
+- **AI-Translatable Method**: Core prompt — "top lighting casting deep eye-socket shadows, underexposed by 1-2 stops, chiaroscuro, faces half in shadow, warm amber key with cold shadow, anamorphic black-and-white for urban geometry, slow deliberate composition". For image generation, explicitly specify "eyes in shadow, top key light".
+- **Common Misconceptions**: (1) Assuming "dark = cheap / poor technique" — in reality it represents supreme control over shadow gradation; (2) Treating top-lit shadows as mere stylization — they are a deliberate narrative choice conveying moral unknowability.
 - **Source Links**:
   - https://en.wikipedia.org/wiki/Gordon_Willis
 - **Reliability Rating**: B (Originally rated A; under this note's rubric, only a single Wikipedia source is cited, eligible for upgrade once a second cross-verifying source is added)
 
-### II.4 Vittorio Storaro (Cinematographer / DP)
+### 2.4 Vittorio Storaro (Cinematographer / DP)
 
-![Director and Cinematographer Styles: II.4 Vittorio Storaro (Cinematographer / DP) (24-storaro, original teaching illustration)](../../../docs/assets/examples/photorealistic/style-mechanisms/24-storaro.jpg)
+![Director and Cinematographer Styles: 2.4 Vittorio Storaro (Cinematographer / DP) (24-storaro, original teaching illustration)](../../../docs/assets/examples/photorealistic/style-mechanisms/24-storaro.jpg)
 
 - **Core Visual Logic**: Grounded in Goethe's color theory, treats color as a vehicle for narrative and psychology rather than mere decoration. Each color corresponds to a specific emotion and symbolism, mapping the psychological progression of a character or era through shifts in colored light — "writing with light."
-- **Lens & Composition Approach**: Carefully engineered color zoning and symmetrical framing; strong light sources carving out blocks of color; skillful use of architectural spaces and geometry to divide the frame.
-- **Camera Movement Signature**: Graceful, smooth dollies, push-ins, and pull-backs; camera movement is synchronized with the rhythm of color and music, carrying an operatic sense of ritual.
-- **Lighting & Color Approach**: *The Last Emperor* divides Puyi's life stages by color — red/yellow inside the Forbidden City (imperial childhood) -> blue/green in Tianjin (Westernized disorientation) -> cold grey in Manchukuo (puppet ruler) -> natural daylight during re-education (rebirth); *Apocalypse Now* shifts along the Mekong River from warm (civilization) to cool (savagery/death); *The Conformist* externalizes the rift between fascism and normal life through warm-vs.-cool contrast.
-- **Editing Signature**: Color forms a "color montage" across cuts, where tonal shifts themselves function as narrative beats.
-- **Sound Approach**: Color is designed in sync with score and ambient sound, with changes in colored lighting accompanied by transitions in musical themes.
+- **Lens & Framing Approach**: Carefully engineered color zoning and symmetrical framing; strong light sources carving out blocks of color; skillful use of architectural spaces and geometry to divide the frame.
+- **Camera Movement**: Graceful, smooth dollies, push-ins, and pull-backs; camera movement is synchronized with the rhythm of color and music, carrying an operatic sense of ritual.
+- **Lighting & Color**: *The Last Emperor* divides Puyi's life stages by color — red/yellow inside the Forbidden City (imperial childhood) -> blue/green in Tianjin (Westernized disorientation) -> cold grey in Manchukuo (puppet ruler) -> natural daylight during re-education (rebirth); *Apocalypse Now* shifts along the Mekong River from warm (civilization) to cool (savagery/death); *The Conformist* externalizes the rift between fascism and normal life through warm-vs.-cool contrast.
+- **Editing**: Color forms a "color montage" across cuts, where tonal shifts themselves function as narrative beats.
+- **Sound**: Color is designed in sync with score and ambient sound, with changes in colored lighting accompanied by transitions in musical themes.
 - **Narrative Function**: Color is narrative — audiences subconsciously perceive character psychology and historical change through tonal evolution, making color a "second screenplay."
 - **Representative Works**:
   - *The Last Emperor* (1987) | Director: Bernardo Bertolucci | DP: Vittorio Storaro
@@ -345,18 +345,18 @@
 - **Common Misconceptions**: (1) Assuming color is purely aesthetic — in reality, it is a systematic symbolic language grounded in theory; (2) Ignoring the temporal progression of his color design — color evolves continuously along the narrative arc.
 - **Source Links**:
   - https://en.wikipedia.org/wiki/Vittorio_Storaro
-- **Credibility Rating**: B (originally rated A; per this knowledge note's rubric, only a single Wikipedia source is cited and it can be upgraded back once a second cross-reference source is added)
+- **Reliability Rating**: B (Originally rated A; under this note's rubric, only a single Wikipedia source is cited, eligible for upgrade once a second cross-verifying source is added)
 
-### II.5 Christopher Nolan (Director) + Hoyte van Hoytema (DP)
+### 2.5 Christopher Nolan (Director) + Hoyte van Hoytema (DP)
 
-![Director and Cinematographer Styles: II.5 Christopher Nolan (Director) + Hoyte van Hoytema (DP) (25-nolan-hoytema, original teaching illustration)](../../../docs/assets/examples/photorealistic/style-mechanisms/25-nolan-hoytema.jpg)
+![Director and Cinematographer Styles: 2.5 Christopher Nolan (Director) + Hoyte van Hoytema (DP) (25-nolan-hoytema, original teaching illustration)](../../../docs/assets/examples/photorealistic/style-mechanisms/25-nolan-hoytema.jpg)
 
 - **Core Visual Logic**: Takes IMAX film as the ontological baseline to pursue maximum resolution and physical realism, prioritizing practical effects over CGI and using large-format physical cinematography to carry complex multi-timeline narrative structures. Technique is not spectacle for its own sake, but a storytelling tool.
-- **Lens & Composition Approach**: The vast frame of IMAX film creates immersive scale; favors monumental wide shots contrasted against small human figures; uses composition and color to distinguish temporal layers in multi-timeline storytelling.
-- **Camera Movement Signature**: In *Dunkirk*, handheld IMAX stays close to the soldiers' perspective, creating visceral immediacy and urgency; camera movement locks onto Hans Zimmer's ticking pulse; in *Interstellar*, steady wide shot scales convey cosmic magnitude.
-- **Lighting & Color Approach**: *Oppenheimer* alternates between IMAX black-and-white film (monochrome sequences) and color film — black-and-white for objective/historical judgment, color for subjective/inner experience; relies heavily on practical explosions and physical models.
-- **Editing Signature**: Cross-cutting is Nolan's signature — parallel editing across multiple timelines (*Dunkirk* intercutting land, sea, and air on unsynchronized timescales; *Inception* nesting multiple dream layers); editing rhythm is driven by music.
-- **Sound Approach**: Hans Zimmer's sustained low-frequency pulses and diegetic ticking sounds build temporal pressure; sound frequently enters ahead of the image to establish tension.
+- **Lens & Framing Approach**: The vast frame of IMAX film creates immersive scale; favors monumental wide shots contrasted against small human figures; uses composition and color to distinguish temporal layers in multi-timeline storytelling.
+- **Camera Movement**: In *Dunkirk*, handheld IMAX stays close to the soldiers' perspective, creating visceral immediacy and urgency; camera movement locks onto Hans Zimmer's ticking pulse; in *Interstellar*, measured wide framing conveys cosmic magnitude.
+- **Lighting & Color**: *Oppenheimer* alternates between IMAX black-and-white film (monochrome sequences) and color film — black-and-white for objective/historical judgment, color for subjective/inner experience; relies heavily on practical explosions and physical models.
+- **Editing**: Cross-cutting is Nolan's signature — parallel editing across multiple timelines (*Dunkirk* intercutting land, sea, and air on unsynchronized timescales; *Inception* nesting multiple dream layers); editing rhythm is driven by music.
+- **Sound**: Hans Zimmer's sustained low-frequency pulses and diegetic ticking sounds build temporal pressure; sound frequently enters ahead of the image to establish tension.
 - **Narrative Function**: IMAX scale embodies the thematic tension between "the monumental and the individual"; multi-timeline editing draws the audience into assembling the narrative puzzle; practical effects anchor physical believability.
 - **Representative Works**:
   - *Oppenheimer* (2023) | Director: Christopher Nolan | DP: Hoyte van Hoytema
@@ -366,18 +366,18 @@
 - **Common Misconceptions**: (1) Thinking Nolan shoots solely on film with zero CGI — in reality, he prioritizes practical capture while still using CGI selectively for key sequences; (2) Mistaking multi-timeline editing for chaos — it is a tightly beat-synchronized structural design.
 - **Source Links**:
   - https://en.wikipedia.org/wiki/Hoyte_van_Hoytema
-- **Credibility Rating**: B (originally rated A; per this knowledge note's rubric, only a single Wikipedia source is cited and it can be upgraded back once a second cross-reference source is added)
+- **Reliability Rating**: B (Originally rated A; under this note's rubric, only a single Wikipedia source is cited, eligible for upgrade once a second cross-verifying source is added)
 
-### II.6 Denis Villeneuve (Director) + Roger Deakins / Greig Fraser (DP)
+### 2.6 Denis Villeneuve (Director) + Roger Deakins / Greig Fraser (DP)
 
-![Director and Cinematographer Styles: II.6 Denis Villeneuve (Director) + Roger Deakins / Greig Fraser (DP) (26-villeneuve-dp, original teaching illustration)](../../../docs/assets/examples/photorealistic/style-mechanisms/26-villeneuve-dp.jpg)
+![Director and Cinematographer Styles: 2.6 Denis Villeneuve (Director) + Roger Deakins / Greig Fraser (DP) (26-villeneuve-dp, original teaching illustration)](../../../docs/assets/examples/photorealistic/style-mechanisms/26-villeneuve-dp.jpg)
 
 - **Core Visual Logic**: Minimalist aesthetics + oppressive scale + minimal green screen. Villeneuve aims to create a sense of monumental mass through physical architecture and real-location environments, letting the audience feel characters swallowed by overwhelming space or power. The camera language is restrained, building awe through static colossal vistas and slow movement.
-- **Lens & Composition Approach**: Minimalist framing with abundant negative space, placing human figures at tiny proportions engulfed by their surroundings; symmetry and geometry; in *Dune*, Greig Fraser leverages the natural geometric forms of real desert locations.
-- **Camera Movement Signature**: Slow lateral tracking, vertical booming/craning, and ultra-slow push-ins and pull-backs; virtually no rapid cutting; camera movement breathes with calm steadiness, paired with the solemnity of Hans Zimmer's score.
-- **Lighting & Color Approach**: *Dune* uses real desert locations (Wadi Rum in Jordan, UAE) for a dominant golden-yellow and ochre palette, built with physical dunes and structures rather than green screen; *Blade Runner 2049* (Deakins) pairs practical light sources with orange-amber wastelands and cold blue cityscapes. Color is highly restrained and dominated by a single hue per environment.
-- **Editing Signature**: Long takes and deliberate pacing allow the audience to inhabit the space; fewer cuts, longer holds.
-- **Sound Approach**: Low-frequency drones, wind, and solemn choral textures work together with monumental imagery to create a sense of crushing weight.
+- **Lens & Framing Approach**: Minimalist framing with abundant negative space, placing human figures at tiny proportions engulfed by their surroundings; symmetry and geometry; in *Dune*, Greig Fraser leverages the natural geometric forms of real desert locations.
+- **Camera Movement**: Slow lateral tracking, vertical booming/craning, and ultra-slow push-ins and pull-backs; virtually no rapid cutting; camera movement breathes with calm steadiness, paired with the solemnity of Hans Zimmer's score.
+- **Lighting & Color**: *Dune* uses real desert locations (Wadi Rum in Jordan, UAE) for a dominant golden-yellow and ochre palette, built with physical dunes and structures rather than green screen; *Blade Runner 2049* (Deakins) pairs practical light sources with orange-amber wastelands and cold blue cityscapes. Color is highly restrained and dominated by a single hue per environment.
+- **Editing**: Long takes and deliberate pacing allow the audience to inhabit the space; fewer cuts, longer holds.
+- **Sound**: Low-frequency drones, wind, and solemn choral textures work together with monumental imagery to create a sense of crushing weight.
 - **Narrative Function**: Scale contrast externalizes the theme of "the individual vs. fate / empire / nature"; minimalist framing forces attention onto the emotional core; physical environments guarantee worldbuilding credibility.
 - **Representative Works**:
   - *Dune* (2021) | Director: Denis Villeneuve | DP: Greig Fraser
@@ -387,18 +387,18 @@
 - **Common Misconceptions**: (1) Assuming *Dune* is 100% practical with no CGI — real locations form the foundation, while sandworms, ornithopters, and other elements still rely heavily on CGI; (2) Confusing slow pacing with tedium — it is an intentional design for spatial immersion.
 - **Source Links**:
   - https://en.wikipedia.org/wiki/Dune_(2021_film)
-- **Credibility Rating**: B (originally rated A; per this knowledge note's rubric, only a single Wikipedia source is cited and it can be upgraded back once a second cross-reference source is added)
+- **Reliability Rating**: B (Originally rated A; under this note's rubric, only a single Wikipedia source is cited, eligible for upgrade once a second cross-verifying source is added)
 
-### II.7 Wes Anderson (Director) + Robert Yeoman (DP)
+### 2.7 Wes Anderson (Director) + Robert Yeoman (DP)
 
-![Director and Cinematographer Styles: II.7 Wes Anderson (Director) + Robert Yeoman (DP) (27-anderson-yeoman, original teaching illustration)](../../../docs/assets/examples/photorealistic/style-mechanisms/27-anderson-yeoman.jpg)
+![Director and Cinematographer Styles: 2.7 Wes Anderson (Director) + Robert Yeoman (DP) (27-anderson-yeoman, original teaching illustration)](../../../docs/assets/examples/photorealistic/style-mechanisms/27-anderson-yeoman.jpg)
 
-- **Core Visual Logic**: A highly stylized "storybook/illustrated almanac" aesthetic — dead-center symmetry, pastel color palettes, planar movement, and whip/snap zooms. Builds a distinctive comic-book-like worldview through handcrafted precision and total visual control.
-- **Lens & Composition Approach**: Strict center-axis symmetry with subjects facing straight-on at eye level; planar blocking — characters rarely move along the depth axis, traveling mostly horizontally across the plane; props arranged like museum displays.
-- **Camera Movement Signature**: Rapid snap zooms used for transitions and emphasis; 90-degree whip pans and orthogonal overhead top-down shots (flat-lay tabletops); mechanical, marionette-like precision in movement.
-- **Lighting & Color Approach**: Pastel palette (pink, mint, pale yellow, terracotta red) with low-contrast soft lighting, saturated yet gentle; unified color scheme per scene. *The Grand Budapest Hotel* distinguishes eras through three aspect ratios — 1.37:1 (1930s Academy ratio), 2.35:1 (1960s widescreen), and 1.85:1 (1980s).
-- **Editing Signature**: Combines hard cuts with snap zooms for a brisk, page-turning rhythm; stop-motion-like precision in holds and pauses.
-- **Sound Approach**: 1960s pop needle-drops and crisp, punctual sound effects (clicks, pops), with audio-visual counterpoint timed like a metronome.
+- **Core Visual Logic**: A highly stylized "storybook/illustrated almanac" aesthetic — dead-center symmetry, pastel color palettes, planar movement, whip pans, and snap zooms. Builds a distinctive illustrated-world feel through handcrafted precision and total visual control.
+- **Lens & Framing Approach**: Strict center-axis symmetry with subjects facing straight-on at eye level; planar blocking — characters rarely move along the depth axis, traveling mostly horizontally across the plane; props arranged like museum displays.
+- **Camera Movement**: Rapid snap zooms used for transitions and emphasis; 90-degree whip pans and 90-degree overhead shots (tabletop flat lays); mechanical, marionette-like precision in movement.
+- **Lighting & Color**: Pastel palette (pink, mint, pale yellow, terracotta red) with low-contrast soft lighting, saturated yet gentle; unified color scheme per scene. *The Grand Budapest Hotel* distinguishes eras through three aspect ratios — 1.37:1 (1930s Academy ratio), 2.35:1 (1960s widescreen), and 1.85:1 (1980s).
+- **Editing**: Combines hard cuts with snap zooms for a brisk, page-turning rhythm; stop-motion-like precision in holds and pauses.
+- **Sound**: 1960s pop needle-drops and crisp, punctual sound effects (clicks, pops), with audio-visual counterpoint timed like a metronome.
 - **Narrative Function**: A stylized "fairy tale for adults" tone; symmetry and pastels create ironic contrast against nostalgia and melancholy; aspect-ratio shifts signal temporal layers to the audience.
 - **Representative Works**:
   - *The Grand Budapest Hotel* (2014) | Director: Wes Anderson | DP: Robert Yeoman
@@ -408,18 +408,18 @@
 - **Common Misconceptions**: (1) Assuming symmetry means simplicity — it actually demands extreme art-direction and blocking precision; (2) Dismissing the style as hollow — form here serves as the vessel for emotional themes of nostalgia and loss.
 - **Source Links**:
   - https://en.wikipedia.org/wiki/Wes_Anderson
-- **Credibility Rating**: B (originally rated A; per this knowledge note's rubric, only a single Wikipedia source is cited and it can be upgraded back once a second cross-reference source is added)
+- **Reliability Rating**: B (Originally rated A; under this note's rubric, only a single Wikipedia source is cited, eligible for upgrade once a second cross-verifying source is added)
 
-### II.8 Stanley Kubrick (Director, Frequently Serving as Visual Designer)
+### 2.8 Stanley Kubrick (Director, Frequently Serving as Visual Designer)
 
-![Director and Cinematographer Styles: II.8 Stanley Kubrick (Director, Frequently Serving as Visual Designer) (28-kubrick-deep, original teaching illustration)](../../../docs/assets/examples/photorealistic/style-mechanisms/28-kubrick-deep.jpg)
+![Director and Cinematographer Styles: 2.8 Stanley Kubrick (Director, Frequently Serving as Visual Designer) (28-kubrick-deep, original teaching illustration)](../../../docs/assets/examples/photorealistic/style-mechanisms/28-kubrick-deep.jpg)
 
 - **Core Visual Logic**: Employs extreme technical innovation to carry philosophical propositions—candlelight cinematography, one-point perspective, pioneering Steadicam use, and deliberate spatial anomalies. Every technical choice serves an austere, detached examination of human nature, power, and violence, pursuing "controllable perfection."
-- **Lens and Composition Approach**: One-point perspective—corridors and rooms recede symmetrically in depth toward a single vanishing point, generating ritualistic formality and unease (e.g., the symmetrical corridor compositions in *The Shining*). For *Barry Lyndon*, used Zeiss Planar 50mm f/0.7 lenses originally custom-built for NASA's Apollo program (modified to fit motion-picture cameras) to shoot purely by candlelight.
-- **Camera Movement Characteristics**: The low-angle Steadicam tracking shots following Danny on his tricycle through the hotel corridors in *The Shining* marked a landmark innovation for Steadicam in narrative cinema; smooth tracking shots and slow pull-backs.
-- **Lighting and Color Approach**: *Barry Lyndon* was lit entirely by candlelight, using the ultra-fast f/0.7 aperture to capture the natural light texture of the 18th century; *The Shining* uses bright, evenly lit hotel interiors to create "overexposed terror."
-- **Editing Characteristics**: Slow, rigid, and repetitive pacing induces a hypnotic unease; hard cuts paired with classical music create irony.
-- **Sound Approach**: Contrasting use of classical and popular music (*Also sprach Zarathustra* and *The Blue Danube* in *2001: A Space Odyssey*); stark contrast between silence and abrupt sound cues.
+- **Lens & Framing Approach**: One-point perspective—corridors and rooms recede symmetrically in depth toward a single vanishing point, generating ritualistic formality and unease (e.g., the symmetrical corridor compositions in *The Shining*). For *Barry Lyndon*, used Zeiss Planar 50mm f/0.7 lenses originally custom-built for NASA's Apollo program (modified to fit motion-picture cameras) to shoot purely by candlelight.
+- **Camera Movement**: The low-angle Steadicam tracking shots following Danny on his tricycle through the hotel corridors in *The Shining* marked a landmark innovation for Steadicam in narrative cinema; smooth tracking shots and slow pull-backs.
+- **Lighting & Color**: *Barry Lyndon* was lit entirely by candlelight, using the ultra-fast f/0.7 aperture to capture the natural light texture of the 18th century; *The Shining* uses bright, evenly lit hotel interiors to create high-key, brightly lit dread.
+- **Editing**: Slow, rigid, and repetitive pacing induces a hypnotic unease; hard cuts paired with classical music create irony.
+- **Sound**: Contrasting use of classical and popular music (*Also sprach Zarathustra* and *The Blue Danube* in *2001: A Space Odyssey*); stark contrast between silence and abrupt sound cues.
 - **Narrative Function**: The converging geometry of one-point perspective externalizes inescapable fate; spatial anomalies (impossible room layouts) provoke subconscious dread; candlelight captures historical authenticity while evoking decay.
 - **Representative Works**:
   - *Barry Lyndon* (1975) | Director: Stanley Kubrick | DP: John Alcott
@@ -430,18 +430,18 @@
 - **Source Links**:
   - https://en.wikipedia.org/wiki/Barry_Lyndon_(film)
   - https://en.wikipedia.org/wiki/The_Shining_(film)
-- **Credibility Rating**: B (previously rated A; although supported by two film Wikipedia entries, both belong to the same encyclopedia source type and await a second cross-reference from trade/specialist media before upgrading)
+- **Reliability Rating**: B (Previously rated A; although supported by two film Wikipedia entries, both belong to the same encyclopedia source type and await a second cross-reference from trade/specialist media before upgrading)
 
-### II.9 David Fincher (Director) + Jeff Cronenweth (DP)
+### 2.9 David Fincher (Director) + Jeff Cronenweth (DP)
 
-![Director and Cinematographer Styles: II.9 David Fincher (Director) + Jeff Cronenweth (DP) (29-fincher-cronenweth, original teaching illustration)](../../../docs/assets/examples/photorealistic/style-mechanisms/29-fincher-cronenweth.jpg)
+![Director and Cinematographer Styles: 2.9 David Fincher (Director) + Jeff Cronenweth (DP) (29-fincher-cronenweth, original teaching illustration)](../../../docs/assets/examples/photorealistic/style-mechanisms/29-fincher-cronenweth.jpg)
 
 - **Core Visual Logic**: Achieves "controlled darkness" through digital precision—frame-accurate camera movement, deep shadow gradation in digital cinematography, and using depth of field and cool color palettes to externalize character psychology. Surgical, obsessive precision.
-- **Lens and Composition Approach**: Extensive use of locked-off, precisely composed frames; centered or symmetrical framing; depth of field controls information hierarchy (allocating narrative focus through foreground/background focus falloff).
-- **Camera Movement Characteristics**: Renowned for computer-controlled precision camera movement—shooting numerous takes to select the optimal frames; movement is mechanically smooth, with virtually no handheld shake.
-- **Lighting and Color Approach**: Cool teal-green palette in *Gone Girl* conveying the iciness of suburban middle-class homes; low-key lighting in *The Social Network* capturing dark bars and dorm rooms; high contrast and grimy yellow-green tones in *Fight Club*. Skilled at preserving shadow detail in digital capture.
-- **Editing Characteristics**: Collaborates with editor Kirk Baxter to drive momentum with tight jump cuts and exact pacing; selects frame by frame across multiple takes.
-- **Sound Approach**: Industrial scores by Trent Reznor (Nine Inch Nails); meticulously designed ambient sound that often reveals truths beyond the visible frame.
+- **Lens & Framing Approach**: Extensive use of locked-off, precisely composed frames; centered or symmetrical framing; depth of field controls information hierarchy (allocating narrative focus through foreground/background focus falloff).
+- **Camera Movement**: Renowned for computer-controlled precision camera movement—shooting numerous takes to select the optimal frames; movement is mechanically smooth, with virtually no handheld shake.
+- **Lighting & Color**: Cool teal-green palette in *Gone Girl* conveying the iciness of suburban middle-class homes; low-key lighting in *The Social Network* capturing dark bars and dorm rooms; high contrast and grimy yellow-green tones in *Fight Club*. Skilled at preserving shadow detail in digital capture.
+- **Editing**: Collaborates with editor Kirk Baxter to drive momentum with tight jump cuts and exact pacing; selects frame by frame across multiple takes.
+- **Sound**: Industrial scores by Trent Reznor (Nine Inch Nails); meticulously designed ambient sound that often reveals truths beyond the visible frame.
 - **Narrative Function**: Cool tones and clinical control externalize calculation, alienation, and unreliability; depth-of-field allocation implies layers of truth and deception.
 - **Representative Works**:
   - *Gone Girl* (2014) | Director: David Fincher | DP: Jeff Cronenweth
@@ -451,20 +451,18 @@
 - **Common Misconceptions**: (1) Assuming Fincher relies entirely on post-production—in reality, it stems from rigorous on-set precision and extensive takes; (2) Mistaking the cool palette for a lack of emotion—restraint is used to carry sharp critique.
 - **Source Links**:
   - https://en.wikipedia.org/wiki/Jeff_Cronenweth
-- **Credibility Rating**: B (previously rated A; per this knowledge note's rubric, only a single Wikipedia source is cited and it can return to A once a second cross-reference is added)
+- **Reliability Rating**: B (Previously rated A; under this note's rubric, only a single Wikipedia source is cited, eligible for upgrade once a second cross-verifying source is added)
 
-### II.10 Bong Joon-ho (Director) + Hong Kyung-pyo (DP)
+### 2.10 Bong Joon-ho (Director) + Hong Kyung-pyo (DP)
 
-![Director and Cinematographer Styles: II.10 Bong Joon-ho (Director) + Hong Kyung-pyo (DP) (30-bong-hong, original teaching illustration)](../../../docs/assets/examples/photorealistic/style-mechanisms/30-bong-hong.jpg)
-
-### II.10 Bong Joon-ho (Director) + Hong Kyung-pyo (DP)
+![Director and Cinematographer Styles: 2.10 Bong Joon-ho (Director) + Hong Kyung-pyo (DP) (30-bong-hong, original teaching illustration)](../../../docs/assets/examples/photorealistic/style-mechanisms/30-bong-hong.jpg)
 
 - **Core Visual Logic**: Genre blending (comedy, thriller, and social critique) + sunlight as a class metaphor (using the distribution and intensity of natural light to externalize class) + staircase imagery (vertical space as a class conduit). Uses genre conventions to package structural social critique.
-- **Lens and Composition Approach**: *Parasite* was shot on the ARRI Alexa 65 large-format camera in 2.35:1 widescreen; tightly controlled framing uses foreground obstruction and layered composition to conceal information; adept at frames within frames (windows, doorways) to establish voyeurism and separation.
-- **Camera Movement Characteristics**: Smooth, precise tracking and crane movements aligned with narrative turns; vertical movement along staircases is a signature motif.
-- **Lighting and Color Approach**: Sunlight allocation equals class—the wealthy home is flooded with sunlight and features a bright courtyard, while the semi-basement is damp and dim with only a single high window, and during the torrential rainstorm the basement floods with sewage. Color shifts from warm (deceptive harmony) to cold (truth exposed).
-- **Editing Characteristics**: Pacing pivots across genres—brisk comedic timing in the first half, taut thriller tension in the second; executes tonal genre reversals within the exact same spaces.
-- **Sound Approach**: Pouring rain, alarms, and basement echoes; sound design reinforces the class divide across vertical space.
+- **Lens & Framing Approach**: *Parasite* was shot on the ARRI Alexa 65 large-format camera in 2.35:1 widescreen; tightly controlled framing uses foreground obstruction and layered composition to conceal information; adept at frames within frames (windows, doorways) to establish voyeurism and separation.
+- **Camera Movement**: Smooth, precise tracking and crane movements aligned with narrative turns; vertical movement along staircases is a signature motif.
+- **Lighting & Color**: Access to sunlight encodes class—the wealthy home is flooded with sunlight and features a bright courtyard, while the semi-basement is damp and dim with only a single high window, and during the torrential rainstorm the basement floods with sewage. Color shifts from warm (deceptive harmony) to cold (truth exposed).
+- **Editing**: Pacing pivots across genres—brisk comedic timing in the first half, taut thriller tension in the second; executes tonal genre reversals within the exact same spaces.
+- **Sound**: Pouring rain, alarms, and basement echoes; sound design reinforces the class divide across vertical space.
 - **Narrative Function**: Sunlight and staircases serve as visual grammar for class; spatial contrast (above ground vs. underground) lets the audience viscerally perceive structural inequality; genre blending prompts reflection amid laughter and shock.
 - **Representative Works**:
   - *Parasite* (2019) | Director: Bong Joon-ho | DP: Hong Kyung-pyo
@@ -474,18 +472,18 @@
 - **Common Misconceptions**: (1) Treating the work purely as a social allegory while overlooking its genre craft—it exhibits a highly self-aware command of genre grammar; (2) Treating the sunlight metaphor as coincidence—it is a deliberate lighting design.
 - **Source Links**:
   - https://en.wikipedia.org/wiki/Parasite_(2019_film)
-- **Credibility Rating**: B (previously rated A; per this knowledge note's rubric, only a single Wikipedia source is cited and it can return to A once a second cross-reference is added)
+- **Reliability Rating**: B (Previously rated A; under this note's rubric, only a single Wikipedia source is cited, eligible for upgrade once a second cross-verifying source is added)
 
-### II.11 Ridley Scott (Director, Production Design / Visual-Driven)
+### 2.11 Ridley Scott (Director, Production Design / Visual-Driven)
 
-![Director and Cinematographer Styles: II.11 Ridley Scott (Director, Production Design / Visual-Driven) (31-ridley-deep, original teaching illustration)](../../../docs/assets/examples/photorealistic/style-mechanisms/31-ridley-deep.jpg)
+![Director and Cinematographer Styles: 2.11 Ridley Scott (Director, Production Design / Visual-Driven) (31-ridley-deep, original teaching illustration)](../../../docs/assets/examples/photorealistic/style-mechanisms/31-ridley-deep.jpg)
 
 - **Core Visual Logic**: Builds immersive worldbuilding through art-directed density, industrial spaces, backlit smoke, and futuristic decay. Starting out as an art director, he constructs worlds through a visual-first "show-don't-tell" method, with smoke and backlighting as signature atmospheric tools.
-- **Lens and Composition Approach**: Dense layers of visual information (background detail, props, textures); frame-within-frame composition and deep space; geometric oppression created by industrial pipes and mechanical structures.
-- **Camera Movement Characteristics**: Steady, measured tracking shots and push-ins/pull-backs; his early career directing commercials instilled efficient, precise framing and movement.
-- **Lighting and Color Approach**: Smoke plus backlighting creates volumetric light beams and atmosphere (backlit mist in the spaceship corridors of *Alien*, neon cutting through rain and fog at night in *Blade Runner*); high saturation coexists with tones of decay; *Gladiator* contrasts golden Rome against cold blue battlefields.
-- **Editing Characteristics**: Well-modulated pacing alternating between spectacle and character beats.
-- **Sound Approach**: Ambient mechanical hums, rainfall, and low-frequency drones build tactile world presence.
+- **Lens & Framing Approach**: Dense layers of visual information (background detail, props, textures); frame-within-frame composition and deep space; geometric oppression created by industrial pipes and mechanical structures.
+- **Camera Movement**: Steady, measured tracking shots and push-ins/pull-backs; his early career directing commercials instilled efficient, precise framing and movement.
+- **Lighting & Color**: Smoke plus backlighting creates volumetric light beams and atmosphere (backlit mist in the spaceship corridors of *Alien*, neon cutting through rain and fog at night in *Blade Runner*); high saturation coexists with tones of decay; *Gladiator* contrasts golden Rome against cold blue battlefields.
+- **Editing**: Well-modulated pacing alternating between spectacle and character beats.
+- **Sound**: Ambient mechanical hums, rainfall, and low-frequency drones build tactile world presence.
 - **Narrative Function**: Dense production design makes worldbuilding internally consistent and believable; backlit smoke generates mystery and threat; tones of decay externalize themes (corporate greed, imperial decline).
 - **Representative Works**:
   - *Alien* (1979) | Director: Ridley Scott | DP: Derek Vanlint
@@ -496,14 +494,14 @@
 - **Source Links**:
   - https://en.wikipedia.org/wiki/Alien_(film)
   - https://en.wikipedia.org/wiki/Blade_Runner
-- **Credibility Rating**: B (previously rated A; although supported by two film Wikipedia entries, both belong to the same encyclopedia source type and await a second cross-reference from trade/specialist media before upgrading)
+- **Reliability Rating**: B (Previously rated A; although supported by two film Wikipedia entries, both belong to the same encyclopedia source type and await a second cross-reference from trade/specialist media before upgrading)
 
 ### 2.12 Steven Spielberg (Director)
 
 ![Director and Cinematographer Styles: 2.12 Steven Spielberg (Director) (32-spielberg-deep, original teaching illustration)](../../../docs/assets/examples/photorealistic/style-mechanisms/32-spielberg-deep.jpg)
 
 - **Core Visual Logic**: Builds emotional resonance through "reaction shot before spectacle" — filming a character's reaction to the spectacle first before revealing the spectacle itself. Fluid long takes combined with emotional backlight (backlight or a golden halo heightening emotional peaks) are his signature. Technical spectacle always serves emotion.
-- **Camera & Composition**: Reaction shots take priority — guiding audience emotion through the character's expression; alternating between wide-angle spectacle and close-up reactions; fluid axis crossing and tracking.
+- **Lens & Framing Approach**: Reaction shots take priority — guiding audience emotion through the character's expression; alternating between wide-angle spectacle and close-up reactions; fluid axis crossing and tracking.
 - **Camera Movement**: Signature fluid long takes following characters through space (the kitchen sequence in *Jurassic Park*, the bicycle chase in *E.T.*); smooth, natural movement.
 - **Lighting & Color**: Emotional backlight — wrapping characters in backlight or a golden halo at emotional peaks (the silhouette backlight as the bicycle crosses the moon in *E.T.*); warm golden-hour tones creating wonder and warmth.
 - **Editing**: Textbook classical Hollywood continuity editing; pacing precisely calibrated to emotional rises and falls.
@@ -518,14 +516,14 @@
 - **Source Links**:
   - https://en.wikipedia.org/wiki/Jurassic_Park_(film)
   - https://en.wikipedia.org/wiki/E.T._the_Extra-Terrestrial
-- **Credibility Rating**: B (originally rated A; although supported by two film Wikipedia entries, both belong to the same encyclopedia source type, pending a second cross-reference from trade/professional media before upgrading)
+- **Reliability Rating**: B (Previously rated A; although supported by two film Wikipedia entries, both belong to the same encyclopedia source type, pending a second cross-reference from trade/professional media before upgrading)
 
 ### 2.13 Michael Bay (Director)
 
 ![Director and Cinematographer Styles: 2.13 Michael Bay (Director) (33-bay-deep, original teaching illustration)](../../../docs/assets/examples/photorealistic/style-mechanisms/33-bay-deep.jpg)
 
 - **Core Visual Logic**: Constructs high-energy commercial spectacle through "low-angle upward shots + hero orbit (360-degree circling hero shot) + orange-and-teal contrast + slow motion". His signature "Bayhem" explosion aesthetic maximizes adrenaline through extreme intensification of color and motion.
-- **Camera & Composition**: Low-angle upward shots that heroize characters; 360-degree orbiting around the hero; centered framing to emphasize the subject.
+- **Lens & Framing Approach**: Low-angle upward shots that heroize characters; 360-degree orbiting around the hero; centered framing to emphasize the subject.
 - **Camera Movement**: High-speed orbits around the subject; kinetic push-ins, pull-outs, and tracking; heavy use of slow motion to accentuate explosions and impact.
 - **Lighting & Color**: Orange-and-teal complementary color contrast (warm skin tones / orange explosions vs. cool blue skies / shadows) is his grading signature — rooted in the maximum visual punch produced by pairing skin-tone orange with teal-blue shadows; high saturation and high contrast.
 - **Editing**: Rapid cutting, multi-camera coverage, alternating between slow motion and normal speed; relentless pacing.
@@ -539,35 +537,35 @@
 - **Common Misconceptions**: (1) Assuming the orange-and-teal look is natural — in reality post-production DI deliberately pushes skin tones toward orange and shadows toward teal-blue; (2) Dismissing it as pure commercialism without craft — its camera movement and color-grading system are widely imitated.
 - **Source Links**:
   - https://en.wikipedia.org/wiki/Michael_Bay
-- **Credibility Rating**: B
+- **Reliability Rating**: B
 
 ### 2.14 Janusz Kamiński (Cinematographer / DP)
 
 ![Director and Cinematographer Styles: 2.14 Janusz Kamiński (Cinematographer / DP) (34-kaminski, original teaching illustration)](../../../docs/assets/examples/photorealistic/style-mechanisms/34-kaminski.jpg)
 
-- **Core Visual Logic**: Deliberately degrades image "cleanliness" through technical means to reconstruct visceral authenticity — stripping lens coatings (removing anti-reflective coatings to increase flare and reduce contrast), desynchronized shutter (narrowing shutter angle / faster shutter speed to eliminate motion blur and make movement harsh and staccato), and Image Shaker (a physical vibration rig). Uses "imperfection" to restore the chaotic reality of war.
-- **Camera & Composition**: Handheld at ground level (extensive low, ground-hugging handheld work in the Omaha Beach sequence of *Saving Private Ryan*); 1.85:1 aspect ratio (non-anamorphic widescreen, closer to documentary and reportage); over-the-shoulder and subjective POV mixed together.
+- **Core Visual Logic**: Deliberately degrades optical "cleanliness" through physical camera and lab techniques to reconstruct visceral combat immediacy — stripping lens anti-reflective coatings (to heighten flare and soften micro-contrast), shooting with narrow shutter angles (45°/90° for crisp, staccato motion with minimal blur) alongside out-of-sync shutter timing (for vertical light streaking on explosions), and using an Image Shaker vibration rig. Uses controlled "imperfection" to restore battlefield chaos.
+- **Lens & Framing Approach**: Handheld at ground level (extensive low, ground-hugging handheld work in the Omaha Beach sequence of *Saving Private Ryan*); 1.85:1 aspect ratio (spherical widescreen, closer to documentary and reportage); over-the-shoulder and subjective POV mixed together.
 - **Camera Movement**: Handheld shake, ground-level low angles, abrupt whips and pans; simulates the first-person chaos of a combat correspondent.
 - **Lighting & Color**: Desaturated (using the ENR silver-retention lab process to reduce color saturation while increasing contrast and grain); high contrast; harsh hard light. Color is drained away to approach the texture of black-and-white newsreels.
-- **Editing**: Collaborating with editor Michael Kahn, rapid jump cuts and fragmented action assembly paired with the crisp, staccato frames of the desynchronized shutter.
+- **Editing**: Collaborating with editor Michael Kahn, rapid jump cuts and fragmented action assembly paired with the crisp, staccato frames of the narrow shutter angle.
 - **Sound**: Deafening tinnitus ringing, muffled underwater-like low frequencies, and intermittent gunfire — subjective audio design matching visual chaos.
 - **Narrative Function**: Technical "dirtying" puts the audience into the physiological discomfort of the battlefield; desaturation and handheld shake deny the audience comfortable viewing, forcing empathy.
 - **Representative Works**:
   - *Saving Private Ryan* (1998) | Director: Steven Spielberg | DP: Janusz Kamiński
   - *Schindler's List* (1993) | Director: Steven Spielberg | DP: Janusz Kamiński
   - *Lincoln* (2012) | Director: Steven Spielberg | DP: Janusz Kamiński
-- **AI-Translatable Method**: Core prompt — "handheld ground-level shaky, desaturated high-contrast ENR look, fast shutter no motion blur, lens flare from uncoated optics, 1.85:1, documentary war footage texture, grain". For video, specify "jittery handheld, staccato sharp frames".
-- **Common Misconceptions**: (1) Mistaking the handheld shake for technical sloppiness — in reality it is a deliberate design layering multiple techniques (stripped coatings + desynchronized shutter + Image Shaker); (2) Treating the desaturation as casual post-grading — in reality it is the physical result of the ENR lab process.
+- **AI-Translatable Method**: Core prompt — "handheld ground-level shaky, desaturated high-contrast ENR look, narrow shutter angle no motion blur, lens flare from uncoated optics, 1.85:1, documentary war footage texture, grain". For video, specify "jittery handheld, staccato sharp frames".
+- **Common Misconceptions**: (1) Mistaking the handheld shake for technical sloppiness — in reality it is a deliberate design layering multiple physical techniques (stripped lens coatings + narrow/out-of-sync shutter + Image Shaker); (2) Treating the desaturation as casual post-grading — in reality it is the physical result of the ENR silver-retention lab process.
 - **Source Links**:
   - https://en.wikipedia.org/wiki/Saving_Private_Ryan
-- **Credibility Rating**: B (originally rated A; per this note's rubric, backed by only a single Wikipedia source, eligible to upgrade back once a second cross-reference is added)
+- **Reliability Rating**: B (Originally rated A; under this note's rubric, backed by only a single Wikipedia source, eligible to upgrade back once a second cross-reference is added)
 
 ### 2.15 Robert Yeoman (Cinematographer / DP)
 
 ![Director and Cinematographer Styles: 2.15 Robert Yeoman (Cinematographer / DP) (35-yeoman, original teaching illustration)](../../../docs/assets/examples/photorealistic/style-mechanisms/35-yeoman.jpg)
 
 - **Core Visual Logic**: As Wes Anderson's regular DP across all his live-action features, translates Anderson's symmetry / pastel / planar blocking aesthetic into an executable technical system. His value lies in using steady photographic craft to support a highly stylized directorial vision, balancing stylization with legibility.
-- **Camera & Composition**: Absolute centered symmetry; planar staging (characters move laterally more than in depth); overhead tabletop flat lays; snap zooms used as transitions.
+- **Lens & Framing Approach**: Absolute centered symmetry; planar staging (characters move laterally more than in depth); overhead tabletop flat lays; snap zooms used as transitions.
 - **Camera Movement**: 90-degree lateral tracking shots, vertical pedestals/cranes, snap zooms; mechanically precise movement synchronized with production-design arrangements.
 - **Lighting & Color**: Unified pastel color palette, soft light with low contrast; a consistent dominant color per scene; film texture (predominantly Kodak stock).
 - **Editing**: Hard cuts + snap-zoom transitions, paced like turning pages in an illustrated storybook.
@@ -581,18 +579,18 @@
 - **Common Misconceptions**: (1) Viewing Yeoman merely as Anderson's executor — in reality his photographic craft is the technical foundation that makes the style viable; (2) Overlooking his documentary-like flexibility on non-Anderson projects (such as Noah Baumbach's films).
 - **Source Links**:
   - https://en.wikipedia.org/wiki/Wes_Anderson
-- **Credibility Rating**: B
+- **Reliability Rating**: B
 
 ---
 
-## Appendix: Layer 2 Credibility Rating Summary
+## Appendix: Layer 2 Reliability Rating Summary
 
 | Rating | Meaning | Applicable Entries |
 |--------|---------|--------------------|
 | A (Multi-source cross-verified) | Cross-verified across authoritative encyclopedias and trade/professional media, with verifiable technical details | 2.1 (Deakins) |
-| A (Retained + note pending) | Supported by multiple Wikipedia entries, but lacking a trade/professional media cross-source | 2.8, 2.11, 2.12 |
-| B | Verified by authoritative encyclopedia (including entries originally rated A that were downgraded due to single Wikipedia source), pending a second cross-reference | 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.9, 2.10, 2.13, 2.14, 2.15 |
-| C | Single source, pending supplementation | None |
+| B (Multi-entry Wikipedia; trade source pending) | Supported by multiple Wikipedia entries, but awaiting a trade/professional media cross-source before upgrading to A | 2.8, 2.11, 2.12 |
+| B (Single authoritative encyclopedia) | Verified by a single authoritative encyclopedia entry, pending a second cross-reference | 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.9, 2.10, 2.13, 2.14, 2.15 |
+| C | Single non-authoritative source, pending supplementation | None |
 
 ## Appendix: Core Sources Summary
 
