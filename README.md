@@ -69,6 +69,17 @@ With 4 overview notes, the corpus contains **105 authored Markdown notes**. No i
 
 This repository is the pure-English edition of the AI Film Knowledge Base. Ordinary Markdown works for people and file-reading Agents. Companion [Open Film Skills](https://github.com/62656456/ai-film-skills) provide executable writing, directing and storyboard workflows; individual notes and Skills remain independently usable.
 
+### Install as an Antigravity Plugin
+
+This repository ships ready-to-install Antigravity plugin packaging ([plugin.json](plugin.json), 5 progressive-disclosure skills under `skills/`, a zero-dependency lookup CLI at [search_kb.py](skills/ai-film-kb/scripts/search_kb.py), and the read-only [film-kb-librarian](agents/film-kb-librarian.md) subagent). Clone directly into your global Antigravity plugins folder:
+
+```bash
+git clone --depth 1 --branch main https://github.com/mistykoyalzoho/ai-film-knowledge-base.git \
+  ~/.gemini/config/plugins/ai-film-knowledge-base
+```
+
+Update anytime with `git -C ~/.gemini/config/plugins/ai-film-knowledge-base pull --ff-only`.
+
 ## Publication, license and contribution
 
 All **696 source images** used by the existing public notes are now published, restoring **730 in-note placements**, alongside 10 public method SVGs. This release supersedes the old “622 candidates / 0 uploaded” hold. Teaching illustrations do not prove a film’s actual camera settings or moving-image effects; factual claims retain their source requirements.

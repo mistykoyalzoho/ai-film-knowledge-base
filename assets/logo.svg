@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <!-- High-contrast rounded cinema badge with ~10% outer margin (26px) -->
+  <rect x="26" y="26" width="204" height="204" rx="40" fill="#111827" stroke="#F59E0B" stroke-width="8"/>
+  <!-- Top clapperboard bar -->
+  <path d="M52 72 H204 V96 H52 Z" fill="#1F2937" stroke="#F59E0B" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M74 72 L62 96 M106 72 L94 96 M138 72 L126 96 M170 72 L158 96 M198 72 L188 96" stroke="#F59E0B" stroke-width="6" stroke-linecap="round"/>
+  <!-- Viewfinder corner brackets inside cinema frame -->
+  <path d="M58 128 V112 H74 M198 128 V112 H182 M58 186 V202 H74 M198 186 V202 H182" stroke="#F8FAFC" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Open knowledge book / dual-channel frame in center -->
+  <path d="M128 126 C116 118 96 118 82 124 V184 C96 178 116 178 128 186 C140 178 160 178 174 184 V124 C160 118 140 118 128 126 Z" fill="#1E293B" stroke="#F8FAFC" stroke-width="6" stroke-linejoin="round"/>
+  <line x1="128" y1="126" x2="128" y2="186" stroke="#F59E0B" stroke-width="5" stroke-linecap="round"/>
+  <!-- Minimalist rule lines on left page and lens aperture dot on right page -->
+  <line x1="94" y1="142" x2="116" y2="142" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+  <line x1="94" y1="156" x2="116" y2="156" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+  <line x1="94" y1="170" x2="112" y2="170" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="152" cy="155" r="12" stroke="#F59E0B" stroke-width="5"/>
+  <circle cx="152" cy="155" r="4" fill="#F8FAFC"/>
+</svg>
